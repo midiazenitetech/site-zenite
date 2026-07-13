@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   Zênite Tech — Design System (identidade oficial da marca)
+   Base de azuis sólidos: navy #213057 · petróleo #014171 · ciano #50C0DB
+   Acento raro: roxo #3D47A3 · neutro: #FAFAFA
+   Sem degradês (salvo exceções pontuais). Cores sempre em contraste oposto.
+   Tipografia: Poppins (títulos/marca) + Montserrat (corpo)
+   ============================================================ */
+
+@theme {
+  --font-display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+
+  /* Marca — azuis (petróleo #014171 = 600 · navy #213057 = 700) */
+  --color-brand-50: #eaf2f8;
+  --color-brand-100: #d0e2f0;
+  --color-brand-200: #a7c8e1;
+  --color-brand-300: #6fa5cb;
+  --color-brand-400: #3480b0;
+  --color-brand-500: #0a5f93;
+  --color-brand-600: #014171; /* azul-petróleo (oficial) */
+  --color-brand-700: #213057; /* azul-marinho (institucional oficial) */
+  --color-brand-800: #18233f;
+  --color-brand-900: #0f1830;
+
+  /* Acento — ciano (oficial #50C0DB) */
+  --color-accent-400: #50c0db;
+  --color-accent-500: #33a9c6;
+  --color-accent-600: #1f8aa6;
+
+  /* Acento raro — roxo (oficial #3D47A3) — CTAs de alta ênfase */
+  --color-grape-500: #3d47a3;
+  --color-grape-600: #333c8a;
+
+  /* Tinta / texto — azul-marinho institucional */
+  --color-ink: #213057;
+  --color-ink-soft: #33415f;
+  --color-ink-muted: #55627d;
+
+  /* Superfícies */
+  --color-surface: #ffffff;
+  --color-surface-soft: #fafafa; /* cinza-branco oficial */
+  --color-hairline: #e2e8f2;
+
+  /* Sombras suaves (tonalizadas em navy) */
+  --shadow-soft: 0 1px 2px rgba(33, 48, 87, 0.05), 0 8px 24px -8px rgba(33, 48, 87, 0.1);
+  --shadow-card: 0 1px 3px rgba(33, 48, 87, 0.06), 0 18px 40px -16px rgba(33, 48, 87, 0.2);
+  --shadow-glow: 0 24px 60px -20px rgba(33, 48, 87, 0.4);
+}
+
+/* Regras base em @layer base para que utilitárias (text-white etc.) as sobrescrevam.
+   Sem isso, no Tailwind v4 o CSS sem camada vence as utilitárias e causa
+   texto escuro em fundo escuro nas seções dark. */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background: var(--color-surface);
+    color: var(--color-ink-muted);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background: var(--color-brand-600);
+    color: #fff;
+  }
+
+  /* Scrollbar discreta */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+    border: 2px solid var(--color-surface);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+/* ---- Utilitários ---- */
+/* Sem degradê: destaque em cor sólida (azul-petróleo), conforme guia da marca. */
+.text-gradient {
+  color: var(--color-brand-600);
+}
+
+/* Fundo neutro sólido (cinza-branco oficial). */
+.bg-aurora {
+  background: var(--color-surface-soft);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow-card);
+}
+
+/* Variante para painéis de menu: fundo sólido — qualquer translucidez
+   deixa o conteúdo da página vazar por trás e polui a leitura dos itens. */
+.glass-menu {
+  background: #fff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow-card);
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
+}
+
+/* Marquee (slider de marcas que passa sozinho). Duas cópias lado a lado
+   deslocam -50% em loop contínuo. Não pausa no hover. */
+.marquee-track {
+  animation: zt-marquee var(--marquee-duration, 34s) linear infinite;
+}
+@keyframes zt-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

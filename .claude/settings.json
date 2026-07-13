@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "$d = if ($env:CLAUDE_PROJECT_DIR) { $env:CLAUDE_PROJECT_DIR } else { (Get-Location).Path }; $f = Join-Path $d '.claude/handoff.md'; if (Test-Path $f) { [Console]::OutputEncoding = [Text.Encoding]::UTF8; $c = Get-Content -Raw -Encoding UTF8 $f; @{ hookSpecificOutput = @{ hookEventName = 'SessionStart'; additionalContext = ('' + $c) } } | ConvertTo-Json -Compress -Depth 5 }",
+            "statusMessage": "Carregando handoff da sessao anterior..."
+          }
+        ]
+      }
+    ]
+  }
+}
