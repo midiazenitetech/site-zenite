@@ -95,12 +95,14 @@ export const solutionDetails = {
     },
 
     // 5 — Depoimento em destaque (foto da pessoa ao fundo, com fades laterais)
+    // ⚠️ TESTE: atribuição anônima + foto de banco genérico (placeholder). Trocar por
+    // depoimento real (foto + nome) quando o cliente liberar.
     featured: {
-      quote: 'As catracas trouxeram segurança real: alunos só saem com responsáveis autorizados.',
-      author: 'Joseli Antonio',
-      role: 'Diretor',
-      org: 'Colégio INA',
-      photo: '/assets/depoimentos/joseli-antonio-colegio-ina.png',
+      quote: 'Sabemos exatamente quem entra e sai da escola, em tempo real — e os alunos só saem com responsáveis autorizados.',
+      author: 'Direção Escolar',
+      role: 'Educação',
+      org: 'Rede de ensino',
+      photo: '/assets/depoimentos/genericos/mulher-meia-idade-parda.jpg',
     },
 
     // 6 — Como funciona
@@ -327,12 +329,13 @@ export const solutionDetails = {
     },
 
     // 5 — Depoimento em destaque
+    // ⚠️ TESTE: atribuição anônima + foto de banco genérico (placeholder).
     featured: {
-      quote: 'As catracas trouxeram segurança real: alunos só saem com responsáveis autorizados.',
-      author: 'Joseli Antonio',
-      role: 'Diretor',
-      org: 'Colégio INA',
-      photo: '/assets/depoimentos/joseli-antonio-colegio-ina.png',
+      quote: 'A saída dos alunos ficou muito mais organizada e segura: cada liberação fica registrada, sem depender de comunicação manual.',
+      author: 'Coordenação Escolar',
+      role: 'Educação',
+      org: 'Escola parceira',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-preto.jpg',
     },
 
     // 6 — Como funciona
@@ -564,7 +567,7 @@ export const solutionDetails = {
       author: 'Diretora de Operações',
       role: 'Rede de clínicas',
       org: '12 unidades',
-      photo: '/assets/ambientes/recepcao.png',
+      photo: '/assets/depoimentos/genericos/mulher-adulta-branca.jpg',
     },
 
     // 6 — Como funciona
@@ -795,7 +798,7 @@ export const solutionDetails = {
       author: 'Coordenação de Operações',
       role: 'Indústria',
       org: 'Guaraves',
-      photo: '/assets/ambientes/sala-de-reuniao.png',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.jpg',
     },
 
     // 6 — Como funciona
@@ -1027,12 +1030,13 @@ export const solutionDetails = {
     },
 
     // 5 — Depoimento em destaque
+    // ⚠️ TESTE: atribuição anônima + foto de banco genérico (placeholder).
     featured: {
-      quote: 'A tranquilidade que temos agora é impagável. Sabemos exatamente quem entra e sai da escola, e os pais recebem tudo em tempo real.',
-      author: 'Joseli Antônio',
-      role: 'Coordenadora Administrativa',
-      org: 'Colégio INA',
-      photo: '/assets/depoimentos/joseli-antonio-colegio-ina.png',
+      quote: 'Hoje a portaria é tranquila e segura: sabemos quem está na escola a qualquer momento, e as famílias acompanham tudo em tempo real.',
+      author: 'Coordenação Administrativa',
+      role: 'Educação',
+      org: 'Instituição de ensino',
+      photo: '/assets/depoimentos/genericos/mulher-meia-idade-preta.jpg',
     },
 
     // 6 — Como funciona
@@ -1274,7 +1278,7 @@ export const solutionDetails = {
       author: 'Equipe Clínica Top',
       role: 'Saúde · WhatsApp com IA',
       org: 'Clínica Top',
-      photo: '/assets/ambientes/recepcao.png',
+      photo: '/assets/depoimentos/genericos/mulher-jovem-preta.jpg',
     },
 
     // 6 — Como funciona
@@ -1509,7 +1513,7 @@ export const solutionDetails = {
       author: 'Coordenação de Operações',
       role: 'Indústria de alimentos',
       org: 'Guaraves',
-      photo: '/assets/ambientes/fachada.png',
+      photo: '/assets/depoimentos/genericos/homem-jovem-pardo.jpg',
     },
 
     // 6 — Como funciona
@@ -1739,7 +1743,7 @@ export const solutionDetails = {
       author: 'Gestão de Pessoas',
       role: 'Operações',
       org: 'Indústria parceira',
-      photo: '/assets/ambientes/sala-de-reuniao.png',
+      photo: '/assets/depoimentos/genericos/mulher-meia-idade-branca.jpg',
     },
 
     // 6 — Como funciona
@@ -1970,7 +1974,7 @@ export const solutionDetails = {
       author: 'Gestão',
       role: 'Comércio e serviços',
       org: 'Estabelecimento parceiro',
-      photo: '/assets/ambientes/fachada.png',
+      photo: '/assets/depoimentos/genericos/homem-jovem-branco.jpg',
     },
 
     // 6 — Como funciona
@@ -2203,7 +2207,7 @@ export const solutionDetails = {
       author: 'Incorporadora parceira',
       role: 'Alto padrão',
       org: 'João Pessoa/PB',
-      photo: '/assets/solucoes/predio-hero.webp',
+      photo: '/assets/depoimentos/genericos/homem-jovem-branco-2.jpg',
     },
 
     // 6 — Como funciona

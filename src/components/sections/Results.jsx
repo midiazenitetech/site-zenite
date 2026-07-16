@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Play, Award, Boxes, Users, ShieldCheck } from 'lucide-react'
+import { Play } from 'lucide-react'
 import { stats, testimonials } from '../../data/content'
 import { social } from '../../data/links'
 import { fadeUp, scaleIn, stagger, reveal } from '../../lib/motion'
@@ -7,55 +7,49 @@ import AnimatedCounter from '../ui/AnimatedCounter'
 
 const videos = testimonials.slice(0, 3)
 
-// Ícones dos indicadores (mesma ordem de `stats`).
-const statIcons = [Award, Boxes, Users, ShieldCheck]
-// Bordas internas do painel: 2×2 no mobile, 1×4 no desktop.
-const statBorders = [
-  'border-b border-r border-white/10 lg:border-b-0',
-  'border-b border-white/10 lg:border-b-0 lg:border-r',
-  'border-r border-white/10',
-  '',
-]
+// Um número herói (o mais tangível: equipamentos entregues) e três de apoio —
+// em vez de quatro tiles idênticos numa faixa, que soavam genéricos.
+const hero = stats[1]
+const support = [stats[0], stats[2], stats[3]]
 
 export default function Results() {
   return (
-    <section className="px-4 py-24 sm:px-6 lg:py-32">
-      <motion.div {...reveal} variants={stagger(0.08)} className="mx-auto max-w-6xl">
-        <motion.div variants={fadeUp} className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-[0.18em] text-brand-600">
-            Resultados
-          </span>
-          <h2 className="mt-3 text-balance text-3xl font-bold text-[var(--color-ink)] sm:text-4xl lg:text-5xl">
-            Números que fazem diferença.
+    <section className="px-4 py-20 sm:px-6 lg:py-24">
+      <motion.div {...reveal} variants={stagger(0.1)} className="mx-auto max-w-6xl">
+        <motion.div variants={fadeUp} className="max-w-2xl">
+          <h2 className="text-balance text-3xl font-bold text-[var(--color-ink)] sm:text-4xl lg:text-5xl">
+            Muita estrada — e resultado que dá pra medir.
           </h2>
         </motion.div>
 
-        {/* Indicadores — painel navy no padrão das páginas de solução */}
-        <div className="mt-12 grid grid-cols-2 overflow-hidden rounded-3xl bg-brand-700 text-white shadow-[var(--shadow-card)] lg:grid-cols-4">
-          {stats.map((s, i) => {
-            const Icon = statIcons[i]
-            return (
-              <motion.div
-                key={s.label}
-                variants={fadeUp}
-                className={`flex flex-col items-center gap-2 px-4 py-8 text-center ${statBorders[i]}`}
-              >
-                {Icon && (
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-accent-400">
-                    <Icon className="h-5 w-5" />
-                  </span>
-                )}
-                <p className="font-display text-3xl font-bold text-accent-400 sm:text-4xl">
+        {/* Painel de indicadores com hierarquia: herói à esquerda, apoio à direita */}
+        <div className="mt-12 grid overflow-hidden rounded-3xl bg-brand-700 text-white shadow-[var(--shadow-card)] lg:grid-cols-2">
+          <div className="flex flex-col justify-center border-b border-white/10 p-8 sm:p-10 lg:border-b-0 lg:border-r">
+            <p className="font-display text-6xl font-bold leading-none text-accent-400 sm:text-7xl">
+              <AnimatedCounter value={hero.value} decimals={hero.decimals || 0} prefix={hero.prefix} suffix={hero.suffix} />
+            </p>
+            <p className="mt-4 max-w-sm text-lg font-semibold text-white">
+              {hero.label}
+            </p>
+            <p className="mt-2 max-w-sm text-sm leading-relaxed text-slate-300">
+              Instalados e funcionando Brasil afora — de câmaras frias a catracas de escola.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 divide-y divide-white/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+            {support.map((s) => (
+              <div key={s.label} className="flex flex-col justify-center px-6 py-7 text-center sm:py-10">
+                <p className="font-display text-4xl font-bold text-accent-400">
                   <AnimatedCounter value={s.value} decimals={s.decimals || 0} prefix={s.prefix} suffix={s.suffix} />
                 </p>
-                <p className="text-sm font-semibold text-slate-200">{s.label}</p>
-              </motion.div>
-            )
-          })}
+                <p className="mt-2 text-sm font-semibold text-slate-200">{s.label}</p>
+              </div>
+            ))}
+          </div>
         </div>
 
-        {/* Vídeos de clientes */}
-        <motion.p variants={fadeUp} className="mt-14 text-center text-lg font-semibold text-[var(--color-ink)]">
+        {/* Vídeos de clientes reais */}
+        <motion.p variants={fadeUp} className="mt-16 text-lg font-semibold text-[var(--color-ink)]">
           Veja resultados na prática
         </motion.p>
         <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-3">
@@ -90,7 +84,7 @@ export default function Results() {
           ))}
         </div>
 
-        <motion.div variants={fadeUp} className="mt-8 text-center">
+        <motion.div variants={fadeUp} className="mt-8">
           <a
             href={social.youtube}
             target="_blank"

@@ -83,16 +83,16 @@ export const segmentDetails = {
       ],
     },
 
-    // Bloco de destaque (cena de condomínio + frase-manifesto na VOZ DA ZÊNITE).
-    // ⚠️ Não há depoimento real de síndico ainda — por isso NÃO atribuímos a citação
-    // a um cliente (evita usar um cliente de outro segmento). Quando o cliente enviar
-    // foto + depoimento de um síndico, trocar por um depoimento atribuído de verdade.
+    // Bloco de destaque — depoimento em destaque com foto de pessoa.
+    // ⚠️ PLACEHOLDER DE TESTE: não há depoimento real de síndico ainda. A citação, o
+    // nome e a foto abaixo são FICTÍCIOS (banco genérico) — trocar por um depoimento
+    // real e atribuído (foto + nome) quando o cliente enviar.
     testimonial: {
       quote:
-        'Mais segurança para quem mora, menos preocupação para quem administra. É isso que a tecnologia da Zênite entrega ao seu condomínio.',
-      name: 'Zênite Tech',
-      role: 'Parceira de tecnologia para condomínios',
-      photo: '/assets/solucoes/predio-lobby.webp',
+        'Mais segurança para quem mora e menos preocupação para quem administra. Hoje sei exatamente quem entra e sai, e o custo com portaria caiu.',
+      name: 'Síndico',
+      role: 'Condomínio residencial',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.jpg',
     },
 
     faq: {

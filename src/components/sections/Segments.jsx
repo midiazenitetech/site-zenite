@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { segments } from '../../data/content'
 import { paths } from '../../data/links'
 import { fadeUp, scaleIn, stagger, reveal } from '../../lib/motion'
@@ -54,22 +54,28 @@ function SegmentCard({ seg }) {
 
 export default function Segments() {
   return (
-    <section id="segmentos" className="border-y border-hairline bg-surface-soft px-4 py-24 sm:px-6 lg:py-32">
+    <section id="segmentos" className="border-y border-hairline bg-surface-soft px-4 py-20 sm:px-6 lg:py-24">
       <motion.div {...reveal} variants={stagger(0.08)} className="mx-auto max-w-6xl">
-        <motion.div variants={fadeUp} className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-[0.18em] text-brand-600">
-            Segmentos
-          </span>
-          <h2 className="mt-3 text-balance text-3xl font-bold text-[var(--color-ink)] sm:text-4xl lg:text-5xl">
-            Feito para o seu setor.
-          </h2>
-          <p className="mt-4 text-lg text-[var(--color-ink-muted)]">
-            Soluções adaptadas à realidade de cada operação, com a tecnologia certa para o seu
-            mercado.
-          </p>
+        <motion.div variants={fadeUp} className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-2xl">
+            <h2 className="text-balance text-3xl font-bold text-[var(--color-ink)] sm:text-4xl lg:text-5xl">
+              A tecnologia fala a língua do seu setor.
+            </h2>
+            <p className="mt-4 text-lg text-[var(--color-ink-muted)]">
+              Soluções adaptadas à realidade de cada operação — com quem conhece o dia a dia do
+              seu mercado.
+            </p>
+          </div>
+          <Link
+            to={paths.segmentos}
+            className="group inline-flex shrink-0 items-center gap-2 text-base font-semibold text-brand-700 transition-all hover:gap-3"
+          >
+            Ver todos os segmentos
+            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+          </Link>
         </motion.div>
 
-        <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {segments.map((seg) => (
             <SegmentCard key={seg.id} seg={seg} />
           ))}

@@ -1,94 +1,87 @@
 # Handoff — retomar aqui
 
 > Nota de continuidade entre sessões. Sempre a mais recente (sobrescrita).
-> Atualizado: 2026-07-08.
+> Atualizado: 2026-07-16.
 
-## Tarefa ativa: PÁGINAS DE SEGMENTO (modelo = Condomínios) — v2
+## ⏳ AGUARDANDO FEEDBACK/APROVAÇÃO — home redesenhada + ajustes. NÃO commitado.
+Nada foi para o ar. `git push` (deploy Vercel) só após o cliente aprovar em
+`http://localhost:3000`. Tudo verificado headless (Playwright+Edge), sem erros de console.
 
-Página de segmento reconstruída sob um **blueprint v2** (enxuto, reaproveitando componentes/dados,
-sem duplicar as páginas de solução). Condomínios é o modelo; os próximos segmentos são só dados.
+### Sessão 2026-07-16
+- **Fotos dos depoimentos trocadas** pelas versões em alta (melhoradas com IA pelo
+  cliente, vindas de `Área de Tranferência/Depoimentos Reels/`). Agora em retrato 3:4.
+  Sobrescritas com os mesmos nomes em `public/assets/depoimentos/reels/` (sem mudança
+  de código): gardenia-newway, fabio-guaraves, roberto-peixoto, roberto-cavalcante,
+  edma-aprender.
+- **DECISÃO do cliente sobre vídeo:** MANTER como está — card abre o Reel no Instagram
+  em nova aba (NÃO fazer modal que toca o vídeo). Motivo técnico registrado: Instagram
+  bloqueia Reel em iframe; embed.js oficial exige script externo + só mostra prévia p/
+  Reels. Os 5 mp4 baixados existem em scratchpad de sessão antiga, caso mude de ideia.
+- **Depoimento em destaque (FeaturedTestimonial) — fotos genéricas de TESTE.** Banco
+  em `Área de Tranferência/Depoimentos Destaque/` (10 pessoas genéricas, mesma cena de
+  escritório, PAISAGEM 2752x1536) copiado p/ `public/assets/depoimentos/genericos/`
+  (kebab). Trocada a foto dos 10 blocos `featured` (solutionDetails.js) + o bloco
+  `testimonial` de condominios (segmentDetails.js, virou depoimento fictício de síndico).
+  - **Joseli REMOVIDO dos 3 blocos de destaque** (guardia, painel-de-chamada, escolas):
+    frase reescrita + atribuição anônima (Direção/Coordenação Escolar) — decisão do
+    cliente "não usar Joseli agora". ⚠️ AINDA sobra 1 menção ao Joseli em solutionDetails
+    na seção "Cases e depoimentos" da solução `escolas` (~L1126, com LOGO do Colégio INA,
+    não foto) — NÃO mexido (fora do escopo "destaque"); confirmar com cliente se remove.
+  - ⚠️ Fotos genéricas são pesadas (2,2–2,7MB cada, 10 = ~24MB) e todas o MESMO cenário
+    (repetitivo entre páginas) — são placeholders de teste. Otimizar/variar depois.
+  - Se o enquadramento paisagem ficar ruim, ajustar `object-position` no FeaturedTestimonial
+    (SolucaoDetalhePage.jsx ~L984/994 e SegmentoDetalhePage.jsx ~L317/321) — seguro,
+    pois todos os `featured` agora usam esse mesmo tipo de foto.
 
-### DECISÕES DE PRODUTO (do estudo + análise crítica)
-Dois PDFs de estudo estão em `Área de Tranferência/` (temporária):
-`Estudo-Estrutura-Paginas-Segmento-Condominios.pdf` e `Analise-Critica-Paginas-Segmento.pdf`.
-Princípio-guia: **a página de SEGMENTO qualifica e roteia; a de SOLUÇÃO aprofunda e converte.**
-Não duplicar Problema/Solução/Como-funciona das soluções. Reaproveitar stats/clients/testimonials.
+### Feito nesta sessão (2026-07-15) — sobre a home
+1. **Depoimentos (Testimonials.jsx)** — removido o CTA "Ver no YouTube" (desktop e
+   mobile). Setas do slider no DESKTOP saem para fora (centro na extremidade:
+   `lg:left-0 lg:-translate-x-1/2` / `lg:right-0 lg:translate-x-1/2`); no mobile
+   continuam dentro do trilho.
+2. **Institucional (About.jsx)** — fundiu a antiga seção Resultados DENTRO dela
+   (uma seção só, id=quem-somos): bloco topo (pilha de fotos + texto + botão AZUL
+   "Conheça nossa história") → painel de indicadores navy → "Veja resultados na
+   prática" + 3 vídeos. Removidos: título "Muita estrada…", selo "+34 anos", CTA
+   "Fale com a gente". Componente **Results.jsx ficou ÓRFÃO** (não importado) — pode
+   apagar. Coluna de fotos virou PILHA de 3 cards sobrepostos que trocam de lugar
+   (auto a cada 3,6s + clique). Animação leve: só transform, `transform-gpu` +
+   `will-change:transform`, zIndex fixo via style. Mobile: ordem título→cards→texto;
+   pilha estreita (`max-w-[15rem]`) p/ não estourar a largura (overflow 0 em 360/390/
+   414); `mb-7 lg:mb-0` p/ igualar o gap cards→texto ao gap título→cards (~24px).
+3. **HomePage.jsx** ordem atual: Hero → Solutions → Platform → Differentials →
+   Testimonials → Segments → About(+resultados) → Cta.
+4. **Imagens das Soluções (Solutions.jsx CARD_IMG)** — trocadas por fotos do banco
+   do cliente: conciergia→`/assets/solucoes/conciergia-atendimento-ia.png`,
+   avant-rh→`avant-rh-ponto-eletronico.png`, avant-charge→`avant-charge-estacao.png`
+   (guardia mantida). avant-rh.image no content.js também preenchido.
+5. **Segmentos (content.js)** — placeholders `image:null` preenchidos:
+   escolas→`/assets/segmentos/escolas.png` (banco). comercio-servicos→
+   `comercio-servicos-demo.jpg` (⚠️ DEMONSTRATIVA Unsplash, trocar por foto real).
 
-### ESTADO ATUAL (v2 VISUAL — layouts variados, o que está no ar)
-Feedback do cliente: a v1 estava MONÓTONA (tudo card). v2 usa LAYOUTS DIVERSOS reaproveitando os
-padrões-ouro do site + referências pesquisadas (timeline Cruip). Imagens: usar as `predio-*.webp`
-(da solução Prédio Inteligente = prédios/lobby/garagem-EV/piscina) — perfeitas p/ condomínio e SEM
-marca; resolveram a imagem provisória do hero.
+### Depoimentos em vídeo — AGORA REAIS (Instagram @zenite.tech)
+Substituí os 6 demos por 5 depoimentos reais extraídos de Reels do Instagram
+(baixados com yt-dlp standalone; frames extraídos via Playwright+Edge servindo o
+mp4 por HTTP — file:// não decodifica VP9). `videoTestimonials` (content.js) agora
+tem: id, quote (fala curta do vídeo), name, role, org, photo (frame recortado sem
+legenda em `/assets/depoimentos/reels/`), url (link do Reel). `Testimonials.jsx`
+agora ABRE O REEL no Instagram (nova aba) — não há mais modal do YouTube (Reels não
+embutem via iframe). Pasta `clientes-demo` removida. Os 5:
+- Gardênia Sabóia · Coordenadora · Colégio New Way (controle de acesso escolar)
+- Fabio Coutinho · Diretor Comercial · Grupo Guaraves (PABX em Nuvem)
+- Dr. Roberto Peixoto · Advogado · Roberto Peixoto Advocacia (WhatsApp + PABX)
+- Roberto Cavalcante · Contador · Assessoria Contábil (biometria/controle de acesso)
+- Edma Dantas · Diretora Educacional · Escola Aprender (GuardIA escolar)
+⚠️ CONFERIR com o cliente: nomes lidos de crachá/cartão (Gardênia Sabóia), e NÃO
+incluí cidade/UF (todos parecem ser PB/João Pessoa) — adicionar se ele confirmar.
 
-**`src/pages/SegmentoDetalhePage.jsx`** — 9 seções, data-driven, rota `segmentos/:slug`:
-1. Hero (aurora, breadcrumb, H1 c/ acento, CTA roxo + WhatsApp; imagem `predio-hero` + pills glass).
-2. BrandsBand — reusa `<Brands/>` (MARQUEE de marcas — resolveu "logos sem slider").
-3. SummaryBento — BENTO adaptado do ProofGrid: img grande (predio-lobby) + card navy "até 50%" +
-   card branco "100%" + img vertical (predio-garagem-ev). AnimatedCounter.
-4. WhySplit — SPLIT imagem (predio-piscina + badge "+34 anos") + lista de features com divisórias
-   (NÃO é grade de cards).
-5. SolutionsShowcase — cards com IMAGEM DE FUNDO (reusa estilo da home Solutions.jsx); SOLUTION_IMG
-   mapeia guardia/conciergia/avant-charge/predio-inteligente→predio-painel. Usa `nameSingular`.
-6. ProcessTimeline — TIMELINE zigue-zague (adaptada da Cruip): linha central + ícones alternados.
-7. FeaturedTestimonial — DEPOIMENTO COM FOTO (reusa padrão da pág. de solução: foto bleed + fades).
-   Foto = CENA `predio-lobby` (não há foto de síndico); citação real do acervo (New Way). object
-   position ajustado. ⚠️ TROCAR por foto+depoimento reais de síndico.
-8. FaqSplit — acordeão à direita + título/painel WhatsApp fixo à esquerda (useState, 1º aberto).
-9. FinalCta (dark) — CTA diagnóstico + WhatsApp.
-CTAs no componente `CtaButtons` (prop `light`). `predio-lobby` aparece no bento E no depoimento
-(seções distantes, recortes diferentes) — trocar se incomodar.
+### Pendências / follow-ups conhecidos
+- **Otimizar PNGs pesados**: novas de solução 1,7–2,5MB; `recepcao.png` 2MB. Sem
+  ferramenta local (magick/cwebp/sharp ausentes). Converter p/ webp+resize depois.
+- **guardia.image = null** no content.js (Solutions usa CARD_IMG; card de /solucoes
+  cai no ícone). GuardIA detalhe está CONCLUÍDA — não mexer nela.
+- Banco de imagens do cliente em `Área de Tranferência/Banco de imagens/` tem muitas
+  fotos ainda não usadas (Mobitrack, Seguranca-Publica, Frotas, Saude_*, Edu_*, etc.)
+  → úteis p/ páginas de solução/segmento se pedirem.
 
-**`src/data/segmentDetails.js`** — entrada `condominios` com `name`, `nameSingular`, `hero{...,pills}`,
-`why{items}`, `solutions[]`, `process{steps}`, `faq{items}`, `cta`. Helpers `hasSegmentDetail`,
-`segmentDetailPath`. Cada segmento novo = nova entrada aqui.
-
-**`src/pages/SegmentosPage.jsx`** — card do índice vira link interno quando há detalhe.
-
-### Verificação
-Headless desktop (1440) + mobile (390), **sem erros de console**, lint OK (só warning
-PRÉ-EXISTENTE: `ScanFace` não usado em `content.js`).
-⚠️ ARMADILHA reveal/whileInView: em `fullPage`, seções abaixo da dobra saem em branco. Capturar com
-**viewport ALTO** (ex.: 1440×5600 / 390×9000) para tudo entrar em view e disparar os reveals.
-FAQ: expandir via `document.querySelectorAll('button[aria-expanded=false]').forEach(b=>b.click())`.
-Script: `.../9077fbed.../scratchpad/shot-seg3.js`.
-
-### Pendências desta página (coletar com o cliente)
-- **Imagem do hero é PROVISÓRIA** (`/assets/ambientes/fachada.png` = fachada do próprio prédio da
-  Zênite). Pedir foto real de condomínio.
-- **Depoimento de síndico** real (nome, condomínio, cidade, foto) → substituir os do acervo na Seção 6.
-- **Logos de condomínios/administradoras** clientes p/ a ProofBand.
-- "**-50% de custo**" é benchmark de mercado (rotulado como referência) — validar/trocar por caso real.
-
-### Próximo passo provável
-Aguardar validação do usuário sobre a v2. Depois, replicar o template p/ Escolas, Clínicas e
-Comércio & Serviços (copy nas screenshots `Screenshots Site Zênite/barra segmentos/`).
-
-### Revisão de copy (feita) + hero V3
-- Hero da HOME agora usa `imagem-hero-zenite-3d-v3.png` (hub 3D, fundo transparente).
-- Tags do hero de condomínios corrigidas (removido "Clube de benefícios" sem lastro):
-  Portaria inteligente · Controle de acesso · Comunicação integrada · Carregador veicular
-  (espelham o subtítulo e as soluções recomendadas).
-- Inconsistências de copy corrigidas: (1) "há mais de 34 anos" repetido hero+why → why reescrito
-  ("gente de verdade do seu lado"); (2) "100% ... data, hora e imagem" duplicado bento+why →
-  why "Rastreabilidade total" reescrito; (3) DEPOIMENTO atribuído a "Colégio New Way" (escola!)
-  com citação parafraseada → convertido em FRASE-MANIFESTO na voz da Zênite ("Zênite Tech ·
-  Parceira de tecnologia para condomínios"), sem atribuição falsa. TROCAR por depoimento real
-  de síndico quando o cliente enviar.
-- Menu (Navbar) e Footer: "Condomínios" → `/segmentos/condominios` via `hasSegmentDetail`.
-- FAQ do segmento = IGUAL ao das soluções (FaqItem + WhatsAppAsk com msg pré-preenchida
-  `*Segmento Condomínios* - ...`).
-
----
-## Contexto anterior (HOME — concluído)
-Hero da home (v4, atual): imagem = `mockups-hero-home-zenite.png` (PNG TRANSPARENTE; 3
-celulares: WhatsApp agendando consulta / GuardIA Escola / G Cond). Funde direto no `bg-aurora`
-sem máscara (a versão JPG inicial exigia `mask-image`; foi substituída). Subtítulo desceu uma
-hierarquia (`text-base sm:text-lg`); imagem capada em `max-w-3xl` (768px) + `px-80` (320px)
-no wrapper desktop → imagem menor/centralizada (40% da tela em 1920), seção ~1174px em 1440.
-IMPORTANTE: quem governa a largura/altura da imagem é o `max-w` (o padding sozinho, sem teto,
-AUMENTA a imagem em telas largas — ver histórico). P/ mudar o tamanho, ajustar o `max-w`.
-**4 cards flutuantes** (componente `FloatCard` em `Hero.jsx` + `Floaty`)
-espelham soluções: Ponto registrado (Avant RH), Consulta agendada (ConciergIA), Entrada
-autorizada (GuardIA Condomínio), Passagem registrada (GuardIA Escola) — só desktop (lg).
-Mobile: a imagem aparece logo após o H1 (sem cards). QA headless aprovado, sem erros de console.
-Hero anterior (v3) usava `imagem-hero-zenite-3d-v3.png`. Arquivos: `Hero.jsx`.
+## Deploy — inalterado
+GitHub `midiazenitetech/site-zenite` (branch `main`) → Vercel. `git push` = deploy.

@@ -38,10 +38,15 @@ Caminho público no app: `/assets/<pasta>/<arquivo>` (estão em `public/`).
 - `controle-de-acesso.png` — terminal de reconhecimento facial
 - `carregador-veicular.png` — carregador WallBox / EV
 - `rastreamento-veicular.png` — veículo + pin/mapa
-- (ponto eletrônico não possui imagem dedicada no site → usa ícone)
+- `conciergia-atendimento-ia.png` — chatbot + dashboard de atendimento (card ConciergIA na home)
+- `avant-charge-estacao.png` — totem Avant Charge + carro elétrico (card Avant Charge na home)
+- `avant-rh-ponto-eletronico.png` — terminal facial de ponto Zênite em escritório (card Avant RH na home)
+- (ponto eletrônico não possui imagem dedicada no site original → banco de imagens do cliente)
 
 ## segmentos/
 - `academias.png` — academia com catracas de controle de acesso
+- `escolas.png` — aluna na catraca facial Zênite (banco de imagens do cliente)
+- `comercio-servicos-demo.jpg` — ⚠️ DEMONSTRATIVA (Unsplash): atendente + PDV; trocar por foto real
 
 ## ambientes/ (fotos da sede)
 - `fachada.png` — fachada (Zênite Tech + Avant Business)
@@ -52,6 +57,15 @@ Caminho público no app: `/assets/<pasta>/<arquivo>` (estão em `public/`).
 ## clientes/ (logos/avatares de depoimentos)
 - `colegio-new-way.png`, `guaraves.png`, `clinica-top.png`,
   `dra-fabiola-dunda.png`, `francisco.png`, `assessoria.jpg`
+
+## depoimentos/reels/ (frames de depoimentos em vídeo do Instagram @zenite.tech)
+Frames recortados (rosto enquadrado, sem legenda) dos Reels de clientes reais.
+Cada card em `videoTestimonials` (content.js) leva ao Reel correspondente.
+- `gardenia-newway.jpg` — Gardênia Sabóia, Coordenadora · Colégio New Way
+- `fabio-guaraves.jpg` — Fabio Coutinho, Diretor Comercial · Grupo Guaraves
+- `roberto-peixoto.jpg` — Dr. Roberto Peixoto · Roberto Peixoto Advocacia
+- `roberto-cavalcante.jpg` — Roberto Cavalcante, Contador · Assessoria Contábil
+- `edma-aprender.jpg` — Edma Dantas, Diretora Educacional · Escola Aprender
 
 ## depoimentos/ (capas de vídeos do YouTube @ZeniteTech)
 - `colegio-new-way-video.jpg` — Relógio de Ponto · Educação

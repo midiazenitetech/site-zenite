@@ -14,10 +14,6 @@
   Rocket,
   Users,
   LifeBuoy,
-  Layers,
-  Handshake,
-  ShieldCheck,
-  Zap,
   MonitorPlay,
 } from 'lucide-react'
 import { paths, routes, segmentosRoutes, social, contato } from './links'
@@ -134,7 +130,7 @@ export const solutions = [
     description:
       'Gestão de jornada e ponto eletrônico na nuvem, em conformidade com a legislação e com relatórios automáticos.',
     icon: UserCheck,
-    image: null,
+    image: '/assets/solucoes/avant-rh-ponto-eletronico.png',
     tags: ['RH', 'Compliance'],
     href: paths.faleConosco,
     featured: true,
@@ -198,7 +194,7 @@ export const segments = [
     label: 'Escolas',
     icon: GraduationCap,
     href: segmentosRoutes.escolas,
-    image: null,
+    image: '/assets/segmentos/escolas.png',
     description:
       'Segurança escolar, controle de entrada e comunicação ágil com as famílias.',
     solutions: ['escolas', 'conciergia', 'avant-rh', 'whatsapp-com-ia'],
@@ -218,7 +214,9 @@ export const segments = [
     label: 'Comércio & Serviços',
     icon: Store,
     href: segmentosRoutes.comercioIndustrias,
-    image: null,
+    // ⚠️ DEMONSTRATIVA (Unsplash): imagem de comércio/PDV como ilustração até o
+    // cliente enviar uma foto real do segmento. Trocar quando disponível.
+    image: '/assets/segmentos/comercio-servicos-demo.jpg',
     description:
       'Atendimento inteligente, telefonia, monitoramento e gestão de jornada para operações que não podem parar.',
     solutions: ['whatsapp-com-ia', 'pabx', 'guardia', 'avant-rh'],
@@ -233,12 +231,25 @@ export const differentials = [
   { icon: LifeBuoy, title: 'Suporte', text: 'Acompanhamento contínuo, com 99,9% de disponibilidade.' },
 ]
 
-// Bloco Plataforma — benefícios da integração ("Várias soluções. Um só parceiro").
+// Bloco Plataforma — benefícios da integração ("Várias soluções. Apenas um
+// ecossistema."). Três colunas, cada uma com sua ilustração (acervo em
+// /assets/plataforma).
 export const platformBenefits = [
-  { icon: Layers, title: 'Tudo integrado', text: 'Acesso, comunicação, segurança e gestão conversando entre si.' },
-  { icon: Handshake, title: 'Um só parceiro', text: 'Uma relação, um contrato, um suporte — sem terceiros no meio.' },
-  { icon: ShieldCheck, title: 'Dados seguros', text: 'Infraestrutura em nuvem confiável e em conformidade com a LGPD.' },
-  { icon: Zap, title: 'Mais eficiência', text: 'Menos ferramentas soltas, mais produtividade no dia a dia.' },
+  {
+    image: '/assets/plataforma/tudo-integrado.jpg',
+    title: 'Tudo integrado',
+    text: 'Acesso, comunicação, segurança e gestão conversando entre si, num só lugar.',
+  },
+  {
+    image: '/assets/plataforma/mais-eficiencia.jpg',
+    title: 'Mais eficiência',
+    text: 'Menos ferramentas soltas e mais produtividade no dia a dia da sua equipe.',
+  },
+  {
+    image: '/assets/plataforma/lgpd.jpg',
+    title: 'Dados seguros',
+    text: 'Infraestrutura em nuvem confiável e em conformidade com a LGPD.',
+  },
 ]
 
 // Depoimentos reais (vídeos no canal @ZeniteTech). Capas baixadas do site.
@@ -323,6 +334,59 @@ export const writtenTestimonials = [
     name: 'Assessoria Contábil',
     role: 'Contabilidade · WhatsApp com IA',
     rating: 5,
+  },
+]
+
+// Depoimentos em vídeo — carrossel "Quem usa, recomenda".
+// Clientes reais que gravaram depoimento no Instagram (@zenite.tech). Cada card
+// leva ao Reel correspondente. Fala = trecho curto extraído do próprio vídeo;
+// foto = frame do Reel (rosto enquadrado, sem a legenda). Acervo em
+// /assets/depoimentos/reels.
+export const videoTestimonials = [
+  {
+    id: 'newway',
+    quote: 'Temos todo o controle da entrada e da saída dos nossos alunos.',
+    name: 'Gardênia Sabóia',
+    role: 'Coordenadora',
+    org: 'Colégio New Way',
+    photo: '/assets/depoimentos/reels/gardenia-newway.jpg',
+    url: 'https://www.instagram.com/zenite.tech/reel/CzthWTULH5e/',
+  },
+  {
+    id: 'guaraves',
+    quote: 'Migramos para a nuvem e a solução é outra.',
+    name: 'Fabio Coutinho',
+    role: 'Diretor Comercial',
+    org: 'Grupo Guaraves',
+    photo: '/assets/depoimentos/reels/fabio-guaraves.jpg',
+    url: 'https://www.instagram.com/zenite.tech/reel/C6L2eBLrck-/',
+  },
+  {
+    id: 'peixoto',
+    quote: 'A solução da Zênite, a do WhatsApp, foi simplesmente fantástica.',
+    name: 'Dr. Roberto Peixoto',
+    role: 'Advogado',
+    org: 'Roberto Peixoto Advocacia',
+    photo: '/assets/depoimentos/reels/roberto-peixoto.jpg',
+    url: 'https://www.instagram.com/zenite.tech/reel/C7B_dq6LaZm/',
+  },
+  {
+    id: 'assessoria',
+    quote: 'No acesso interno, cada pessoa se identifica pela biometria.',
+    name: 'Roberto Cavalcante',
+    role: 'Contador',
+    org: 'Assessoria Contábil',
+    photo: '/assets/depoimentos/reels/roberto-cavalcante.jpg',
+    url: 'https://www.instagram.com/zenite.tech/reel/C8cGxoYRugC/',
+  },
+  {
+    id: 'aprender',
+    quote: 'A escola precisa se renovar sempre — e acredito nessa parceria.',
+    name: 'Edma Dantas',
+    role: 'Diretora Educacional',
+    org: 'Escola Aprender',
+    photo: '/assets/depoimentos/reels/edma-aprender.jpg',
+    url: 'https://www.instagram.com/zenite.tech/reel/DD7AqadI5E2/',
   },
 ]
 
