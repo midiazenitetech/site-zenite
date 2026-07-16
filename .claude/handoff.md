@@ -3,9 +3,11 @@
 > Nota de continuidade entre sessões. Sempre a mais recente (sobrescrita).
 > Atualizado: 2026-07-16.
 
-## ⏳ AGUARDANDO FEEDBACK/APROVAÇÃO — home redesenhada + ajustes. NÃO commitado.
-Nada foi para o ar. `git push` (deploy Vercel) só após o cliente aprovar em
-`http://localhost:3000`. Tudo verificado headless (Playwright+Edge), sem erros de console.
+## ✅ PUBLICADO EM PRODUÇÃO (2026-07-16) — commit `7a42717`, push na `main`.
+O cliente autorizou colocar no ar. `git push origin main` feito → deploy Vercel
+disparado. Build local validado (exit 0, só aviso de chunk >500kB). Tudo verificado
+headless (Playwright+Edge), sem erros de console relacionados às mudanças.
+(Domínio de produção não confirmado nesta sessão — pedir ao cliente para validar no ar.)
 
 ### Sessão 2026-07-16
 - **Fotos dos depoimentos trocadas** pelas versões em alta (melhoradas com IA pelo
