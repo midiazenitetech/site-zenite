@@ -57,7 +57,11 @@ Existem e roteadas: Home, Soluções, Segmentos, Quem Somos, Produtos, Fale Cono
 
 - **Assets placeholder** aguardando decisão/entrega do cliente em algumas soluções/segmentos (fotos reais) — ver handoff.
 - **PNGs pesados** antigos (soluções/depoimentos genéricos) ainda por otimizar (as capas do blog já nasceram otimizadas).
-- Git + deploy **ativos**: GitHub `midiazenitetech/site-zenite` → Vercel (`git push` na `main` = deploy).
+- Git + deploy **ativos**: GitHub `midiazenitetech/site-zenite` → Vercel (`git push` na `main` = build).
+- ⚠️ **O domínio ainda não é servido pela Vercel**: `www.zenite.tech` e `zenite.tech` apontam
+  para o Wix (DNS). Enquanto isso não mudar no registrador, o que a Vercel publica só é
+  visível por quem está logado na conta — as URLs `*.vercel.app` do projeto estão atrás do
+  Vercel Authentication. Trocar o DNS = tirar o site Wix do ar; é decisão do cliente.
 
 ## Decisões/planos em aberto
 

@@ -3,7 +3,24 @@
 > Nota de continuidade entre sessões. Sempre a mais recente (sobrescrita).
 > Atualizado: 2026-08-10.
 
-## 🔧 PRÓXIMA VERSÃO em andamento. NÃO commitada (nada foi commitado desde 16/07).
+## ✅ TUDO COMMITADO E ENVIADO — commit `2d8aa80` na `main` (10/08, 357 arquivos)
+
+Fim do acúmulo que vinha desde 16/07: blog + hiperlinks SEO + anúncios + favicon +
+quem-somos + segmentos foram para o GitHub e a Vercel buildou.
+
+### ⚠️ MAS O SITE PÚBLICO AINDA É O WIX — falta apontar o domínio
+- `www.zenite.tech` → `wixdns.net` e `zenite.tech` → 185.230.63.x: o DNS **inteiro
+  ainda está no Wix**. O que a Vercel publica não é visto por ninguém de fora.
+- As URLs `*.vercel.app` do projeto (conta `avant-mkt`, projeto `site-zenite`) estão
+  atrás do **Vercel Authentication**: redirecionam para o login. Só quem está logado
+  na conta consegue abrir.
+- Para o site novo entrar no ar de verdade, o cliente precisa, no painel da Vercel:
+  adicionar o domínio `zenite.tech` ao projeto e trocar o DNS no registrador para os
+  registros que a Vercel indicar. É a hora em que o site Wix sai do ar — decisão do cliente.
+- Para só revisar por link antes disso: desligar a proteção em
+  Vercel → Project → Settings → Deployment Protection.
+
+### Detalhe do que foi publicado nesta sessão
 
 ### ANÚNCIOS NO BLOG (2026-08-10) — CONCLUÍDO nesta sessão
 Sistema de banners direcionados dentro do blog. Documentado em `docs/content-model.md`
@@ -67,12 +84,14 @@ Sistema de banners direcionados dentro do blog. Documentado em `docs/content-mod
   lazy-route nas páginas do blog.
 
 ### Próximo passo concreto
-1. Cliente validar o blog COM os anúncios em http://localhost:3000/blog.
+1. **Apontar o domínio para a Vercel** (ver o bloco ⚠️ no topo) — sem isso, nada do que
+   foi publicado aparece para o público. É a decisão que está travando tudo.
 2. Definir as artes dos anúncios (o designer segue `public/assets/ads/README.md`) —
    o mínimo para cobrir tudo é 728×90, 320×100, 300×600 e 320×400.
 3. Decisões menores pendentes: limpar links repetidos/legados dos posts antigos?
    numeração "1." repetida em os-7-melhores-sistemas...? manter link portaldalogon?
-4. Se aprovado: commit de TUDO que está pendente (quem-somos + imagens + segmentos + blog
-   + hiperlinks SEO + anúncios) e push na `main` (= deploy Vercel) **só com autorização**.
+4. `index.html`: a meta description ainda diz "33 anos" e cita o ZIPY; o resto do site
+   fala em +34 anos. Confirmar o número com o cliente e corrigir.
 
-## ✅ EM PRODUÇÃO: commits `7a42717`+`c9ff553` (16/07). Deploy: GitHub `midiazenitetech/site-zenite` → Vercel.
+## Deploy: GitHub `midiazenitetech/site-zenite` → Vercel (conta `avant-mkt`, projeto `site-zenite`).
+## Push na `main` = build automático. O domínio público, porém, ainda serve o Wix.
