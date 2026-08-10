@@ -1,0 +1,5 @@
+# robots.txt — Zênite Tech
+User-agent: *
+Allow: /
+
+Sitemap: https://www.zenite.tech/sitemap.xml

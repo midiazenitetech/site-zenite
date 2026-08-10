@@ -115,12 +115,12 @@ export default function CamarasFriasIllustration({ className = '' }) {
         <path d="M268 132 C 292 108 312 102 336 104" fill="none" />
         <path d="M398 138 C 424 168 448 196 464 224" fill="none" />
       </g>
-      <motion.circle
+      <motion.circle cx="270" cy="130"
         r="3.5" fill={CYAN}
         animate={{ cx: [270, 334], cy: [130, 105], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
       />
-      <motion.circle
+      <motion.circle cx="400" cy="140"
         r="3.5" fill={CYAN}
         animate={{ cx: [400, 462], cy: [140, 222], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut', delay: 0.9 }}

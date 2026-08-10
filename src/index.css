@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './fontes.css';
 
 /* ============================================================
    Zênite Tech — Design System (identidade oficial da marca)
@@ -145,6 +146,17 @@
   }
   to {
     transform: translateX(-50%);
+  }
+}
+
+/* Barra de carregamento entre rotas (fallback do Suspense em App.jsx):
+   a faixa atravessa o topo da tela enquanto o pedaço da página é baixado. */
+@keyframes carregando-rota {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(400%);
   }
 }
 

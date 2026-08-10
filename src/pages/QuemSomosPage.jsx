@@ -101,7 +101,7 @@ export default function QuemSomosPage() {
             <div className="pointer-events-none absolute -right-6 -top-6 z-0 hidden lg:block" aria-hidden="true"><Dots /></div>
             <div className="relative overflow-hidden rounded-3xl border border-hairline shadow-[var(--shadow-card)]">
               <img
-                src="/assets/ambientes/fachada.png"
+                src="/assets/ambientes/fachada.webp"
                 alt="Fachada da sede da Zênite Tech"
                 loading="eager"
                 className="aspect-[4/3] h-full w-full object-cover"
@@ -179,7 +179,7 @@ export default function QuemSomosPage() {
             <div className="pointer-events-none absolute -left-6 -top-6 z-0 hidden lg:block" aria-hidden="true"><Dots /></div>
             <div className="relative overflow-hidden rounded-3xl border border-hairline shadow-[var(--shadow-card)]">
               <img
-                src="/assets/ambientes/letreiro-fachada.png"
+                src="/assets/ambientes/letreiro-fachada.webp"
                 alt="Letreiro na fachada da Zênite Tech"
                 loading="lazy"
                 className="aspect-[4/3] h-full w-full object-cover"
@@ -266,7 +266,7 @@ export default function QuemSomosPage() {
           >
             <div className="relative min-h-[18rem] lg:min-h-full">
               <img
-                src="/assets/diferenciais/aperto-de-mao-corporativo.jpg"
+                src="/assets/diferenciais/aperto-de-mao-corporativo.webp"
                 alt="Aperto de mãos entre parceiros de negócio"
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"

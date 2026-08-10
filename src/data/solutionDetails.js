@@ -6,7 +6,7 @@ import {
   Snowflake, Thermometer, Fingerprint, CalendarClock, FileText,
   PlugZap, BatteryCharging, CreditCard, Leaf, Building2, Lightbulb, Package, Droplets,
 } from 'lucide-react'
-import { paths, contato } from './links'
+import { paths, contato } from './links.js'
 
 // ============================================================
 // Conteúdo das páginas de DETALHE de solução (modelo replicável).
@@ -38,9 +38,9 @@ export const solutionDetails = {
       eyebrow: 'Resultados comprovados',
       title: 'Segurança que se ',
       titleAccent: 'comprova na prática',
-      horizontalImage: '/assets/solucoes/guardia-catraca-horizontal.png',
+      horizontalImage: '/assets/solucoes/guardia-catraca-horizontal.webp',
       horizontalImageLabel: 'Pessoas passando pelas catracas com reconhecimento facial da GuardIA',
-      verticalImage: '/assets/solucoes/guardia-catraca-vertical.jpg',
+      verticalImage: '/assets/solucoes/guardia-catraca-vertical.webp',
       verticalImageLabel: 'Aluna sendo reconhecida pela catraca facial da GuardIA na escola',
       metric: {
         count: 2800,
@@ -48,10 +48,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/colegio-new-way.png', alt: 'Colégio New Way' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/dra-fabiola-dunda.png', alt: 'Dra. Fabíola Dunda' },
+          { src: '/assets/clientes/colegio-new-way.webp', alt: 'Colégio New Way' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/dra-fabiola-dunda.webp', alt: 'Dra. Fabíola Dunda' },
         ],
       },
       testimonial: {
@@ -85,7 +85,7 @@ export const solutionDetails = {
       title: 'Conheça a ',
       titleAccent: 'GuardIA',
       desc: 'A plataforma de controle de acesso da Zênite que reúne reconhecimento facial, biometria, QR Code e videomonitoramento com IA em um só lugar.',
-      image: '/assets/solucoes/guardia-solucao.png',
+      image: '/assets/solucoes/guardia-solucao.webp',
       imageLabel: 'Moradora sendo reconhecida pelo leitor facial da GuardIA na entrada do condomínio',
       points: [
         { title: '+ Segurança', text: 'Cada acesso é validado e registrado, com rastreabilidade completa.' },
@@ -102,7 +102,7 @@ export const solutionDetails = {
       author: 'Direção Escolar',
       role: 'Educação',
       org: 'Rede de ensino',
-      photo: '/assets/depoimentos/genericos/mulher-meia-idade-parda.jpg',
+      photo: '/assets/depoimentos/genericos/mulher-meia-idade-parda.webp',
     },
 
     // 6 — Como funciona
@@ -188,17 +188,17 @@ export const solutionDetails = {
       titleAccent: 'recomenda',
       items: [
         {
-          org: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.png',
+          org: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.webp',
           author: 'Gardênia', role: 'Coordenadora Administrativa', location: 'João Pessoa/PB',
           quote: 'A segurança da nossa escola mudou de patamar. Hoje sabemos exatamente quem entra e sai, em tempo real, e sem burocracia para as famílias.',
         },
         {
-          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.png',
+          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.webp',
           author: 'Equipe de Recepção', role: 'Atendimento', location: 'Recife/PE',
           quote: 'O controle de acesso trouxe segurança de verdade para o consultório, com registro de tudo e sem burocracia para os pacientes.',
         },
         {
-          org: 'Guaraves', logo: '/assets/clientes/guaraves.png',
+          org: 'Guaraves', logo: '/assets/clientes/guaraves.webp',
           author: 'Coordenação', role: 'Operações', location: 'Guarabira/PB',
           quote: 'Integramos o controle de acesso a várias unidades em um só painel. Ganhamos organização e reduzimos custos com portaria.',
         },
@@ -271,9 +271,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/painel-chamada-painel.png',
+      horizontalImage: '/assets/solucoes/painel-chamada-painel.webp',
       horizontalImageLabel: 'Painel de chamada em TV exibindo os alunos chamados na escola',
-      verticalImage: '/assets/solucoes/painel-chamada-aluna.png',
+      verticalImage: '/assets/solucoes/painel-chamada-aluna.webp',
       verticalImageLabel: 'Aluna correndo para o responsável na saída da escola',
       metric: {
         count: 32,
@@ -281,10 +281,10 @@ export const solutionDetails = {
         label: 'escolas atendidas',
         sub: 'no Nordeste',
         logos: [
-          { src: '/assets/clientes/colegio-new-way.png', alt: 'Colégio New Way' },
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/dra-fabiola-dunda.png', alt: 'Dra. Fabíola Dunda' },
+          { src: '/assets/clientes/colegio-new-way.webp', alt: 'Colégio New Way' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/dra-fabiola-dunda.webp', alt: 'Dra. Fabíola Dunda' },
         ],
       },
       testimonial: {
@@ -319,7 +319,7 @@ export const solutionDetails = {
       title: 'Painel de Chamada Escolar ',
       titleAccent: 'Inteligente',
       desc: 'Transformando um dos momentos mais críticos da rotina escolar em um processo organizado, seguro e totalmente rastreável.',
-      image: '/assets/solucoes/painel-chamada-solucao.png',
+      image: '/assets/solucoes/painel-chamada-solucao.webp',
       imageLabel: 'Responsável de mãos dadas com a filha na saída da escola',
       points: [
         { title: '+ Segurança', text: 'Cada retirada é validada e registrada, garantindo rastreabilidade completa do início ao fim do processo.' },
@@ -335,7 +335,7 @@ export const solutionDetails = {
       author: 'Coordenação Escolar',
       role: 'Educação',
       org: 'Escola parceira',
-      photo: '/assets/depoimentos/genericos/homem-meia-idade-preto.jpg',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-preto.webp',
     },
 
     // 6 — Como funciona
@@ -422,7 +422,7 @@ export const solutionDetails = {
       titleAccent: 'recomenda',
       items: [
         {
-          org: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.png',
+          org: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.webp',
           author: 'Gardênia', role: 'Coordenadora Administrativa', location: 'João Pessoa/PB',
           quote: 'A Zênite só trouxe facilidade para o nosso trabalho. A equipe visualiza as solicitações com clareza e a saída ficou muito mais organizada.',
         },
@@ -506,9 +506,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/conciergia-atendimento-ia.png',
+      horizontalImage: '/assets/solucoes/conciergia-atendimento-ia.webp',
       horizontalImageLabel: 'Painel da ConciergIA com atendimentos de WhatsApp e telefonia unificados',
-      verticalImage: '/assets/solucoes/conciergia-atendente.jpg',
+      verticalImage: '/assets/solucoes/conciergia-atendente.webp',
       verticalImageLabel: 'Atendente com headset usando o painel da ConciergIA',
       metric: {
         count: 2800,
@@ -516,10 +516,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/dra-fabiola-dunda.png', alt: 'Dra. Fabíola Dunda' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/dra-fabiola-dunda.webp', alt: 'Dra. Fabíola Dunda' },
         ],
       },
       testimonial: {
@@ -553,7 +553,7 @@ export const solutionDetails = {
       title: 'Conheça a ',
       titleAccent: 'ConciergIA',
       desc: 'O concierge digital da Zênite para empresas que vivem de atendimento: WhatsApp e central telefônica em um canal corporativo escalável, com IA que atende com linguagem humanizada e faz handoff suave para o atendente humano quando necessário.',
-      image: '/assets/solucoes/conciergia-equipe.jpg',
+      image: '/assets/solucoes/conciergia-equipe.webp',
       imageLabel: 'Equipe de atendimento usando o painel da ConciergIA',
       points: [
         { title: '+ Agilidade', text: 'Respostas em menos de 1 minuto e atendimento 24/7 — a IA resolve as rotinas e o time foca no complexo.' },
@@ -569,7 +569,7 @@ export const solutionDetails = {
       author: 'Diretora de Operações',
       role: 'Rede de clínicas',
       org: '12 unidades',
-      photo: '/assets/depoimentos/genericos/mulher-adulta-branca.jpg',
+      photo: '/assets/depoimentos/genericos/mulher-adulta-branca.webp',
     },
 
     // 6 — Como funciona
@@ -655,17 +655,17 @@ export const solutionDetails = {
       titleAccent: 'recomenda',
       items: [
         {
-          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.png',
+          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.webp',
           author: 'Equipe de Recepção', role: 'Atendimento', location: 'Recife/PE',
           quote: 'Centralizamos todo o atendimento no WhatsApp e a diferença foi imediata: menos ligações perdidas e pacientes muito mais satisfeitos.',
         },
         {
-          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.jpg',
+          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.webp',
           author: 'Equipe de Atendimento', role: 'Contabilidade', location: 'João Pessoa/PB',
           quote: 'Atendimento e telefonia funcionando juntos mudaram nossa rotina. Hoje respondemos os clientes muito mais rápido.',
         },
         {
-          org: 'Guaraves', logo: '/assets/clientes/guaraves.png',
+          org: 'Guaraves', logo: '/assets/clientes/guaraves.webp',
           author: 'Coordenação', role: 'Operações', location: 'Guarabira/PB',
           quote: 'Com a telefonia em nuvem integramos várias unidades em um só número. Ganhamos organização e reduzimos custos.',
         },
@@ -739,9 +739,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/pabx-central.jpg',
+      horizontalImage: '/assets/solucoes/pabx-central.webp',
       horizontalImageLabel: 'PABX em Nuvem da Zênite com ramais, URA e aplicativo softphone',
-      verticalImage: '/assets/solucoes/pabx-atendente-vertical.jpg',
+      verticalImage: '/assets/solucoes/pabx-atendente-vertical.webp',
       verticalImageLabel: 'Colaboradora atendendo ligações com headset pelo PABX em Nuvem',
       metric: {
         count: 2800,
@@ -749,10 +749,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'há mais de 34 anos em telecom',
         logos: [
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/francisco.png', alt: 'Francisco' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/francisco.webp', alt: 'Francisco' },
         ],
       },
       testimonial: {
@@ -787,7 +787,7 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'PABX em Nuvem',
       desc: 'A central telefônica da Zênite que roda 100% em nuvem: ramais ilimitados, URA inteligente, gravação de chamadas e os seus números de sempre — recursos que antes exigiam servidor caro, ativados em poucos cliques.',
-      image: '/assets/solucoes/pabx-equipe.jpg',
+      image: '/assets/solucoes/pabx-equipe.webp',
       imageLabel: 'Equipe atendendo ligações pelo PABX em Nuvem',
       points: [
         { title: '+ Economia', text: 'Até 60% de redução no custo com telefonia tradicional, com tarifas fixas e sem surpresas.' },
@@ -802,7 +802,7 @@ export const solutionDetails = {
       author: 'Coordenação de Operações',
       role: 'Indústria',
       org: 'Guaraves',
-      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.jpg',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.webp',
     },
 
     // 6 — Como funciona
@@ -888,7 +888,7 @@ export const solutionDetails = {
       titleAccent: 'recomenda',
       items: [
         {
-          org: 'Guaraves', logo: '/assets/clientes/guaraves.png',
+          org: 'Guaraves', logo: '/assets/clientes/guaraves.webp',
           author: 'Coordenação', role: 'Operações', location: 'Guarabira/PB',
           quote: 'Com o PABX em nuvem integramos várias unidades em um só número. Ganhamos organização e reduzimos custos de telefonia.',
         },
@@ -898,7 +898,7 @@ export const solutionDetails = {
           quote: 'A telefonia em nuvem deu à clínica uma cara profissional. Nunca mais perdemos uma chamada e o suporte da Zênite é sempre rápido.',
         },
         {
-          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.jpg',
+          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.webp',
           author: 'Equipe de Atendimento', role: 'Contabilidade', location: 'João Pessoa/PB',
           quote: 'Atendimento e telefonia funcionando juntos mudaram nossa rotina. Hoje respondemos os clientes muito mais rápido.',
         },
@@ -974,10 +974,10 @@ export const solutionDetails = {
     proofGrid: {
       video: {
         youtubeId: 'jaawhSB8ahA',
-        poster: '/assets/depoimentos/new-way-controle-acesso.jpg',
+        poster: '/assets/depoimentos/new-way-controle-acesso.webp',
         label: 'Depoimento · Colégio New Way',
       },
-      verticalImage: '/assets/solucoes/escolas-painel-chamada.png',
+      verticalImage: '/assets/solucoes/escolas-painel-chamada.webp',
       verticalImageLabel: 'Painel de chamada escolar exibindo o aluno chamado na saída da escola',
       verticalImagePos: '43% center',
       metric: {
@@ -989,7 +989,7 @@ export const solutionDetails = {
           { src: '/assets/clientes/colegio-gge.webp', alt: 'Colégio GGE' },
           { src: '/assets/clientes/colegio-ina.webp', alt: 'Colégio INA' },
           { src: '/assets/clientes/colegio-iso.webp', alt: 'Colégio ISO' },
-          { src: '/assets/clientes/colegio-new-way.png', alt: 'Colégio New Way' },
+          { src: '/assets/clientes/colegio-new-way.webp', alt: 'Colégio New Way' },
         ],
       },
       testimonial: {
@@ -1023,7 +1023,7 @@ export const solutionDetails = {
       title: 'GuardIA para ',
       titleAccent: 'Escolas',
       desc: 'Segurança inteligente com gestão sem esforço: da portaria ao relatório, controle total com inteligência artificial. A IA identifica cada aluno em 0,3 segundo — mesmo com óculos, boné ou mudança de visual.',
-      image: '/assets/solucoes/escolas-pai-filha.png',
+      image: '/assets/solucoes/escolas-pai-filha.webp',
       imageLabel: 'Pai recebendo a filha de braços abertos na saída da escola',
       imagePos: '58% center',
       points: [
@@ -1040,7 +1040,7 @@ export const solutionDetails = {
       author: 'Coordenação Administrativa',
       role: 'Educação',
       org: 'Instituição de ensino',
-      photo: '/assets/depoimentos/genericos/mulher-meia-idade-preta.jpg',
+      photo: '/assets/depoimentos/genericos/mulher-meia-idade-preta.webp',
     },
 
     // 6 — Como funciona
@@ -1131,7 +1131,7 @@ export const solutionDetails = {
           quote: 'A tranquilidade que temos agora é impagável. Sabemos exatamente quem entra e sai da escola, e os pais recebem tudo em tempo real.',
         },
         {
-          org: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.png',
+          org: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.webp',
           author: 'Gardênia', role: 'Coordenadora Administrativa', location: 'João Pessoa/PB',
           quote: 'A segurança da nossa escola mudou de patamar. Hoje sabemos exatamente quem entra e sai, em tempo real, e sem burocracia para as famílias.',
         },
@@ -1217,11 +1217,11 @@ export const solutionDetails = {
       // Vídeo em formato vertical → ocupa o slot vertical (col. 3) do grid.
       video: {
         youtubeId: 'bBnqHcicm-E',
-        poster: '/assets/depoimentos/whatsapp-multiatendimento-video-vertical.jpg',
+        poster: '/assets/depoimentos/whatsapp-multiatendimento-video-vertical.webp',
         label: 'WhatsApp Multiatendimento com IA na prática',
         orientation: 'vertical',
       },
-      horizontalImage: '/assets/solucoes/whatsapp-ia-atendimento.png',
+      horizontalImage: '/assets/solucoes/whatsapp-ia-atendimento.webp',
       horizontalImageLabel: 'Smartphone exibindo conversa com a ZIPY IA no WhatsApp',
       metric: {
         count: 2800,
@@ -1229,10 +1229,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/dra-fabiola-dunda.png', alt: 'Dra. Fabíola Dunda' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/dra-fabiola-dunda.webp', alt: 'Dra. Fabíola Dunda' },
         ],
       },
       testimonial: {
@@ -1267,7 +1267,7 @@ export const solutionDetails = {
       title: 'WhatsApp com ',
       titleAccent: 'IA da Zênite',
       desc: 'Mais que um chatbot: a ZIPY IA entende contexto e intenção, mantém o tom da sua marca e resolve o que antes só humano resolvia — nativa no WhatsApp oficial da sua empresa.',
-      image: '/assets/solucoes/conciergia-atendimento-ia.png',
+      image: '/assets/solucoes/conciergia-atendimento-ia.webp',
       imageLabel: 'Painel do WhatsApp multiatendimento da Zênite com a ZIPY IA',
       points: [
         { title: '+ Vendas', text: 'A IA qualifica leads, agenda, envia boletos e recupera carrinhos — nenhuma oportunidade escapa.' },
@@ -1282,7 +1282,7 @@ export const solutionDetails = {
       author: 'Equipe Clínica Top',
       role: 'Saúde · WhatsApp com IA',
       org: 'Clínica Top',
-      photo: '/assets/depoimentos/genericos/mulher-jovem-preta.jpg',
+      photo: '/assets/depoimentos/genericos/mulher-jovem-preta.webp',
     },
 
     // 6 — Como funciona
@@ -1368,12 +1368,12 @@ export const solutionDetails = {
       titleAccent: 'recomenda',
       items: [
         {
-          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.png',
+          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.webp',
           author: 'Equipe Clínica Top', role: 'Saúde', location: 'João Pessoa/PB',
           quote: 'Centralizamos todo o atendimento no WhatsApp e a diferença foi imediata: menos ligações perdidas e pacientes muito mais satisfeitos.',
         },
         {
-          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.jpg',
+          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.webp',
           author: 'Equipe de Atendimento', role: 'Contabilidade', location: 'João Pessoa/PB',
           quote: 'Atendimento e telefonia funcionando juntos mudaram nossa rotina. Hoje respondemos os clientes muito mais rápido.',
         },
@@ -1452,11 +1452,11 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/camaras-frias-horizontal.png',
+      horizontalImage: '/assets/solucoes/camaras-frias-horizontal.webp',
       horizontalImageLabel: 'Operador conferindo o estoque em câmara fria com sensor de temperatura da Zênite na parede',
       // Mantém o sensor Zênite (borda esquerda da foto) visível no corte ~4:3 do desktop.
       horizontalImagePos: '20% center',
-      verticalImage: '/assets/solucoes/camaras-frias-vertical.png',
+      verticalImage: '/assets/solucoes/camaras-frias-vertical.webp',
       verticalImageLabel: 'Gestor acompanhando a temperatura de cada câmara fria pelo aplicativo da Zênite',
       metric: {
         count: 2800,
@@ -1464,10 +1464,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/dra-fabiola-dunda.png', alt: 'Dra. Fabíola Dunda' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/dra-fabiola-dunda.webp', alt: 'Dra. Fabíola Dunda' },
         ],
       },
       testimonial: {
@@ -1502,7 +1502,7 @@ export const solutionDetails = {
       title: 'Monitoramento de ',
       titleAccent: 'Câmaras Frias',
       desc: 'A solução IoT da Zênite que vigia suas câmaras, freezers e balcões refrigerados sem parar: sensores sem fio enviam as leituras para a nuvem, e qualquer variação fora da faixa segura vira alerta imediato no seu celular.',
-      image: '/assets/solucoes/camaras-frias-solucao.png',
+      image: '/assets/solucoes/camaras-frias-solucao.webp',
       imageLabel: 'Colaborador trabalhando em câmara fria enquanto o painel da Zênite exibe alerta de tempo de permanência',
       points: [
         { title: '+ Proteção', text: 'Problemas detectados em minutos — antes de virarem prejuízo no estoque.' },
@@ -1517,7 +1517,7 @@ export const solutionDetails = {
       author: 'Coordenação de Operações',
       role: 'Indústria de alimentos',
       org: 'Guaraves',
-      photo: '/assets/depoimentos/genericos/homem-jovem-pardo.jpg',
+      photo: '/assets/depoimentos/genericos/homem-jovem-pardo.webp',
     },
 
     // 6 — Como funciona
@@ -1603,12 +1603,12 @@ export const solutionDetails = {
       titleAccent: 'não perde estoque',
       items: [
         {
-          org: 'Guaraves', logo: '/assets/clientes/guaraves.png',
+          org: 'Guaraves', logo: '/assets/clientes/guaraves.webp',
           author: 'Coordenação', role: 'Operações', location: 'Guarabira/PB',
           quote: 'Monitoramos as câmaras de todas as unidades em um só painel. Qualquer variação de temperatura, a equipe fica sabendo na hora.',
         },
         {
-          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.png',
+          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.webp',
           author: 'Equipe da Clínica', role: 'Saúde', location: 'Recife/PE',
           quote: 'Vacinas e medicamentos exigem temperatura controlada. Com os alertas automáticos, ganhamos segurança e tranquilidade para a equipe.',
         },
@@ -1687,9 +1687,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/avant-rh-ponto-eletronico.png',
+      horizontalImage: '/assets/solucoes/avant-rh-ponto-eletronico.webp',
       horizontalImageLabel: 'Colaborador registrando o ponto no terminal facial do Avant RH',
-      verticalImage: '/assets/solucoes/avant-rh-ponto-app.jpg',
+      verticalImage: '/assets/solucoes/avant-rh-ponto-app.webp',
       verticalImageLabel: 'Colaboradora registrando o ponto pelo aplicativo do Avant RH',
       metric: {
         count: 2800,
@@ -1697,10 +1697,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/colegio-new-way.png', alt: 'Colégio New Way' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/colegio-new-way.webp', alt: 'Colégio New Way' },
         ],
       },
       testimonial: {
@@ -1735,7 +1735,7 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'Avant RH',
       desc: 'A plataforma de gestão de jornada da Zênite: o colaborador registra o ponto por reconhecimento facial, biometria, aplicativo ou navegador, e o sistema calcula horas, extras e banco de horas automaticamente — com relatórios prontos para a folha e conformidade com a legislação.',
-      image: '/assets/solucoes/avant-rh-ponto-saude.jpg',
+      image: '/assets/solucoes/avant-rh-ponto-saude.webp',
       imageLabel: 'Colaboradora registrando o ponto no terminal facial do Avant RH em unidade de saúde',
       points: [
         { title: '+ Conformidade', text: 'Registros precisos e auditáveis, em dia com a legislação trabalhista e a LGPD.' },
@@ -1750,7 +1750,7 @@ export const solutionDetails = {
       author: 'Gestão de Pessoas',
       role: 'Operações',
       org: 'Indústria parceira',
-      photo: '/assets/depoimentos/genericos/mulher-meia-idade-branca.jpg',
+      photo: '/assets/depoimentos/genericos/mulher-meia-idade-branca.webp',
     },
 
     // 6 — Como funciona
@@ -1836,17 +1836,17 @@ export const solutionDetails = {
       titleAccent: 'recomenda',
       items: [
         {
-          org: 'Guaraves', logo: '/assets/clientes/guaraves.png',
+          org: 'Guaraves', logo: '/assets/clientes/guaraves.webp',
           author: 'Gestão de Pessoas', role: 'Operações', location: 'Guarabira/PB',
           quote: 'Com turnos diferentes em várias unidades, o ponto era um desafio diário. Hoje acompanhamos tudo em um painel e a folha fecha sem surpresas.',
         },
         {
-          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.jpg',
+          org: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.webp',
           author: 'Equipe de Atendimento', role: 'Contabilidade', location: 'João Pessoa/PB',
           quote: 'Os relatórios chegam prontos e auditáveis. O fechamento da folha dos nossos clientes ficou muito mais rápido e seguro.',
         },
         {
-          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.png',
+          org: 'Clínica Top', logo: '/assets/clientes/clinica-top.webp',
           author: 'Equipe da Clínica', role: 'Saúde', location: 'Recife/PE',
           quote: 'Plantões e escalas deixaram de ser dor de cabeça. Cada registro é preciso e a equipe confia no espelho de ponto.',
         },
@@ -1920,9 +1920,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/avant-charge-recarga.jpg',
+      horizontalImage: '/assets/solucoes/avant-charge-recarga.webp',
       horizontalImageLabel: 'Veículo elétrico sendo carregado em estação de recarga',
-      verticalImage: '/assets/solucoes/avant-charge-conectando.jpg',
+      verticalImage: '/assets/solucoes/avant-charge-conectando.webp',
       verticalImageLabel: 'Cliente conectando o carregador Avant Charge ao carro elétrico',
       metric: {
         count: 2800,
@@ -1930,10 +1930,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/colegio-new-way.png', alt: 'Colégio New Way' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/colegio-new-way.webp', alt: 'Colégio New Way' },
         ],
       },
       testimonial: {
@@ -1968,7 +1968,7 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'Avant Charge',
       desc: 'As estações de recarga da Zênite para estabelecimentos, condomínios e frotas: instalação flexível que se adapta a qualquer espaço, gestão inteligente de carga conforme a demanda e cobrança automática por sessão — tudo acompanhado pelo aplicativo.',
-      image: '/assets/solucoes/avant-charge-estacao.png',
+      image: '/assets/solucoes/avant-charge-estacao.webp',
       imageLabel: 'Estação Avant Charge instalada no estacionamento do estabelecimento',
       points: [
         { title: '+ Receita', text: 'A recarga é cobrada automaticamente por sessão — o carregador se paga e vira fonte de receita.' },
@@ -1983,7 +1983,7 @@ export const solutionDetails = {
       author: 'Gestão',
       role: 'Comércio e serviços',
       org: 'Estabelecimento parceiro',
-      photo: '/assets/depoimentos/genericos/homem-jovem-branco.jpg',
+      photo: '/assets/depoimentos/genericos/homem-jovem-branco.webp',
     },
 
     // 6 — Como funciona
@@ -2153,9 +2153,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/predio-lobby-premium.jpg',
+      horizontalImage: '/assets/solucoes/predio-lobby-premium.webp',
       horizontalImageLabel: 'Lobby de acesso premium com controle facial do Prédio Inteligente',
-      verticalImage: '/assets/solucoes/predio-lazer-premium.jpg',
+      verticalImage: '/assets/solucoes/predio-lazer-premium.webp',
       verticalImageLabel: 'Área de lazer premium com automação de cenários',
       metric: {
         count: 2800,
@@ -2163,10 +2163,10 @@ export const solutionDetails = {
         label: 'clientes atendidos',
         sub: 'em todo o Brasil',
         logos: [
-          { src: '/assets/clientes/guaraves.png', alt: 'Guaraves' },
-          { src: '/assets/clientes/clinica-top.png', alt: 'Clínica Top' },
-          { src: '/assets/clientes/assessoria.jpg', alt: 'Assessoria Contábil' },
-          { src: '/assets/clientes/colegio-new-way.png', alt: 'Colégio New Way' },
+          { src: '/assets/clientes/guaraves.webp', alt: 'Guaraves' },
+          { src: '/assets/clientes/clinica-top.webp', alt: 'Clínica Top' },
+          { src: '/assets/clientes/assessoria.webp', alt: 'Assessoria Contábil' },
+          { src: '/assets/clientes/colegio-new-way.webp', alt: 'Colégio New Way' },
         ],
       },
       testimonial: {
@@ -2201,7 +2201,7 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'Prédio Inteligente',
       desc: 'O modelo Zênite Tech em três pilares: acesso e circulação inteligente, segurança ativa com IA (GuardIA) e conforto com eficiência operacional — planejado na planta, entregue equipado e evoluindo depois da obra.',
-      image: '/assets/solucoes/predio-automacao.jpg',
+      image: '/assets/solucoes/predio-automacao.webp',
       imageLabel: 'Painel de automação residencial na parede do apartamento',
       points: [
         { title: '+ Valorização', text: 'Diferenciação imediata no stand, menos objeções e VGV protegido por 3–4 anos.' },
@@ -2216,7 +2216,7 @@ export const solutionDetails = {
       author: 'Incorporadora parceira',
       role: 'Alto padrão',
       org: 'João Pessoa/PB',
-      photo: '/assets/depoimentos/genericos/homem-jovem-branco-2.jpg',
+      photo: '/assets/depoimentos/genericos/homem-jovem-branco-2.webp',
     },
 
     // 6 — Como funciona

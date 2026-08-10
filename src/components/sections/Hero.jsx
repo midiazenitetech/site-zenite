@@ -8,7 +8,11 @@ import Brands from './Brands'
 import { MouseParallax, Floaty } from '../ui/Parallax'
 import { Dots, PlusMark, RadarPulse } from '../ui/Decor'
 
-const HERO_IMG = '/assets/hero/mockups-hero-home-zenite.png'
+const HERO_IMG = '/assets/hero/mockups-hero-home-zenite.webp'
+// Dimensões do arquivo. Vão nos atributos width/height da <img> para o navegador
+// reservar o espaço e não empurrar o resto da página quando a imagem carrega.
+const HERO_IMG_W = 1600
+const HERO_IMG_H = 999
 
 // Card flutuante de notificação — mesma linguagem dos "selos" das ilustrações de
 // solução (card branco + chip navy com ícone ciano), agora em HTML sobre os
@@ -129,6 +133,13 @@ export default function Hero() {
           alt=""
           aria-hidden="true"
           draggable="false"
+          // Dimensões reais do arquivo: o navegador reserva o espaço antes de a
+          // imagem chegar (sem isso o conteúdo abaixo "pula"). É o elemento de
+          // LCP da página, por isso a prioridade alta em vez de lazy.
+          width={HERO_IMG_W}
+          height={HERO_IMG_H}
+          fetchPriority="high"
+          decoding="async"
           className="mx-auto mt-8 block w-full max-w-md select-none lg:hidden"
         />
 
@@ -169,6 +180,10 @@ export default function Hero() {
             alt=""
             aria-hidden="true"
             style={reduce ? undefined : { y: imgY }}
+            width={HERO_IMG_W}
+            height={HERO_IMG_H}
+            fetchPriority="high"
+            decoding="async"
             className="block w-full select-none"
             draggable="false"
           />

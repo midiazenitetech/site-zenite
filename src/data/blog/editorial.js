@@ -1,6 +1,6 @@
 // Curadoria EDITORIAL da home do blog (/blog).
 // A home não lista tudo: destaca pouco e bem. Editar aqui = mudar a vitrine.
-import { blogPosts } from './posts'
+import { blogPosts } from './posts.js'
 
 // "Em alta" — escolhas editoriais (títulos de apelo amplo, um por tema).
 // Se um slug sair do ar ou já estiver em outra seção, o preenchimento

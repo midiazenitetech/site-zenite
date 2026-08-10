@@ -9,9 +9,9 @@ import { Dots } from '../ui/Decor'
 import AnimatedCounter from '../ui/AnimatedCounter'
 
 const gallery = [
-  { src: '/assets/ambientes/fachada.png', alt: 'Fachada da sede da Zênite Tech' },
-  { src: '/assets/ambientes/recepcao.png', alt: 'Recepção da Zênite Tech' },
-  { src: '/assets/ambientes/sala-de-reuniao.png', alt: 'Sala de reunião da Zênite Tech' },
+  { src: '/assets/ambientes/fachada.webp', alt: 'Fachada da sede da Zênite Tech' },
+  { src: '/assets/ambientes/recepcao.webp', alt: 'Recepção da Zênite Tech' },
+  { src: '/assets/ambientes/sala-de-reuniao.webp', alt: 'Sala de reunião da Zênite Tech' },
 ]
 
 // Posições da pilha: frente, meio, fundo. As fotos giram entre elas.

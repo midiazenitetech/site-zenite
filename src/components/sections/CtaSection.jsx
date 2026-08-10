@@ -6,7 +6,7 @@ import { paths } from '../../data/links'
 import { fadeUp, stagger, reveal } from '../../lib/motion'
 import { Dots, RadarPulse } from '../ui/Decor'
 
-const bg = '/assets/ambientes/recepcao.png'
+const bg = '/assets/ambientes/recepcao.webp'
 
 export default function CtaSection() {
   return (
@@ -21,6 +21,10 @@ export default function CtaSection() {
           src={bg}
           alt=""
           aria-hidden="true"
+          // Fundo decorativo do fim da página, desfocado e coberto por um véu de
+          // 85%: não precisa competir com o conteúdo da primeira tela.
+          loading="lazy"
+          decoding="async"
           className="absolute inset-0 h-full w-full scale-105 object-cover blur-[2px]"
         />
         <div className="absolute inset-0 bg-brand-900/85" aria-hidden="true" />

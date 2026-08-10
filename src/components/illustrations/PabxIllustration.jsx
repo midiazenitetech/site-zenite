@@ -62,17 +62,17 @@ export default function PabxIllustration({ className = '' }) {
         <line x1="285" y1="200" x2="285" y2="290" />
         <line x1="332" y1="196" x2="406" y2="288" />
       </g>
-      <motion.circle
+      <motion.circle cx="238" cy="198"
         r="3.5" fill={CYAN}
         animate={{ cx: [238, 168], cy: [198, 284], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
       />
-      <motion.circle
+      <motion.circle cx="285" cy="202"
         r="3.5" fill={CYAN}
         animate={{ cx: [285, 285], cy: [202, 286], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut', delay: 0.6 }}
       />
-      <motion.circle
+      <motion.circle cx="332" cy="198"
         r="3.5" fill={CYAN}
         animate={{ cx: [332, 402], cy: [198, 284], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut', delay: 1.2 }}

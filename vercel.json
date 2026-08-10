@@ -1,6 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "comment": "SPA: rotas do app caem no index.html. O negative lookahead evita capturar caminhos com extensão (robots.txt, sitemap.xml, imagens) — sem ele, um arquivo estático ausente devolveria o HTML do site com status 200, que foi o que quebrou o robots.txt.",
+      "source": "/((?!.*\\.[a-zA-Z0-9]+$).*)",
+      "destination": "/index.html"
+    }
   ]
 }

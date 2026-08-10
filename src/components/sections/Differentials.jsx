@@ -5,7 +5,7 @@ import { differentials } from '../../data/content'
 import { paths } from '../../data/links'
 import { fadeUp, stagger, reveal } from '../../lib/motion'
 
-const imagem = '/assets/diferenciais/aperto-de-mao-corporativo.jpg'
+const imagem = '/assets/diferenciais/aperto-de-mao-corporativo.webp'
 
 // Cantos em "L" que emolduram a foto (acento gráfico da marca, em ciano).
 function CornerMarks() {

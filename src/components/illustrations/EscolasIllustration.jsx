@@ -136,7 +136,7 @@ export default function EscolasIllustration({ className = '' }) {
 
       {/* ---------- Sinal do totem até o celular ---------- */}
       <line x1="312" y1="166" x2="418" y2="268" stroke={CYAN} strokeWidth="2" strokeDasharray="2 7" strokeLinecap="round" opacity="0.6" />
-      <motion.circle
+      <motion.circle cx="316" cy="170"
         r="3.5"
         fill={CYAN}
         animate={{ cx: [316, 414], cy: [170, 264], opacity: [0, 1, 0] }}

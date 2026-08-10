@@ -11,7 +11,7 @@ import {
   Search, Wrench, HandCoins, LifeBuoy,
   BellRing, ShieldCheck, Users, MessageCircle, PhoneCall,
 } from 'lucide-react'
-import { paths } from './links'
+import { paths } from './links.js'
 
 export const segmentDetails = {
   condominios: {
@@ -100,7 +100,7 @@ export const segmentDetails = {
         'Mais segurança para quem mora e menos preocupação para quem administra. Hoje sei exatamente quem entra e sai, e o custo com portaria caiu.',
       name: 'Síndico',
       role: 'Condomínio residencial',
-      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.jpg',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.webp',
     },
 
     faq: {
@@ -137,7 +137,7 @@ export const segmentDetails = {
       titleAccent: 'escola',
       subtitle:
         'Reconhecimento facial na portaria, aviso instantâneo para os pais e controle total de quem entra e sai. A tecnologia da Zênite protege os alunos e organiza a rotina escolar — sem obras e sem parar as aulas.',
-      image: '/assets/solucoes/escolas-pai-filha.png',
+      image: '/assets/solucoes/escolas-pai-filha.webp',
       imageAlt: 'Pai recebendo a filha na saída da escola',
       pills: [
         { label: 'Portaria com facial', className: '-left-4 top-[7%]' },
@@ -205,7 +205,7 @@ export const segmentDetails = {
         'A segurança da nossa escola mudou de patamar. Hoje sabemos exatamente quem entra e sai, em tempo real, e sem burocracia para as famílias.',
       name: 'Gardênia Sabóia',
       role: 'Coordenadora · Colégio New Way',
-      photo: '/assets/depoimentos/reels/gardenia-newway.jpg',
+      photo: '/assets/depoimentos/reels/gardenia-newway.webp',
     },
 
     faq: {
@@ -241,7 +241,7 @@ export const segmentDetails = {
       titleAccent: 'clínica',
       subtitle:
         'Agendamento no WhatsApp com IA, telefonia profissional e controle de acesso seguro para o ambiente de saúde. Menos ligações perdidas, mais pacientes atendidos — com quem entrega tecnologia há mais de 34 anos.',
-      image: '/assets/segmentos/clinicas-recepcao-ubs.png',
+      image: '/assets/segmentos/clinicas-recepcao-ubs.webp',
       imageAlt: 'Recepção de unidade de saúde com painel de senha e guichês de atendimento',
       pills: [
         { label: 'Agendamento por WhatsApp', className: '-left-4 top-[7%]' },
@@ -256,11 +256,11 @@ export const segmentDetails = {
       eyebrow: 'Em resumo',
       titleLead: 'Uma clínica inteira, ',
       titleAccent: 'sob controle',
-      image: '/assets/segmentos/clinicas-senha-chamada.png',
+      image: '/assets/segmentos/clinicas-senha-chamada.webp',
       imageAlt: 'Sala de espera de clínica com painel de senha e chamada',
       // ⚠️ PLACEHOLDER: foto genérica de atendente (call-center) — trocar por foto real
       // da recepção de uma clínica quando o cliente enviar.
-      imageVertical: '/assets/solucoes/conciergia-atendente.jpg',
+      imageVertical: '/assets/solucoes/conciergia-atendente.webp',
       imageVerticalAlt: 'Recepcionista atendendo pacientes por telefone',
       metricA: { value: 70, suffix: '%', label: 'das dúvidas resolvidas pela IA, 24h por dia', note: 'sem ocupar a recepção' },
       metricB: { value: 40, suffix: '%', label: 'menos no tempo médio de atendimento' },
@@ -275,7 +275,7 @@ export const segmentDetails = {
         'Da primeira mensagem do paciente ao pós-consulta, uma só plataforma para atender melhor, não perder contatos e proteger dados sensíveis — com gente de verdade do seu lado no dia a dia.',
       // ⚠️ PLACEHOLDER: foto genérica de atendente — trocar por foto real de
       // profissional/recepção de clínica quando o cliente enviar.
-      image: '/assets/solucoes/pabx-atendente.jpg',
+      image: '/assets/solucoes/pabx-atendente.webp',
       imageAlt: 'Atendente de clínica sorrindo durante um atendimento',
       items: [
         { icon: MessageCircle, title: 'Agendamento no WhatsApp com IA', text: 'A IA conversa, tira dúvidas e agenda 24h por dia — a recepção para de repetir o mesmo e o paciente marca sozinho, na hora.' },
@@ -313,7 +313,7 @@ export const segmentDetails = {
         'Centralizamos o atendimento no WhatsApp e a diferença foi imediata: menos ligações perdidas e pacientes muito mais satisfeitos.',
       name: 'Diretora de Operações',
       role: 'Rede de clínicas',
-      photo: '/assets/depoimentos/genericos/mulher-adulta-branca.jpg',
+      photo: '/assets/depoimentos/genericos/mulher-adulta-branca.webp',
     },
 
     faq: {
@@ -351,7 +351,7 @@ export const segmentDetails = {
         'Atendimento por WhatsApp com IA, telefonia profissional, controle de acesso e ponto eletrônico em uma só parceira. Menos cliente perdido, mais operação sob controle — com quem entrega tecnologia há mais de 34 anos.',
       // ⚠️ PLACEHOLDER (Unsplash): PDV/varejo demonstrativo — trocar por foto real
       // de um cliente do segmento quando o cliente enviar.
-      image: '/assets/segmentos/comercio-servicos-demo.jpg',
+      image: '/assets/segmentos/comercio-servicos-demo.webp',
       imageAlt: 'Atendente finalizando uma venda em um terminal de pagamento',
       pills: [
         { label: 'Atendimento com IA', className: '-left-4 top-[7%]' },
@@ -368,9 +368,9 @@ export const segmentDetails = {
       titleAccent: 'sob controle',
       // ⚠️ PLACEHOLDERS: fotos genéricas de equipe/atendimento — trocar por fotos
       // reais do segmento quando o cliente enviar.
-      image: '/assets/solucoes/pabx-equipe.jpg',
+      image: '/assets/solucoes/pabx-equipe.webp',
       imageAlt: 'Equipe de atendimento trabalhando com headsets em um escritório',
-      imageVertical: '/assets/solucoes/pabx-atendente-vertical.jpg',
+      imageVertical: '/assets/solucoes/pabx-atendente-vertical.webp',
       imageVerticalAlt: 'Atendente com headset falando com um cliente',
       metricA: { value: 70, suffix: '%', label: 'das dúvidas resolvidas pela IA, 24h por dia', note: 'sem ocupar a equipe' },
       metricB: { value: 40, suffix: '%', label: 'menos no tempo médio de atendimento' },
@@ -383,7 +383,7 @@ export const segmentDetails = {
       titleAccent: 'não pode parar',
       intro:
         'Do primeiro contato do cliente ao fechamento do caixa, uma só plataforma para vender mais, não perder atendimento e manter a operação segura — com gente de verdade do seu lado no dia a dia.',
-      image: '/assets/solucoes/conciergia-equipe.jpg',
+      image: '/assets/solucoes/conciergia-equipe.webp',
       imageAlt: 'Equipe de atendimento em uma operação de comércio e serviços',
       items: [
         { icon: MessageCircle, title: 'Atendimento no WhatsApp com IA', text: 'A IA conversa, tira dúvidas e vende 24h por dia — a equipe para de repetir o mesmo e nenhum cliente fica sem resposta.' },
@@ -421,7 +421,7 @@ export const segmentDetails = {
         'Centralizamos o atendimento no WhatsApp e a telefonia com a Zênite: paramos de perder cliente por ligação não atendida e a equipe rende muito mais.',
       name: 'Proprietário',
       role: 'Rede de lojas',
-      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.jpg',
+      photo: '/assets/depoimentos/genericos/homem-meia-idade-branco.webp',
     },
 
     faq: {

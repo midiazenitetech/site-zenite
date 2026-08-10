@@ -124,7 +124,7 @@ export default function ConciergIllustration({ className = '' }) {
 
       {/* ---------- Sinal do card de ligação até o painel ---------- */}
       <line x1="224" y1="236" x2="330" y2="180" stroke={CYAN} strokeWidth="2" strokeDasharray="2 7" strokeLinecap="round" opacity="0.55" />
-      <motion.circle
+      <motion.circle cx="228" cy="233"
         r="3.5"
         fill={CYAN}
         animate={{ cx: [228, 324], cy: [233, 184], opacity: [0, 1, 0] }}

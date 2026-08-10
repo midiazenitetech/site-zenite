@@ -127,12 +127,12 @@ export default function PredioInteligenteIllustration({ className = '' }) {
         <path d="M322 236 C 348 190 380 150 414 128" fill="none" />
         <path d="M406 130 C 340 148 268 132 216 118" fill="none" />
       </g>
-      <motion.circle
+      <motion.circle cx="324" cy="234"
         r="3.5" fill={CYAN}
         animate={{ cx: [324, 410], cy: [234, 130], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
       />
-      <motion.circle
+      <motion.circle cx="404" cy="131"
         r="3.5" fill={CYAN}
         animate={{ cx: [404, 220], cy: [131, 118], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut', delay: 0.9 }}

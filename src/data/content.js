@@ -16,7 +16,7 @@
   LifeBuoy,
   MonitorPlay,
 } from 'lucide-react'
-import { paths, segmentosRoutes, social, contato } from './links'
+import { paths, segmentosRoutes, social, contato } from './links.js'
 
 // Navegação principal. `to` = rota interna (SPA); `external: true` abre o site oficial.
 export const nav = [
@@ -47,7 +47,7 @@ export const solutions = [
     description:
       'WhatsApp, redes sociais e central telefônica em um único painel — com IA que atende, responde e qualifica clientes automaticamente, 24/7.',
     icon: Headset,
-    image: '/assets/solucoes/conciergia-atendimento-ia.png',
+    image: '/assets/solucoes/conciergia-atendimento-ia.webp',
     tags: ['IA', 'WhatsApp', 'Telefonia'],
     href: paths.faleConosco,
     featured: true,
@@ -60,7 +60,7 @@ export const solutions = [
     description:
       'A ZIPY IA conversa, qualifica, agenda e vende pelo WhatsApp 24h por dia — API oficial Meta, múltiplos atendentes em um único número.',
     icon: MessageCircle,
-    image: '/assets/solucoes/conciergia-atendente.jpg',
+    image: '/assets/solucoes/conciergia-atendente.webp',
     tags: ['Chatbot', 'IA', 'CRM'],
     href: paths.faleConosco,
     featured: true,
@@ -73,7 +73,7 @@ export const solutions = [
     description:
       'Ramais ilimitados, URA e gravação de chamadas sem central física. Escale a comunicação com qualidade de operadora.',
     icon: PhoneCall,
-    image: '/assets/solucoes/pabx-atendente.jpg',
+    image: '/assets/solucoes/pabx-atendente.webp',
     tags: ['VoIP', 'Ramais', 'URA'],
     href: paths.faleConosco,
   },
@@ -84,7 +84,7 @@ export const solutions = [
     description:
       'Vídeo-monitoramento inteligente que detecta eventos e dispara alertas em tempo real para proteger a sua operação.',
     icon: Cctv,
-    image: '/assets/solucoes/guardia-catraca-horizontal.png',
+    image: '/assets/solucoes/guardia-catraca-horizontal.webp',
     tags: ['Vídeo', 'IA', 'Alertas'],
     href: paths.faleConosco,
     featured: true,
@@ -109,7 +109,7 @@ export const solutions = [
     description:
       'O responsável avisa que chegou pelo app, o aluno aparece no painel da escola e a saída só termina quando o sistema confirma a liberação.',
     icon: MonitorPlay,
-    image: '/assets/solucoes/painel-chamada-aluna.png',
+    image: '/assets/solucoes/painel-chamada-aluna.webp',
     tags: ['Educação', 'App', 'Painel'],
     href: paths.faleConosco,
   },
@@ -121,7 +121,7 @@ export const solutions = [
     description:
       'Sensores e alertas de temperatura para câmaras frias, garantindo a conformidade e evitando perdas de produtos.',
     icon: Snowflake,
-    image: '/assets/solucoes/camaras-frias-horizontal.png',
+    image: '/assets/solucoes/camaras-frias-horizontal.webp',
     tags: ['IoT', 'Sensores'],
     href: paths.faleConosco,
   },
@@ -132,7 +132,7 @@ export const solutions = [
     description:
       'Gestão de jornada e ponto eletrônico na nuvem, em conformidade com a legislação e com relatórios automáticos.',
     icon: UserCheck,
-    image: '/assets/solucoes/avant-rh-ponto-eletronico.png',
+    image: '/assets/solucoes/avant-rh-ponto-eletronico.webp',
     tags: ['RH', 'Compliance'],
     href: paths.faleConosco,
     featured: true,
@@ -144,7 +144,7 @@ export const solutions = [
     description:
       'Estações de recarga para veículos elétricos, com gestão de consumo e monitoramento remoto para frotas e estabelecimentos.',
     icon: PlugZap,
-    image: '/assets/solucoes/avant-charge-estacao.png',
+    image: '/assets/solucoes/avant-charge-estacao.webp',
     tags: ['EV', 'Sustentável'],
     href: paths.faleConosco,
     featured: true,
@@ -186,7 +186,7 @@ export const segments = [
     label: 'Condomínios',
     icon: Building2,
     href: segmentosRoutes.condominiosResidenciais,
-    image: '/assets/ambientes/fachada.png',
+    image: '/assets/ambientes/fachada.webp',
     description:
       'Portaria remota, prédio inteligente, recarga veicular e monitoramento para moradores e visitantes.',
     solutions: ['conciergia', 'guardia', 'avant-charge', 'predio-inteligente'],
@@ -196,7 +196,7 @@ export const segments = [
     label: 'Escolas',
     icon: GraduationCap,
     href: segmentosRoutes.escolas,
-    image: '/assets/segmentos/escolas.png',
+    image: '/assets/segmentos/escolas.webp',
     description:
       'Segurança escolar, controle de entrada e comunicação ágil com as famílias.',
     solutions: ['escolas', 'conciergia', 'avant-rh', 'whatsapp-com-ia'],
@@ -206,7 +206,7 @@ export const segments = [
     label: 'Clínicas',
     icon: HeartPulse,
     href: segmentosRoutes.consultoriosClinicas,
-    image: '/assets/ambientes/recepcao.png',
+    image: '/assets/ambientes/recepcao.webp',
     description:
       'Agendamento no WhatsApp com IA, telefonia profissional e acesso seguro para o ambiente de saúde.',
     solutions: ['whatsapp-com-ia', 'pabx', 'conciergia', 'avant-rh'],
@@ -218,7 +218,7 @@ export const segments = [
     href: segmentosRoutes.comercioIndustrias,
     // ⚠️ DEMONSTRATIVA (Unsplash): imagem de comércio/PDV como ilustração até o
     // cliente enviar uma foto real do segmento. Trocar quando disponível.
-    image: '/assets/segmentos/comercio-servicos-demo.jpg',
+    image: '/assets/segmentos/comercio-servicos-demo.webp',
     description:
       'Atendimento inteligente, telefonia, monitoramento e gestão de jornada para operações que não podem parar.',
     solutions: ['whatsapp-com-ia', 'pabx', 'guardia', 'avant-rh'],
@@ -238,17 +238,17 @@ export const differentials = [
 // /assets/plataforma).
 export const platformBenefits = [
   {
-    image: '/assets/plataforma/tudo-integrado.jpg',
+    image: '/assets/plataforma/tudo-integrado.webp',
     title: 'Tudo integrado',
     text: 'Acesso, comunicação, segurança e gestão conversando entre si, num só lugar.',
   },
   {
-    image: '/assets/plataforma/mais-eficiencia.jpg',
+    image: '/assets/plataforma/mais-eficiencia.webp',
     title: 'Mais eficiência',
     text: 'Menos ferramentas soltas e mais produtividade no dia a dia da sua equipe.',
   },
   {
-    image: '/assets/plataforma/lgpd.jpg',
+    image: '/assets/plataforma/lgpd.webp',
     title: 'Dados seguros',
     text: 'Infraestrutura em nuvem confiável e em conformidade com a LGPD.',
   },
@@ -260,35 +260,35 @@ export const testimonials = [
     client: 'Colégio New Way',
     segment: 'Educação',
     solution: 'Relógio de Ponto',
-    poster: '/assets/depoimentos/colegio-new-way-video.jpg',
+    poster: '/assets/depoimentos/colegio-new-way-video.webp',
     href: social.youtube,
   },
   {
     client: 'Roberto Peixoto Advocacia',
     segment: 'Jurídico',
     solution: 'WhatsApp e PABX',
-    poster: '/assets/depoimentos/roberto-peixoto-video.jpg',
+    poster: '/assets/depoimentos/roberto-peixoto-video.webp',
     href: social.youtube,
   },
   {
     client: 'Guaraves',
     segment: 'Indústria',
     solution: 'PABX em Nuvem',
-    poster: '/assets/depoimentos/guaraves-video.jpg',
+    poster: '/assets/depoimentos/guaraves-video.webp',
     href: social.youtube,
   },
   {
     client: 'Clínica do Coração',
     segment: 'Saúde',
     solution: 'PABX em Nuvem',
-    poster: '/assets/depoimentos/clinica-do-coracao-video.jpg',
+    poster: '/assets/depoimentos/clinica-do-coracao-video.webp',
     href: social.youtube,
   },
   {
     client: 'Assessoria Contábil',
     segment: 'Contabilidade',
     solution: 'PABX em Nuvem',
-    poster: '/assets/depoimentos/assessoria-contabil-video.jpg',
+    poster: '/assets/depoimentos/assessoria-contabil-video.webp',
     href: social.youtube,
   },
 ]
@@ -351,7 +351,7 @@ export const videoTestimonials = [
     name: 'Gardênia Sabóia',
     role: 'Coordenadora',
     org: 'Colégio New Way',
-    photo: '/assets/depoimentos/reels/gardenia-newway.jpg',
+    photo: '/assets/depoimentos/reels/gardenia-newway.webp',
     url: 'https://www.instagram.com/zenite.tech/reel/CzthWTULH5e/',
   },
   {
@@ -360,7 +360,7 @@ export const videoTestimonials = [
     name: 'Fabio Coutinho',
     role: 'Diretor Comercial',
     org: 'Grupo Guaraves',
-    photo: '/assets/depoimentos/reels/fabio-guaraves.jpg',
+    photo: '/assets/depoimentos/reels/fabio-guaraves.webp',
     url: 'https://www.instagram.com/zenite.tech/reel/C6L2eBLrck-/',
   },
   {
@@ -369,7 +369,7 @@ export const videoTestimonials = [
     name: 'Dr. Roberto Peixoto',
     role: 'Advogado',
     org: 'Roberto Peixoto Advocacia',
-    photo: '/assets/depoimentos/reels/roberto-peixoto.jpg',
+    photo: '/assets/depoimentos/reels/roberto-peixoto.webp',
     url: 'https://www.instagram.com/zenite.tech/reel/C7B_dq6LaZm/',
   },
   {
@@ -378,7 +378,7 @@ export const videoTestimonials = [
     name: 'Roberto Cavalcante',
     role: 'Contador',
     org: 'Assessoria Contábil',
-    photo: '/assets/depoimentos/reels/roberto-cavalcante.jpg',
+    photo: '/assets/depoimentos/reels/roberto-cavalcante.webp',
     url: 'https://www.instagram.com/zenite.tech/reel/C8cGxoYRugC/',
   },
   {
@@ -387,30 +387,30 @@ export const videoTestimonials = [
     name: 'Edma Dantas',
     role: 'Diretora Educacional',
     org: 'Escola Aprender',
-    photo: '/assets/depoimentos/reels/edma-aprender.jpg',
+    photo: '/assets/depoimentos/reels/edma-aprender.webp',
     url: 'https://www.instagram.com/zenite.tech/reel/DD7AqadI5E2/',
   },
 ]
 
 // Logos/imagens de clientes atendidos (acervo em /assets/clientes).
 export const clients = [
-  { name: 'Guaraves', logo: '/assets/clientes/guaraves.png' },
-  { name: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.png' },
+  { name: 'Guaraves', logo: '/assets/clientes/guaraves.webp' },
+  { name: 'Colégio New Way', logo: '/assets/clientes/colegio-new-way.webp' },
   { name: 'Colégio GGE', logo: '/assets/clientes/colegio-gge.webp' },
   { name: 'Colégio INA', logo: '/assets/clientes/colegio-ina.webp' },
   { name: 'Colégio ISO', logo: '/assets/clientes/colegio-iso.webp' },
-  { name: 'Clínica Top', logo: '/assets/clientes/clinica-top.png' },
-  { name: 'Dra. Fabíola Dunda', logo: '/assets/clientes/dra-fabiola-dunda.png' },
-  { name: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.jpg' },
-  { name: 'Francisco', logo: '/assets/clientes/francisco.png' },
+  { name: 'Clínica Top', logo: '/assets/clientes/clinica-top.webp' },
+  { name: 'Dra. Fabíola Dunda', logo: '/assets/clientes/dra-fabiola-dunda.webp' },
+  { name: 'Assessoria Contábil', logo: '/assets/clientes/assessoria.webp' },
+  { name: 'Francisco', logo: '/assets/clientes/francisco.webp' },
 ]
 
 // Fotos reais da sede (acervo em /assets/ambientes).
 export const environments = [
-  { src: '/assets/ambientes/fachada.png', alt: 'Fachada da sede da Zênite Tech' },
-  { src: '/assets/ambientes/recepcao.png', alt: 'Recepção da Zênite Tech' },
-  { src: '/assets/ambientes/sala-de-reuniao.png', alt: 'Sala de reunião da Zênite Tech' },
-  { src: '/assets/ambientes/letreiro-fachada.png', alt: 'Letreiro na fachada da Zênite Tech' },
+  { src: '/assets/ambientes/fachada.webp', alt: 'Fachada da sede da Zênite Tech' },
+  { src: '/assets/ambientes/recepcao.webp', alt: 'Recepção da Zênite Tech' },
+  { src: '/assets/ambientes/sala-de-reuniao.webp', alt: 'Sala de reunião da Zênite Tech' },
+  { src: '/assets/ambientes/letreiro-fachada.webp', alt: 'Letreiro na fachada da Zênite Tech' },
 ]
 
 // Valores da empresa (usados na página Quem Somos).

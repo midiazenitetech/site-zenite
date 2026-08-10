@@ -14,11 +14,40 @@
       content="Zênite Tech — há 33 anos entregando soluções tecnológicas que impulsionam empresas: ZIPY multiatendimento WhatsApp, PABX em nuvem, controle de acesso, ponto eletrônico, carregamento e rastreamento veicular."
     />
     <meta name="theme-color" content="#213057" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Imagem do hero: é o maior elemento da primeira tela da HOME (o LCP). Sem
+         o preload, o navegador só descobre que precisa dela depois de baixar e
+         executar o JavaScript, o que atrasa a exibição.
+         O HTML é único para todas as rotas, então o preload é injetado apenas
+         quando a rota é a home — caso contrário, quem cai direto num post do
+         blog baixaria 300 KB que aquela página nunca usa. -->
+    <script>
+      if (location.pathname === '/') {
+        var heroPreload = document.createElement('link')
+        heroPreload.rel = 'preload'
+        heroPreload.as = 'image'
+        heroPreload.href = '/assets/hero/mockups-hero-home-zenite.webp'
+        heroPreload.fetchPriority = 'high'
+        document.head.appendChild(heroPreload)
+      }
+    </script>
+    <!-- Fontes servidas pelo próprio site (public/assets/fonts + src/fontes.css).
+         O <link> do Google Fonts bloqueava a renderização por ~1s: eram duas
+         conexões externas antes de a página pintar o primeiro pixel.
+         Só as duas fontes da primeira dobra recebem preload — o resto carrega
+         sob demanda pelo @font-face. -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/assets/fonts/montserrat-variable.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/assets/fonts/poppins-700.woff2"
+      crossorigin
     />
     <title>Zênite Tech — Soluções tecnológicas para empresas</title>
   </head>

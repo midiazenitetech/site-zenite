@@ -133,12 +133,12 @@ export default function AvantRhIllustration({ className = '' }) {
         <path d="M212 172 C 250 124 292 106 330 104" fill="none" />
         <path d="M402 138 C 428 168 448 192 462 218" fill="none" />
       </g>
-      <motion.circle
+      <motion.circle cx="214" cy="170"
         r="3.5" fill={CYAN}
         animate={{ cx: [214, 328], cy: [170, 105], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
       />
-      <motion.circle
+      <motion.circle cx="404" cy="140"
         r="3.5" fill={CYAN}
         animate={{ cx: [404, 460], cy: [140, 216], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut', delay: 0.9 }}

@@ -1,5 +1,5 @@
 // Utilitários do blog — busca, datas e relacionamentos entre posts.
-import { blogCategories, blogPosts } from './posts'
+import { blogCategories, blogPosts } from './posts.js'
 
 export const blogPostPath = (slug) => `/blog/${slug}`
 

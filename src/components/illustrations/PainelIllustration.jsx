@@ -136,7 +136,7 @@ export default function PainelIllustration({ className = '' }) {
 
       {/* ---------- Sinal do app até o painel ---------- */}
       <line x1="418" y1="268" x2="292" y2="176" stroke={CYAN} strokeWidth="2" strokeDasharray="2 7" strokeLinecap="round" opacity="0.6" />
-      <motion.circle
+      <motion.circle cx="414" cy="265"
         r="3.5"
         fill={CYAN}
         animate={{ cx: [414, 296], cy: [265, 180], opacity: [0, 1, 0] }}

@@ -78,12 +78,12 @@ export default function AvantChargeIllustration({ className = '' }) {
 
       {/* ---------- Cabo de recarga + energia fluindo ---------- */}
       <path d="M410 262 C 372 286 348 292 324 291" fill="none" stroke={NAVY_DK} strokeWidth="6" strokeLinecap="round" />
-      <motion.circle
+      <motion.circle cx="406" cy="263"
         r="3.2" fill={CYAN}
         animate={{ cx: [406, 330], cy: [263, 291], opacity: [0, 1, 0] }}
         transition={{ duration: 1.4, repeat: Infinity, ease: 'easeInOut' }}
       />
-      <motion.circle
+      <motion.circle cx="406" cy="263"
         r="3.2" fill={CYAN}
         animate={{ cx: [406, 330], cy: [263, 291], opacity: [0, 1, 0] }}
         transition={{ duration: 1.4, repeat: Infinity, ease: 'easeInOut', delay: 0.7 }}
@@ -112,7 +112,7 @@ export default function AvantChargeIllustration({ className = '' }) {
       <g stroke={CYAN} strokeWidth="2" strokeDasharray="2 7" strokeLinecap="round" opacity="0.55">
         <path d="M440 158 C 428 136 400 118 370 110" fill="none" />
       </g>
-      <motion.circle
+      <motion.circle cx="438" cy="156"
         r="3.5" fill={CYAN}
         animate={{ cx: [438, 372], cy: [156, 111], opacity: [0, 1, 0] }}
         transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
