@@ -1,0 +1,180 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "O controle de jornada é uma das práticas mais antigas da gestão de pessoas. Mas, assim como o ambiente corporativo evoluiu, o ponto eletrônico também passou por uma verdadeira revolução saindo dos relógios de cartão e crachá para dar lugar a sistemas inteligentes com reconhecimento facial e inteligência artificial."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech está na vanguarda dessa transformação, oferecendo tecnologia de ponta para empresas que buscam unir segurança, praticidade e automação no controle de jornada."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>O ponto eletrônico no passado: da marcação manual à digitalização</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Durante décadas, o registro de ponto era feito manualmente: o colaborador inseria um cartão de papel no relógio e o equipamento carimbava o horário. Esse modelo, embora funcional para a época, apresentava diversas limitações:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Cartões extraviados ou adulterados;",
+    "Registros ilegíveis;",
+    "Dificuldade de conferência pelo RH;",
+    "Dependência de controle manual e suscetível a erros."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o avanço da tecnologia, surgiram os relógios de ponto eletrônico digitais, que substituíram o papel por crachás e senhas. Foi um salto importante mas ainda insuficiente para eliminar fraudes, lentidão e falhas de gestão."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>A virada tecnológica: biometria e automação inteligente</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A chegada da biometria digital trouxe um novo nível de confiabilidade. Cada registro passou a estar vinculado à impressão digital do colaborador, garantindo autenticidade e evitando marcações indevidas."
+  },
+  {
+   "type": "paragraph",
+   "html": "No entanto, essa tecnologia ainda apresentava limitações dependia de contato físico e tinha desempenho reduzido em ambientes com umidade, sujeira ou uso de EPIs."
+  },
+  {
+   "type": "paragraph",
+   "html": "A solução evoluiu novamente e dessa vez de forma definitiva. Com o avanço da Inteligência Artificial e do reconhecimento facial, o ponto eletrônico passou a permitir identificação precisa, rápida e sem contato, inaugurando a era do ponto eletrônico inteligente."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Reconhecimento facial e IA: o novo padrão do controle de jornada</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O <a href=\"/solucoes/avant-rh\">ponto eletrônico facial</a> utiliza câmeras com algoritmos de IA para identificar o colaborador com base em características únicas do rosto. O processo é instantâneo, seguro e totalmente automatizado:"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "O colaborador se aproxima do leitor facial;",
+    "O sistema identifica o rosto em frações de segundo;",
+    "O ponto é registrado automaticamente em nuvem;",
+    "O gestor tem acesso aos dados de forma imediata e centralizada."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa tecnologia garante:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Precisão absoluta nas marcações;",
+    "Agilidade no fluxo de entrada e saída;",
+    "Relatórios automáticos e exportação para folha de pagamento;",
+    "Segurança antifraude e autenticação inteligente;",
+    "Acesso remoto e monitoramento em tempo real."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "O resultado é um sistema de ponto eletrônico que não apenas registra, mas também analisa e otimiza a jornada de trabalho."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>A evolução do ponto eletrônico como ferramenta estratégica</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O ponto eletrônico deixou de ser um mero instrumento de registro e se tornou uma <a href=\"/blog/ponto-eletronico-com-inteligencia-artificial-gestao-estrategica-baseada-em-dados\">ferramenta de gestão estratégica</a>. Com o uso da Inteligência Artificial, o sistema agora é capaz de gerar relatórios inteligentes, alertas automáticos e dashboards personalizados, oferecendo ao RH e à liderança informações valiosas para a tomada de decisão."
+  },
+  {
+   "type": "paragraph",
+   "html": "Entre os principais avanços estão:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Relatórios automatizados de presença, atrasos e horas extras;",
+    "Alertas de inconsistências e padrões anormais de jornada;",
+    "Indicadores de desempenho e produtividade por setor;",
+    "Análises preditivas com base no histórico de frequência."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa nova era do ponto eletrônico transformou o controle de jornada em um recurso de inteligência organizacional, que ajuda empresas a reduzir custos, prevenir riscos e otimizar resultados."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Impactos reais da evolução tecnológica nas empresas</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A transformação do ponto eletrônico trouxe mais do que eficiência operacional trouxe mudança cultural. Empresas que modernizam seus sistemas de ponto colhem resultados tangíveis:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<a href=\"/blog/ponto-eletronico-com-reconhecimento-facial-o-fim-das-fraudes-no-controle-de-jorn\">Redução de fraudes e passivos trabalhistas</a>;",
+    "Aumento da produtividade e precisão nos registros;",
+    "Tomada de decisões baseada em dados reais;",
+    "Fortalecimento da imagem institucional como empresa moderna e tecnológica."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Em um mercado cada vez mais competitivo, o ponto facial com IA deixou de ser apenas uma ferramenta de controle e se consolidou como um instrumento estratégico de gestão de pessoas."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Aplicações práticas e multissetoriais</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A tecnologia de ponto facial é versátil e se adapta a diferentes segmentos corporativos:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Empresas privadas: controle automatizado de presença e integração com folha;",
+    "Indústrias: gestão de turnos e monitoramento de produtividade;",
+    "Órgãos públicos: rastreabilidade e transparência na jornada dos servidores;",
+    "<a href=\"/segmentos/condominios\">Condomínios e facilities</a>: controle de equipes operacionais e prestadores de serviço."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Em qualquer cenário, o ponto facial com IA oferece eficiência, segurança e praticidade elementos fundamentais para organizações modernas."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Zênite Tech: pioneira na automação de ponto eletrônico facial</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com mais de 30 anos de experiência, a Zênite Tech é referência nacional em tecnologia para controle de jornada e automação corporativa. A empresa oferece soluções completas, desde o fornecimento e instalação de equipamentos de reconhecimento facial até o suporte técnico e treinamento das equipes. A Zênite Tech une inteligência artificial, automação e conectividade em nuvem, transformando o controle de ponto em uma ferramenta de gestão eficiente e estratégica."
+  },
+  {
+   "type": "paragraph",
+   "html": "A empresa oferece: Equipamentos de reconhecimento facial de alta performance; Sistemas automatizados com relatórios e alertas inteligentes; Implantação rápida e escalável; Suporte técnico especializado e contínuo."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite, o ponto eletrônico evolui de um simples registro para uma solução de inteligência empresarial."
+  }
+ ]
+}

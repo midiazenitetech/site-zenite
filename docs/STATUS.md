@@ -1,6 +1,6 @@
 # STATUS do projeto
 
-> Documento **vivo**: atualizar quando algo mudar. Última revisão: 2026-07-07.
+> Documento **vivo**: atualizar quando algo mudar. Última revisão: 2026-08-04.
 
 ## Páginas de solução (rota `/solucoes/:slug`)
 
@@ -15,6 +15,27 @@ Nova solução no futuro = usar a skill `/pagina-solucao` (cobre os 6 entregáve
 
 Existem e roteadas: Home, Soluções, Segmentos, Quem Somos, Produtos, Fale Conosco, Trabalhe Conosco, 404.
 (Refino de UI/UX dessas páginas: acompanhar conforme demanda do cliente.)
+
+## Blog (2026-08-04) — MIGRADO PARA DENTRO DO SITE
+
+- **149 posts** migrados do blog Wix (`www.zenite.tech/blog`) com conteúdo completo,
+  capas otimizadas em webp e links internos reescritos. Ver `docs/content-model.md` (seção Blog).
+- Rotas: `/blog` (listagem com busca + filtro por 10 categorias curadas, deep-link via
+  `?categoria=`/`?busca=`) e `/blog/:slug` (artigo com barra de progresso, compartilhar,
+  relacionados, CTA). Navbar (menu Empresa) e Footer apontam para a rota interna.
+- QA visual aprovado (6 rotas × desktop/mobile, 0 erros de console).
+
+## Anúncios no blog (2026-08-10)
+
+- Sistema de banners **direcionados** (por categoria/slug/palavras do artigo) em `/blog`,
+  `/blog/todos` e nas páginas de post — trilho lateral (≥1280px) e inserções entre parágrafos.
+- 10 formatos padrão de mercado, com arte diferente para mobile e desktop em cada posição;
+  suporta **jpg, png, webp e gif animado**. Ver `docs/content-model.md` (seção Anúncios).
+- **Artes ainda não existem**: todo slot exibe o "criativo-casa" (bloco em HTML com a
+  identidade da marca) até o designer entregar os arquivos em `public/assets/ads/`
+  (especificação no README de lá). Nenhum espaço fica vazio nesse meio-tempo.
+- QA visual aprovado em 3 rodadas (4 rotas × 390/1024/1280/1440/1536): sem overflow,
+  sem erro de console, sticky do trilho validado por medição de rolagem.
 
 ## UI/UX
 
@@ -34,9 +55,9 @@ Existem e roteadas: Home, Soluções, Segmentos, Quem Somos, Produtos, Fale Cono
 
 ## Pendências conhecidas
 
-- **Git não iniciado** no projeto (o `.gitignore` já está pronto para quando for).
-- **Assets placeholder** aguardando decisão/entrega do cliente em algumas soluções (fotos de aplicação, vídeos reais) — quando chegam, trocar os `MediaPlaceholder`/`*Label`.
-- **Deploy** ainda não definido (sem hospedagem configurada).
+- **Assets placeholder** aguardando decisão/entrega do cliente em algumas soluções/segmentos (fotos reais) — ver handoff.
+- **PNGs pesados** antigos (soluções/depoimentos genéricos) ainda por otimizar (as capas do blog já nasceram otimizadas).
+- Git + deploy **ativos**: GitHub `midiazenitetech/site-zenite` → Vercel (`git push` na `main` = deploy).
 
 ## Decisões/planos em aberto
 

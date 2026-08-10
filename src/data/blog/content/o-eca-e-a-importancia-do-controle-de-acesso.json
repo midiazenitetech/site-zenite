@@ -1,0 +1,16 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "O cumprimento das diretrizes estabelecidas pelo <a href=\"https://www.planalto.gov.br/ccivil_03/leis/l8069.htm\">Estatuto da Criança e do Adolescente</a> (ECA) reforça a necessidade de medidas que protejam a integridade física e emocional das crianças e adolescentes nas instituições de ensino. O <a href=\"/solucoes/escolas\"><strong><u>controle de acesso em escolas</u></strong></a> vai além de simplesmente administrar quem entra e sai, ele envolve a criação de uma estrutura que proteja a comunidade escolar de possíveis ameaças externas e controle a circulação interna de pessoas."
+  },
+  {
+   "type": "paragraph",
+   "html": "Tecnologias avançadas, como o <a href=\"/produtos\"><strong><u>reconhecimento facial</u></strong></a> e as <a href=\"/produtos\"><strong><u>catracas eletrônicas</u></strong></a> são ferramentas que aumentam significativamente o nível de segurança ao dificultar acessos não autorizados. No entanto, a adoção dessas tecnologias deve ser realizada de maneira a estar em conformidade com as legislações vigentes."
+  },
+  {
+   "type": "paragraph",
+   "html": "O ECA estabelece direitos fundamentais para crianças e adolescentes, incluindo o direito à segurança e à proteção integral. Dessa forma, as escolas precisam garantir que qualquer solução de <a href=\"/solucoes/escolas\"><strong><u>controle de acesso</u></strong></a> respeite esses direitos, promovendo um ambiente seguro e acolhedor. O uso de tecnologia avançada deve ser acompanhado de políticas claras sobre a <a href=\"/blog/seguranca-de-dados-nas-escolas-o-que-diz-a-lgpd-sobre-controle-de-acesso\">proteção de dados e privacidade</a>, conforme preconizado pela Lei Geral de Proteção de Dados (LGPD). A implementação de tais sistemas deve ser transparente e comunicada a todos os envolvidos — pais, alunos e funcionários — garantindo, assim, a conformidade legal."
+  }
+ ]
+}

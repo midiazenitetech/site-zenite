@@ -11,8 +11,12 @@
 | `/solucoes` | `SolucoesPage` |
 | `/solucoes/:slug` | `SolucaoDetalhePage` (data-driven; ver `content-model.md`) |
 | `/segmentos` | `SegmentosPage` |
+| `/segmentos/:slug` | `SegmentoDetalhePage` (data-driven; ver `segmentDetails.js`) |
 | `/quem-somos` | `QuemSomosPage` |
 | `/produtos` | `ProdutosPage` |
+| `/blog` | `BlogPage` (home EDITORIAL: destaque + seções curadas de `blog/editorial.js`; a barra encaminha para o arquivo) |
+| `/blog/todos` | `BlogArquivoPage` (arquivo completo: busca ao vivo + categoria + paginação via `?categoria=`/`?busca=`/`?pagina=`) |
+| `/blog/:slug` | `BlogPostPage` (artigo; conteúdo lazy de `src/data/blog/content/<slug>.json`) |
 | `/fale-conosco` | `FaleConoscoPage` |
 | `/trabalhe-conosco` | `TrabalheConoscoPage` |
 | `*` | `NotFoundPage` |

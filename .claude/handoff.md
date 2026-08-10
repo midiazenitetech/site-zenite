@@ -1,89 +1,78 @@
 # Handoff — retomar aqui
 
 > Nota de continuidade entre sessões. Sempre a mais recente (sobrescrita).
-> Atualizado: 2026-07-16.
+> Atualizado: 2026-08-10.
 
-## ✅ PUBLICADO EM PRODUÇÃO (2026-07-16) — commit `7a42717`, push na `main`.
-O cliente autorizou colocar no ar. `git push origin main` feito → deploy Vercel
-disparado. Build local validado (exit 0, só aviso de chunk >500kB). Tudo verificado
-headless (Playwright+Edge), sem erros de console relacionados às mudanças.
-(Domínio de produção não confirmado nesta sessão — pedir ao cliente para validar no ar.)
+## 🔧 PRÓXIMA VERSÃO em andamento. NÃO commitada (nada foi commitado desde 16/07).
 
-### Sessão 2026-07-16
-- **Fotos dos depoimentos trocadas** pelas versões em alta (melhoradas com IA pelo
-  cliente, vindas de `Área de Tranferência/Depoimentos Reels/`). Agora em retrato 3:4.
-  Sobrescritas com os mesmos nomes em `public/assets/depoimentos/reels/` (sem mudança
-  de código): gardenia-newway, fabio-guaraves, roberto-peixoto, roberto-cavalcante,
-  edma-aprender.
-- **DECISÃO do cliente sobre vídeo:** MANTER como está — card abre o Reel no Instagram
-  em nova aba (NÃO fazer modal que toca o vídeo). Motivo técnico registrado: Instagram
-  bloqueia Reel em iframe; embed.js oficial exige script externo + só mostra prévia p/
-  Reels. Os 5 mp4 baixados existem em scratchpad de sessão antiga, caso mude de ideia.
-- **Depoimento em destaque (FeaturedTestimonial) — fotos genéricas de TESTE.** Banco
-  em `Área de Tranferência/Depoimentos Destaque/` (10 pessoas genéricas, mesma cena de
-  escritório, PAISAGEM 2752x1536) copiado p/ `public/assets/depoimentos/genericos/`
-  (kebab). Trocada a foto dos 10 blocos `featured` (solutionDetails.js) + o bloco
-  `testimonial` de condominios (segmentDetails.js, virou depoimento fictício de síndico).
-  - **Joseli REMOVIDO dos 3 blocos de destaque** (guardia, painel-de-chamada, escolas):
-    frase reescrita + atribuição anônima (Direção/Coordenação Escolar) — decisão do
-    cliente "não usar Joseli agora". ⚠️ AINDA sobra 1 menção ao Joseli em solutionDetails
-    na seção "Cases e depoimentos" da solução `escolas` (~L1126, com LOGO do Colégio INA,
-    não foto) — NÃO mexido (fora do escopo "destaque"); confirmar com cliente se remove.
-  - ⚠️ Fotos genéricas são pesadas (2,2–2,7MB cada, 10 = ~24MB) e todas o MESMO cenário
-    (repetitivo entre páginas) — são placeholders de teste. Otimizar/variar depois.
-  - Se o enquadramento paisagem ficar ruim, ajustar `object-position` no FeaturedTestimonial
-    (SolucaoDetalhePage.jsx ~L984/994 e SegmentoDetalhePage.jsx ~L317/321) — seguro,
-    pois todos os `featured` agora usam esse mesmo tipo de foto.
+### ANÚNCIOS NO BLOG (2026-08-10) — CONCLUÍDO nesta sessão
+Sistema de banners direcionados dentro do blog. Documentado em `docs/content-model.md`
+(seção "Anúncios do blog"); especificação das artes em `public/assets/ads/README.md`.
 
-### Feito nesta sessão (2026-07-15) — sobre a home
-1. **Depoimentos (Testimonials.jsx)** — removido o CTA "Ver no YouTube" (desktop e
-   mobile). Setas do slider no DESKTOP saem para fora (centro na extremidade:
-   `lg:left-0 lg:-translate-x-1/2` / `lg:right-0 lg:translate-x-1/2`); no mobile
-   continuam dentro do trilho.
-2. **Institucional (About.jsx)** — fundiu a antiga seção Resultados DENTRO dela
-   (uma seção só, id=quem-somos): bloco topo (pilha de fotos + texto + botão AZUL
-   "Conheça nossa história") → painel de indicadores navy → "Veja resultados na
-   prática" + 3 vídeos. Removidos: título "Muita estrada…", selo "+34 anos", CTA
-   "Fale com a gente". Componente **Results.jsx ficou ÓRFÃO** (não importado) — pode
-   apagar. Coluna de fotos virou PILHA de 3 cards sobrepostos que trocam de lugar
-   (auto a cada 3,6s + clique). Animação leve: só transform, `transform-gpu` +
-   `will-change:transform`, zIndex fixo via style. Mobile: ordem título→cards→texto;
-   pilha estreita (`max-w-[15rem]`) p/ não estourar a largura (overflow 0 em 360/390/
-   414); `mb-7 lg:mb-0` p/ igualar o gap cards→texto ao gap título→cards (~24px).
-3. **HomePage.jsx** ordem atual: Hero → Solutions → Platform → Differentials →
-   Testimonials → Segments → About(+resultados) → Cta.
-4. **Imagens das Soluções (Solutions.jsx CARD_IMG)** — trocadas por fotos do banco
-   do cliente: conciergia→`/assets/solucoes/conciergia-atendimento-ia.png`,
-   avant-rh→`avant-rh-ponto-eletronico.png`, avant-charge→`avant-charge-estacao.png`
-   (guardia mantida). avant-rh.image no content.js também preenchido.
-5. **Segmentos (content.js)** — placeholders `image:null` preenchidos:
-   escolas→`/assets/segmentos/escolas.png` (banco). comercio-servicos→
-   `comercio-servicos-demo.jpg` (⚠️ DEMONSTRATIVA Unsplash, trocar por foto real).
+- **Arquivos novos**: `src/data/ads/formats.js` (10 formatos + as posições),
+  `src/data/ads/campaigns.js` (12 campanhas), `src/lib/ads.js` (motor),
+  `src/components/ads/{AdSlot,HouseCreative,AdRail}.jsx`, `public/assets/ads/README.md`.
+- **Alterados**: `BlogPostPage.jsx` (grid com trilho lateral + anúncios entre parágrafos;
+  cabeçalho/capa realinhados à coluna de texto), `BlogPage.jsx` (2 faixas),
+  `BlogArquivoPage.jsx` (célula na grade + faixa acima da paginação).
+- **Direcionamento**: pontuação por slug (+100), categoria (+50), palavras do título (+25),
+  global (+5) e peso manual; campanha sem vínculo entra como preenchimento (1 ponto) para
+  não repetir a mesma marca em duas posições visíveis juntas. Tudo determinístico.
+- **Posições**: 7 na página de post (topo, 3 no corpo, fim, 2 no trilho lateral ≥1280px),
+  2 em `/blog`, 2 em `/blog/todos`. Formato de mobile e de desktop diferentes em cada uma.
+- **⚠️ Não há artes ainda**: todo slot mostra o "criativo-casa" (bloco em HTML com a
+  identidade). Quando o cliente entregar os jpg/gif, é só salvar em `public/assets/ads/`
+  e preencher `criativos` na campanha — sem tocar em componente.
+- Build ✓ · lint só o aviso pré-existente (ScanFace) · QA visual APROVADO na 3ª rodada.
+- Sobrou de melhoria cosmética (não bloqueia): a célula do 300×250 na grade de
+  `/blog/todos` fica ~290px mais baixa que os cards vizinhos.
 
-### Depoimentos em vídeo — AGORA REAIS (Instagram @zenite.tech)
-Substituí os 6 demos por 5 depoimentos reais extraídos de Reels do Instagram
-(baixados com yt-dlp standalone; frames extraídos via Playwright+Edge servindo o
-mp4 por HTTP — file:// não decodifica VP9). `videoTestimonials` (content.js) agora
-tem: id, quote (fala curta do vídeo), name, role, org, photo (frame recortado sem
-legenda em `/assets/depoimentos/reels/`), url (link do Reel). `Testimonials.jsx`
-agora ABRE O REEL no Instagram (nova aba) — não há mais modal do YouTube (Reels não
-embutem via iframe). Pasta `clientes-demo` removida. Os 5:
-- Gardênia Sabóia · Coordenadora · Colégio New Way (controle de acesso escolar)
-- Fabio Coutinho · Diretor Comercial · Grupo Guaraves (PABX em Nuvem)
-- Dr. Roberto Peixoto · Advogado · Roberto Peixoto Advocacia (WhatsApp + PABX)
-- Roberto Cavalcante · Contador · Assessoria Contábil (biometria/controle de acesso)
-- Edma Dantas · Diretora Educacional · Escola Aprender (GuardIA escolar)
-⚠️ CONFERIR com o cliente: nomes lidos de crachá/cartão (Gardênia Sabóia), e NÃO
-incluí cidade/UF (todos parecem ser PB/João Pessoa) — adicionar se ele confirmar.
+### HIPERLINKS SEO NO BLOG (2026-08-06) — CONCLUÍDO
+- 149 posts com hiperlinks no corpo (copy intocada): ~524 internos + 81 externos de
+  whitelist verificada (Planalto, gov.br, CERT.br, Sebrae, IBGE, ABVE, ABESE...).
+- Auditoria: 0 rota interna quebrada, 0 autolink, 0 `<a>` aninhado, JSONs válidos.
+  Consertados defeitos herdados do Wix (link `http://grave.Na`, 7 âncoras `#viewer-*`,
+  WhatsApp com dígito errado 3044-3750 → 2750).
+- Legado mantido por decisão pendente do cliente: links repetidos em posts antigos e
+  externos fora da whitelist (wallbox.digital, avant.business, avantclube, TechTudo etc.).
 
-### Pendências / follow-ups conhecidos
-- **Otimizar PNGs pesados**: novas de solução 1,7–2,5MB; `recepcao.png` 2MB. Sem
-  ferramenta local (magick/cwebp/sharp ausentes). Converter p/ webp+resize depois.
-- **guardia.image = null** no content.js (Solutions usa CARD_IMG; card de /solucoes
-  cai no ícone). GuardIA detalhe está CONCLUÍDA — não mexer nela.
-- Banco de imagens do cliente em `Área de Tranferência/Banco de imagens/` tem muitas
-  fotos ainda não usadas (Mobitrack, Seguranca-Publica, Frotas, Saude_*, Edu_*, etc.)
-  → úteis p/ páginas de solução/segmento se pedirem.
+### BLOG MIGRADO PARA DENTRO DO SITE (2026-08-04) — CONCLUÍDO
+- **149 posts** do Wix com conteúdo completo. Dados em `src/data/blog/posts.js` (índice +
+  10 categorias) e `src/data/blog/content/<slug>.json` (lazy via `import.meta.glob`).
+- `/blog` = home editorial (`BlogPage.jsx`, sem hero — pedido do cliente): barra única que
+  só encaminha → destaque → Recentes → Em alta 01–04 → 3 seções temáticas → CTA.
+  Curadoria em `src/data/blog/editorial.js`.
+- `/blog/todos` = arquivo (`BlogArquivoPage.jsx`): busca ao vivo + dropdown + paginação
+  numerada 12/página, estado na URL (`?categoria=`/`?busca=`/`?pagina=`).
+- Compartilhados: `BlogPostCard.jsx` (mobile = linha horizontal; desktop = card vertical) e
+  `BlogToolbar.jsx` (filtro é um botão DENTRO do campo de busca).
+- Cliente NÃO quer: hero no /blog, chips de categoria abertos, "carregar mais".
+- ⚠️ lições: não pôr `inline-flex` na base de componente que recebe `hidden` via className;
+  itens em contêiner `whileInView once` ficam invisíveis (usar initial/animate + key).
+- Imagens: `public/assets/blog/` — 153 webp (~14 MB).
 
-## Deploy — inalterado
-GitHub `midiazenitetech/site-zenite` (branch `main`) → Vercel. `git push` = deploy.
+### Trabalho anterior AINDA não commitado (17/07)
+- `/quem-somos` reescrita (hero split próprio) — QA aprovado.
+- Imagem ÚNICA por solução (`content.js image` = fonte única).
+- Segmentos `clinicas` e `comercio-servicos` criados; `escolas` em 16/07.
+  Falta só `academias` para completar os segmentos.
+
+### Pendências conhecidas
+- ⚠️ Joseli ainda em "Cases" da solução `escolas` (solutionDetails ~L1126, logo INA) — cliente.
+- ⚠️ Placeholders temporários: pabx-*, conciergia-*, avant-charge-conectando, avant-rh-ponto-app,
+  predio-* premium, fotos genéricas dos depoimentos (~24 MB) — otimizar/trocar.
+- Badge "+2,8K" no hero de /quem-somos é hidden <640px.
+- Segmento `academias` não existe ainda.
+- `index-*.js` em ~920 kB min (índice do blog no bundle). Não bloqueia; se incomodar,
+  lazy-route nas páginas do blog.
+
+### Próximo passo concreto
+1. Cliente validar o blog COM os anúncios em http://localhost:3000/blog.
+2. Definir as artes dos anúncios (o designer segue `public/assets/ads/README.md`) —
+   o mínimo para cobrir tudo é 728×90, 320×100, 300×600 e 320×400.
+3. Decisões menores pendentes: limpar links repetidos/legados dos posts antigos?
+   numeração "1." repetida em os-7-melhores-sistemas...? manter link portaldalogon?
+4. Se aprovado: commit de TUDO que está pendente (quem-somos + imagens + segmentos + blog
+   + hiperlinks SEO + anúncios) e push na `main` (= deploy Vercel) **só com autorização**.
+
+## ✅ EM PRODUÇÃO: commits `7a42717`+`c9ff553` (16/07). Deploy: GitHub `midiazenitetech/site-zenite` → Vercel.

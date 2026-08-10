@@ -1,0 +1,378 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "O mercado fitness evolui em ritmo acelerado. Alunos mais exigentes, operações mais complexas e uma competitividade crescente têm impulsionado as academias a buscar automação, eficiência e experiência premium como diferenciais estratégicos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Nesse novo cenário, surgem as academias conectadas — ambientes que utilizam tecnologia para oferecer processos mais inteligentes, atendimento impecável e infraestrutura moderna."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech, com sua expertise de mais de três décadas em automação e soluções tecnológicas, está na vanguarda dessa transformação, ajudando academias de todos os portes a entrarem de vez na era digital."
+  },
+  {
+   "type": "heading",
+   "html": "O que é uma academia conectada",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Uma academia conectada é aquela que opera com o suporte de tecnologias que otimizam o fluxo de pessoas, qualificam o atendimento, modernizam a infraestrutura e aprimoram a gestão interna."
+  },
+  {
+   "type": "paragraph",
+   "html": "Ela combina soluções de forma estratégica, não integradas entre si, mas complementares, criando um ecossistema altamente eficiente, composto por:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<a href=\"/solucoes/guardia\">Controle de acesso facial</a>, que garante segurança e agilidade;",
+    "ConciergIA, <a href=\"/solucoes/conciergia\">atendimento automatizado via WhatsApp</a>;",
+    "<a href=\"/solucoes/avant-charge\">Carregadores veiculares</a>, agregando conveniência e sustentabilidade;",
+    "<a href=\"/solucoes/avant-rh\">Ponto eletrônico facial</a>, profissionalizando o RH e a gestão de equipes."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa estrutura redefine a experiência do aluno e fortalece a eficiência operacional da academia."
+  },
+  {
+   "type": "heading",
+   "html": "Controle de acesso facial: a porta de entrada para a modernização",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A primeira impressão do aluno acontece na entrada e ela precisa ser impecável. O controle de acesso facial, fornecido pela Zênite Tech, elimina fraudes, evita filas, substitui cartões e senhas e cria um fluxo mais rápido e tecnológico."
+  },
+  {
+   "type": "heading",
+   "html": "Benefícios diretos:",
+   "level": 3
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Liberação em menos de 1 segundo;",
+    "Zero contato físico;",
+    "Ambiente mais seguro e organizado;",
+    "Melhoria imediata na experiência do aluno;",
+    "Redução de custos com recepção."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Nas academias conectadas, o acesso facial é a base para uma rotina mais fluida e profissional."
+  },
+  {
+   "type": "heading",
+   "html": "Atendimento 24h via ConciergIA: comunicação inteligente e humanizada",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O aluno moderno não quer esperar. Ele deseja respostas rápidas — e pelo WhatsApp."
+  },
+  {
+   "type": "paragraph",
+   "html": "O ConciergIA, chatbot inteligente da Zênite Tech, transforma o atendimento da academia com suporte automatizado e humanizado 24 horas por dia, todos os dias."
+  },
+  {
+   "type": "heading",
+   "html": "O ConciergIA permite:",
+   "level": 3
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Atender alunos automaticamente via WhatsApp oficial;",
+    "Agendar aulas e avaliações;",
+    "Responder dúvidas frequentes;",
+    "Registrar solicitações;",
+    "Triar novos alunos interessados;",
+    "Reduzir a carga de trabalho da recepção."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "O resultado é um atendimento mais ágil, consistente e profissional, alinhado ao novo perfil digital do público fitness."
+  },
+  {
+   "type": "heading",
+   "html": "Carregadores veiculares: conveniência que fideliza",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A <a href=\"https://abve.org.br/\">mobilidade elétrica</a> é uma tendência irreversível e os alunos da academia já fazem parte desse movimento."
+  },
+  {
+   "type": "paragraph",
+   "html": "Ao oferecer carregadores veiculares (Wallbox) no estacionamento, a academia entrega um benefício de alta conveniência: o aluno treina enquanto o carro carrega."
+  },
+  {
+   "type": "heading",
+   "html": "Vantagens para academias conectadas:",
+   "level": 3
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Valorização da marca;",
+    "Atratividade para públicos premium;",
+    "Sustentabilidade como diferencial;",
+    "Fidelização do aluno pela experiência;",
+    "Preparação para futuras demandas do mercado."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa solução reforça a visão de academia como um ambiente moderno e completo."
+  },
+  {
+   "type": "heading",
+   "html": "Ponto eletrônico facial: gestão profissional das equipes",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Equipe organizada é sinônimo de academia eficiente. Com tantas aulas, personal trainers, recepcionistas e instrutores atuando em horários alternados, o ponto eletrônico facial se torna uma ferramenta indispensável."
+  },
+  {
+   "type": "heading",
+   "html": "Ele permite:",
+   "level": 3
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle de jornada com precisão;",
+    "Relatórios automáticos;",
+    "Redução de erros e fraudes;",
+    "Conformidade com a Portaria 671;",
+    "Melhoria no planejamento das escalas;",
+    "Transparência nas relações trabalhistas."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "As academias conectadas utilizam o ponto facial para trazer previsibilidade, controle e profissionalismo ao RH."
+  },
+  {
+   "type": "heading",
+   "html": "Academias Conectadas: o futuro da gestão inteligente do ambiente fitness",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O setor fitness vive um momento de transformação profunda. Alunos mais exigentes, concorrência crescente e a busca por experiências diferenciadas impulsionam as academias a adotarem tecnologias que aumentam a eficiência operacional, elevam a percepção de valor e entregam uma jornada completa, fluida e digital."
+  },
+  {
+   "type": "paragraph",
+   "html": "É nesse cenário que surgem as academias conectadas, ambientes inteligentes que usam automação, atendimento digital, controle biométrico e infraestrutura moderna como pilares fundamentais de sua operação."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech, com mais de três décadas de experiência em automação e tecnologia, lidera esse movimento oferecendo soluções que ajudam academias de todos os portes a se adaptarem a um novo padrão de qualidade."
+  },
+  {
+   "type": "heading",
+   "html": "O conceito de academia conectada",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Uma academia conectada é aquela que integra tecnologia a todos os pontos de contato com o aluno e a todos os processos internos da operação. Não se trata apenas de modernizar equipamentos, mas de construir um ecossistema inteligente, onde cada solução mesmo funcionando de forma independente, contribui para uma jornada mais eficiente, segura e personalizada."
+  },
+  {
+   "type": "paragraph",
+   "html": "Esse ecossistema se baseia em quatro pilares operacionais essenciais:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle de acesso facial, para segurança e agilidade;",
+    "ConciergIA, atendimento digital inteligente via WhatsApp;",
+    "Carregadores veiculares, agregando conveniência e sustentabilidade;",
+    "Ponto eletrônico facial, para organização e profissionalização do RH."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Juntas, essas tecnologias criam uma experiência contínua e de altíssimo valor percebido."
+  },
+  {
+   "type": "heading",
+   "html": "Controle de acesso facial: segurança e experiência desde a entrada",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O controle de acesso é o primeiro contato do aluno com a academia e, em academias conectadas, esse momento precisa ser impecável. Com o reconhecimento facial, a entrada é rápida, segura e sem contato físico, eliminando cartões, senhas e filas que atrapalham a rotina."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além de reforçar a segurança patrimonial, a tecnologia melhora significativamente a percepção de modernidade e exclusividade do ambiente fitness."
+  },
+  {
+   "type": "heading",
+   "html": "Atendimento 24h com ConciergIA: agilidade e humanização no WhatsApp",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O aluno moderno é digital. Ele quer resolver tudo pelo WhatsApp e de forma imediata."
+  },
+  {
+   "type": "paragraph",
+   "html": "O ConciergIA, chatbot inteligente da Zênite Tech, oferece atendimento automatizado 24 horas por dia, com linguagem natural, respostas rápidas e fluxos personalizados."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com ele, a academia consegue:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Reduzir a carga de trabalho da recepção;",
+    "Responder dúvidas frequentes automaticamente;",
+    "Agendar aulas e avaliações;",
+    "Triar novos interessados em matrículas;",
+    "Organizar as demandas que chegam pelo canal digital."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "O resultado é um atendimento mais ágil, profissional e consistente."
+  },
+  {
+   "type": "heading",
+   "html": "Carregadores veiculares: conveniência que fideliza",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Enquanto treina, o aluno carrega seu veículo elétrico. Simples assim. Essa experiência transforma o estacionamento em um diferencial competitivo e mostra que a academia está comprometida com sustentabilidade, inovação e conveniência, atributos essenciais para o público fitness atual."
+  },
+  {
+   "type": "paragraph",
+   "html": "Os carregadores veiculares da Zênite Tech oferecem:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Segurança elétrica;",
+    "Carregamento rápido;",
+    "Monitoramento;",
+    "Compatibilidade com energia solar."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "É um recurso que reforça o posicionamento premium da academia e cria valor percebido desde o estacionamento."
+  },
+  {
+   "type": "heading",
+   "html": "Ponto eletrônico facial: organização interna e profissionalismo",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com equipes distribuídas em diferentes funções e horários, academias precisam de um controle de jornada eficiente e seguro. O ponto eletrônico facial garante identificação única, relatórios automáticos e conformidade com a Portaria 671 eliminando falhas, reduzindo riscos trabalhistas e aumentando a transparência no relacionamento com colaboradores e personal trainers."
+  },
+  {
+   "type": "paragraph",
+   "html": "Uma equipe organizada reflete diretamente na qualidade do atendimento e no posicionamento profissional da academia."
+  },
+  {
+   "type": "heading",
+   "html": "Como cada solução fortalece a jornada da academia mesmo funcionando separadamente",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Embora não sejam integradas entre si, as soluções da Zênite Tech atuam como mecanismos complementares que elevam todos os pontos de contato da operação."
+  },
+  {
+   "type": "paragraph",
+   "html": "O controle de acesso facial organiza a entrada, elimina fraudes e cria uma experiência imediata de eficiência. O ConciergIA cuida do atendimento digital, garantindo comunicação ágil e disponível a qualquer momento. Os carregadores veiculares reforçam o cuidado com a infraestrutura e entregam conveniência diferenciada ao aluno. O ponto eletrônico facial organiza a gestão interna, trazendo previsibilidade e profissionalismo ao fluxo de colaboradores."
+  },
+  {
+   "type": "paragraph",
+   "html": "Cada tecnologia cumpre sua função com excelência, e juntas constroem uma academia mais moderna, respeitada e desejada pelo público."
+  },
+  {
+   "type": "heading",
+   "html": "Sustentabilidade e inovação no centro da estratégia",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Academias conectadas se destacam não apenas pela tecnologia, mas por adotarem práticas alinhadas ao futuro:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Redução de processos manuais;",
+    "Diminuição de erros operacionais;",
+    "Uso consciente de energia;",
+    "Adoção de equipamentos sustentáveis;",
+    "Comunicação digital sem papel;",
+    "Eficiência operacional contínua."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa postura reforça o compromisso da academia com inovação e responsabilidade, valores essenciais para o público fitness premium."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: tecnologia que transforma academias em ambientes inteligentes",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech é referência nacional em automação e soluções tecnológicas para academias e empresas. Com equipamentos robustos, suporte especializado e projetos personalizados, a Zênite entrega:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle de acesso facial de alta precisão;",
+    "Atendimento digital via ConciergIA;",
+    "Carregadores veiculares inteligentes;",
+    "Ponto eletrônico facial completo;",
+    "Consultoria técnica e suporte contínuo;",
+    "Soluções escaláveis para academias de qualquer porte."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite, academias ganham eficiência, modernidade e posicionamento competitivo."
+  },
+  {
+   "type": "heading",
+   "html": "Conclusão",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "As academias conectadas são a nova realidade do mercado fitness. Com tecnologias que elevam a segurança, a comunicação, a experiência do aluno e a gestão interna, a Zênite Tech ajuda academias de todo o país a atingirem um novo patamar de excelência."
+  },
+  {
+   "type": "paragraph",
+   "html": "<a href=\"/fale-conosco\">Fale com um especialista</a> da Zênite Tech e descubra como transformar sua academia em um ambiente inteligente, moderno e irresistível para seus alunos."
+  }
+ ]
+}

@@ -4,13 +4,14 @@ const SITE = 'https://www.zenite.tech'
 export const site = SITE
 
 // Caminhos internos do app (SPA). Usados pela navegação interna via <Link>.
-// O que ainda não tem página interna (Blog) segue apontando para o site oficial.
 export const paths = {
   home: '/',
   quemSomos: '/quem-somos',
   segmentos: '/segmentos',
   solucoes: '/solucoes',
   produtos: '/produtos',
+  blog: '/blog',
+  blogTodos: '/blog/todos',
   faleConosco: '/fale-conosco',
   trabalheConosco: '/trabalhe-conosco',
 }

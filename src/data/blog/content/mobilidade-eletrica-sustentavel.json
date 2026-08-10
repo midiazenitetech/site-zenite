@@ -1,0 +1,201 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "O futuro da mobilidade e já chegou e ele é elétrico. Cada vez mais, os <a href=\"/segmentos/condominios\">condomínios empresariais e residenciais</a> estão se adaptando à nova era da mobilidade elétrica sustentável, onde eficiência energética e responsabilidade ambiental andam de mãos dadas."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech, especialista em automação e soluções tecnológicas, vem liderando essa transformação com a implantação de <a href=\"/solucoes/avant-charge\">carregadores veiculares inteligentes</a> (<a href=\"https://www.wallbox.digital/\"><u>Wallbox</u></a>), que unem praticidade, segurança e sustentabilidade para gestores condominiais e usuários."
+  },
+  {
+   "type": "paragraph",
+   "html": "Mais do que uma tendência, as estações de recarga representam um diferencial competitivo e de valorização patrimonial, tornando os empreendimentos mais modernos e atraentes para moradores, investidores e empresas."
+  },
+  {
+   "type": "heading",
+   "html": "Mobilidade elétrica sustentável: a nova realidade dos condomínios",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O crescimento da frota de veículos elétricos no Brasil é exponencial. De acordo com a <a href=\"https://abve.org.br/\">Associação Brasileira do Veículo Elétrico</a> (ABVE), o país já ultrapassou 250 mil veículos elétricos e híbridos em circulação e a projeção é dobrar esse número nos próximos anos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com isso, cresce a demanda por infraestrutura de recarga em locais de uso cotidiano: condomínios, empresas e academias. Os empreendimentos que se antecipam a essa tendência estão se posicionando como protagonistas da mobilidade verde, agregando valor e sustentabilidade ao seu ambiente."
+  },
+  {
+   "type": "paragraph",
+   "html": "Instalar carregadores veiculares inteligentes é mais do que atender a uma necessidade técnica é investir na evolução e valorização do patrimônio."
+  },
+  {
+   "type": "heading",
+   "html": "O que é um carregador veicular inteligente (Wallbox)",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O Wallbox é uma estação de recarga elétrica compacta e segura, instalada em parede ou pedestal, capaz de fornecer energia controlada e eficiente para veículos elétricos. Diferente de uma tomada comum, o wallbox foi desenvolvido para oferecer recarga rápida, monitoramento remoto e total segurança elétrica."
+  },
+  {
+   "type": "paragraph",
+   "html": "Os carregadores inteligentes da Zênite Tech contam com tecnologia de ponta para:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controlar o consumo de energia em tempo real;",
+    "Distribuir carga de forma inteligente, evitando sobrecargas na rede;",
+    "Permitir acesso remoto e relatórios automáticos;",
+    "Garantir segurança com autenticação de uso;",
+    "Operar com eficiência energética e compatibilidade solar."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essas características fazem do Wallbox um equipamento essencial para condomínios que desejam se alinhar às novas exigências ambientais e de conforto."
+  },
+  {
+   "type": "heading",
+   "html": "Sustentabilidade e valorização patrimonial",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Adotar carregadores elétricos é uma decisão estratégica que vai além da comodidade, é uma ação concreta de sustentabilidade. Com o uso da energia elétrica (e especialmente quando combinada à energia solar), os condomínios conseguem <a href=\"/blog/como-os-carregadores-veiculares-ajudam-na-reducao-da-pegada-de-carbono\">reduzir sua pegada de carbono</a>, promovendo uma mobilidade limpa e acessível."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além disso, a presença de estações de recarga:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Aumenta o valor de mercado do empreendimento;",
+    "Atrai novos perfis de moradores e locatários: conectados, conscientes e tecnológicos;",
+    "Fortalece o posicionamento ESG (Environmental, Social and Governance);",
+    "Reduz custos de abastecimento em frotas internas e veículos corporativos."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Condomínios com infraestrutura elétrica preparada para o futuro tornam-se mais competitivos e sustentáveis, características cada vez mais valorizadas no mercado imobiliário."
+  },
+  {
+   "type": "heading",
+   "html": "Aplicações em condomínios residenciais e empresariais",
+   "level": 2
+  },
+  {
+   "type": "heading",
+   "html": "Condomínios residenciais",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Nos residenciais, os carregadores inteligentes oferecem conveniência e autonomia aos moradores. É possível carregar o veículo durante a noite, acompanhar o consumo via aplicativo e até realizar o rateio automático de energia entre unidades."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além da praticidade, a instalação dos carregadores moderniza o empreendimento e atrai compradores conscientes, que buscam imóveis compatíveis com um estilo de vida sustentável."
+  },
+  {
+   "type": "heading",
+   "html": "Condomínios empresariais",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Nos empresariais, os carregadores Zênite contribuem para a gestão energética eficiente e para o cumprimento das metas ESG corporativas. Empresas instaladas nesses condomínios valorizam o benefício de carregar veículos elétricos de colaboradores e visitantes com segurança e controle total."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além disso, é possível configurar o sistema para gerar relatórios de uso e consumo, fundamentais para auditorias e gestão de energia."
+  },
+  {
+   "type": "heading",
+   "html": "Eficiência e economia: o impacto da tecnologia na gestão energética",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Um dos maiores diferenciais dos carregadores inteligentes é a gestão automatizada do consumo elétrico. Com recursos como balanceamento de carga e recarga programada, os equipamentos otimizam o uso da rede elétrica e reduzem custos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Os carregadores da Zênite Tech são projetados para operar de forma inteligente, adaptando-se à capacidade da instalação e evitando picos de energia. Isso garante uma recarga estável, segura e eficiente, mesmo em condomínios com múltiplos pontos de carregamento."
+  },
+  {
+   "type": "paragraph",
+   "html": "A tecnologia também permite o monitoramento remoto via aplicativo, oferecendo transparência e controle total para síndicos e administradores."
+  },
+  {
+   "type": "heading",
+   "html": "Segurança e conformidade técnica",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech segue rigorosamente as normas brasileiras e internacionais de segurança elétrica, garantindo total confiabilidade em cada projeto."
+  },
+  {
+   "type": "paragraph",
+   "html": "Todos os carregadores instalados contam com:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "<a href=\"https://www.gov.br/inmetro/pt-br\">Certificação ABNT e INMETRO</a>;",
+    "Proteção contra sobrecarga e superaquecimento;",
+    "Desligamento automático em caso de falhas;",
+    "Estrutura resistente a intempéries (IP65 ou superior);",
+    "Aterramento e isolamento elétrico reforçados."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essas garantias asseguram uma instalação duradoura, segura e em conformidade com as exigências do setor elétrico."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: tecnologia e sustentabilidade para o futuro dos condomínios",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com mais de 30 anos de experiência em automação e inovação, a Zênite Tech é referência em infraestrutura de recarga veicular inteligente. A empresa entrega projetos completos, desde o planejamento técnico até a instalação, configuração e suporte contínuo."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Equipamentos homologados e de alto desempenho;",
+    "Instalação técnica certificada;",
+    "Relatórios e controle em nuvem;",
+    "Suporte especializado e manutenção preventiva;",
+    "Soluções adaptadas para condomínios residenciais e empresariais."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite Tech, o seu condomínio entra definitivamente na era da mobilidade elétrica, com eficiência, segurança e sustentabilidade."
+  },
+  {
+   "type": "heading",
+   "html": "Conclusão",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Os carregadores veiculares inteligentes deixaram de ser um luxo e se tornaram um diferencial estratégico para condomínios que desejam atrair novos moradores, valorizar o patrimônio e fortalecer sua imagem sustentável."
+  },
+  {
+   "type": "paragraph",
+   "html": "<a href=\"/fale-conosco\">Entre em contato com um especialista</a> da Zênite Tech e descubra como implantar estações de recarga elétrica no seu condomínio. Sustentabilidade e tecnologia caminham juntas e a Zênite conecta você ao futuro da mobilidade."
+  }
+ ]
+}

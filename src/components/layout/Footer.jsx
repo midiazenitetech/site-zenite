@@ -8,6 +8,7 @@ import Logo from '../ui/Logo'
 const empresaLinks = [
   { label: 'Quem Somos', to: paths.quemSomos },
   { label: 'Produtos', to: paths.produtos },
+  { label: 'Blog', to: paths.blog },
   { label: 'Trabalhe Conosco', to: paths.trabalheConosco },
   { label: 'Fale Conosco', to: paths.faleConosco },
 ]
@@ -110,16 +111,6 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-              <li>
-                <a
-                  href={routes.blog}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-400 transition-colors hover:text-accent-400"
-                >
-                  Blog
-                </a>
-              </li>
             </ul>
           </div>
         </div>

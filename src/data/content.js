@@ -16,7 +16,7 @@
   LifeBuoy,
   MonitorPlay,
 } from 'lucide-react'
-import { paths, routes, segmentosRoutes, social, contato } from './links'
+import { paths, segmentosRoutes, social, contato } from './links'
 
 // Navegação principal. `to` = rota interna (SPA); `external: true` abre o site oficial.
 export const nav = [
@@ -24,7 +24,7 @@ export const nav = [
   { label: 'Segmentos', to: paths.segmentos },
   { label: 'Soluções', to: paths.solucoes },
   { label: 'Produtos', to: paths.produtos },
-  { label: 'Blog', to: routes.blog, external: true },
+  { label: 'Blog', to: paths.blog },
 ]
 
 export const stats = [
@@ -35,7 +35,9 @@ export const stats = [
 ]
 
 // Portfólio de soluções (nomenclatura oficial da marca).
-// `image` = foto contextual quando existe no acervo; senão o card usa o ícone.
+// `image` = imagem ÚNICA da solução, usada em TODO lugar onde o card/vitrine aparece
+// (home, showcase de segmento, página Produtos). Escolhida para funcionar tanto como
+// fundo full-bleed (object-cover) quanto contida (object-contain). Sem overrides por página.
 // `href` sempre leva a uma conversa com especialista (páginas de detalhe: próximo passo).
 export const solutions = [
   {
@@ -45,7 +47,7 @@ export const solutions = [
     description:
       'WhatsApp, redes sociais e central telefônica em um único painel — com IA que atende, responde e qualifica clientes automaticamente, 24/7.',
     icon: Headset,
-    image: '/assets/solucoes/zipy-multiatendimento.png',
+    image: '/assets/solucoes/conciergia-atendimento-ia.png',
     tags: ['IA', 'WhatsApp', 'Telefonia'],
     href: paths.faleConosco,
     featured: true,
@@ -58,7 +60,7 @@ export const solutions = [
     description:
       'A ZIPY IA conversa, qualifica, agenda e vende pelo WhatsApp 24h por dia — API oficial Meta, múltiplos atendentes em um único número.',
     icon: MessageCircle,
-    image: '/assets/solucoes/whatsapp-ia-hero.webp',
+    image: '/assets/solucoes/conciergia-atendente.jpg',
     tags: ['Chatbot', 'IA', 'CRM'],
     href: paths.faleConosco,
     featured: true,
@@ -71,7 +73,7 @@ export const solutions = [
     description:
       'Ramais ilimitados, URA e gravação de chamadas sem central física. Escale a comunicação com qualidade de operadora.',
     icon: PhoneCall,
-    image: '/assets/solucoes/pabx-em-nuvem.png',
+    image: '/assets/solucoes/pabx-atendente.jpg',
     tags: ['VoIP', 'Ramais', 'URA'],
     href: paths.faleConosco,
   },
@@ -82,7 +84,7 @@ export const solutions = [
     description:
       'Vídeo-monitoramento inteligente que detecta eventos e dispara alertas em tempo real para proteger a sua operação.',
     icon: Cctv,
-    image: null,
+    image: '/assets/solucoes/guardia-catraca-horizontal.png',
     tags: ['Vídeo', 'IA', 'Alertas'],
     href: paths.faleConosco,
     featured: true,
@@ -95,7 +97,7 @@ export const solutions = [
     description:
       'Entrada em 0,3 segundo, notificação instantânea para os pais e portaria blindada — segurança escolar que funciona sozinha.',
     icon: GraduationCap,
-    image: '/assets/solucoes/escolas-hero.webp',
+    image: '/assets/solucoes/escolas-plataforma.webp',
     tags: ['Educação', 'Segurança'],
     href: paths.faleConosco,
   },
@@ -107,7 +109,7 @@ export const solutions = [
     description:
       'O responsável avisa que chegou pelo app, o aluno aparece no painel da escola e a saída só termina quando o sistema confirma a liberação.',
     icon: MonitorPlay,
-    image: '/assets/solucoes/painel-chamada-painel.png',
+    image: '/assets/solucoes/painel-chamada-aluna.png',
     tags: ['Educação', 'App', 'Painel'],
     href: paths.faleConosco,
   },
@@ -142,7 +144,7 @@ export const solutions = [
     description:
       'Estações de recarga para veículos elétricos, com gestão de consumo e monitoramento remoto para frotas e estabelecimentos.',
     icon: PlugZap,
-    image: '/assets/solucoes/carregador-veicular.png',
+    image: '/assets/solucoes/avant-charge-estacao.png',
     tags: ['EV', 'Sustentável'],
     href: paths.faleConosco,
     featured: true,
@@ -154,7 +156,7 @@ export const solutions = [
     description:
       'Acesso, energia, climatização e segurança integrados em uma só plataforma para prédios e condomínios.',
     icon: Building2,
-    image: '/assets/solucoes/predio-hero.webp',
+    image: '/assets/solucoes/predio-painel.webp',
     tags: ['Automação', 'IoT'],
     href: paths.faleConosco,
   },

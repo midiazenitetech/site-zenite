@@ -1,0 +1,32 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "Com a chegada da <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm\">Lei Geral de Proteção de Dados</a> (LGPD), todas as instituições de ensino, públicas ou privadas, estão obrigadas a adotar medidas para proteger as informações de alunos, professores, funcionários e visitantes."
+  },
+  {
+   "type": "paragraph",
+   "html": "Neste contexto, o <a href=\"/solucoes/escolas\"><strong><u>controle de acesso</u></strong></a> é uma ferramenta essencial para preservar a privacidade nas escolas, porque ele garante que somente indivíduos autorizados, tenham acesso às instalações e aos sistemas que armazenam dados pessoais. Soluções como <strong>reconhecimento facial</strong>, <a href=\"/segmentos/escolas\"><strong><u>catracas eletrônicas</u></strong></a> e <strong>câmeras</strong> ajudam a restringir as permissões, o que diminui o risco de vazamentos, violações e manipulação de informações confidenciais."
+  },
+  {
+   "type": "paragraph",
+   "html": "Esses sistemas de <strong>controle de acesso</strong> não apenas gerenciam a entrada física nas dependências da escola, mas também podem ser integrados a <em>softwares</em> que armazenam os dados dos alunos. Sistemas que utilizam biometria ou cartões podem <a href=\"/blog/controle-de-frequencia-automatizado-escolas-guardia\">registrar a presença dos estudantes</a> e funcionários, controlando o fluxo."
+  },
+  {
+   "type": "paragraph",
+   "html": "Isso é particularmente importante em áreas como a secretaria, onde são mantidos registros acadêmicos, frequência escolar e outros dados sensíveis."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Proteção de Dados e Soluções de Controle de Acesso</strong>"
+  },
+  {
+   "type": "paragraph",
+   "html": "Para que o <a href=\"/solucoes/guardia\"><strong><u>controle de acesso</u></strong></a> realmente contribua para a privacidade, é essencial que ele seja parte de uma estratégia abrangente de proteção de dados. A LGPD exige que o tratamento de dados pessoais, especialmente de crianças e adolescentes, seja realizado com a máxima cautela, sempre com consentimento informado e claro dos pais ou responsáveis. Um exemplo disso é o uso de câmeras de <a href=\"/solucoes/escolas\"><strong><u>segurança</u></strong></a> nas escolas. Sua utilização deve ser regulada para garantir a privacidade. O armazenamento e o acesso a essas gravações precisam ser controlados e apenas pessoas com permissões específicas devem ter a capacidade de visualizar essas imagens. Além disso, é crucial que os dados coletados, como imagens ou registros de entrada e saída, sejam usados apenas para as finalidades para as quais foram autorizados, como <strong>segurança</strong> e controle de presença, e não para outros fins sem o devido consentimento."
+  },
+  {
+   "type": "paragraph",
+   "html": "A privacidade é uma responsabilidade que vai além do cumprimento legal, é uma questão de assegurar o bem-estar de todos. Uma <a href=\"/blog/seguranca-de-dados-nas-escolas-o-que-diz-a-lgpd-sobre-controle-de-acesso\">política sólida de proteção de dados</a>, aliada a soluções inteligentes, é essencial para garantir que as escolas estejam prontas para lidar com os desafios do mundo digital."
+  }
+ ]
+}

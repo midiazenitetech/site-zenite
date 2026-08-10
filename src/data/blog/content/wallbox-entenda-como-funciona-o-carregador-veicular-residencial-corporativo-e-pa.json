@@ -1,0 +1,221 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "A mobilidade elétrica está transformando a forma como nos deslocamos e consumimos energia. Com a popularização dos veículos elétricos, cresce também a necessidade de infraestruturas de recarga seguras, eficientes e acessíveis. Nesse cenário, o <a href=\"https://www.wallbox.digital/\"><u>Wallbox</u></a> carregador veicular de parede, surge como a solução ideal para quem busca praticidade, desempenho e economia."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech, referência nacional em automação e tecnologia, oferece <a href=\"/solucoes/avant-charge\">carregadores Wallbox de alta eficiência</a>, projetados para atender desde residências particulares até empresas, condomínios e academias que desejam se destacar pela inovação e sustentabilidade."
+  },
+  {
+   "type": "heading",
+   "html": "O que é um Wallbox e como ele funciona",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O Wallbox é uma estação de recarga elétrica compacta, instalada em parede ou pedestal, capaz de fornecer energia de forma controlada e segura para veículos elétricos. Diferente de uma tomada comum, ele foi projetado para entregar potência constante, monitorar o carregamento em tempo real e proteger o sistema elétrico contra falhas."
+  },
+  {
+   "type": "paragraph",
+   "html": "Seu funcionamento é simples e automatizado:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "O veículo é conectado ao wallbox por um cabo de recarga;",
+    "O sistema reconhece o carro e inicia a transferência de energia de forma segura;",
+    "Sensores monitoram a corrente, temperatura e tensão;",
+    "Quando a carga é completada, o wallbox interrompe automaticamente o fornecimento."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa automação garante segurança, eficiência energética e proteção elétrica total, tanto em ambientes residenciais quanto corporativos."
+  },
+  {
+   "type": "heading",
+   "html": "Por que escolher um Wallbox em vez de um carregador comum",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Embora seja tecnicamente possível carregar um carro elétrico em uma tomada convencional, essa prática é inadequada e insegura para uso contínuo."
+  },
+  {
+   "type": "paragraph",
+   "html": "O Wallbox oferece vantagens significativas:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Segurança elétrica: sensores internos evitam sobrecarga e superaquecimento;",
+    "Velocidade de recarga: até 5 vezes mais rápido que uma tomada comum;",
+    "Controle e monitoramento: acompanhamento de energia consumida e tempo de carga;",
+    "Compatibilidade universal: atende diferentes padrões e conectores (Tipo 1, Tipo 2, etc.);",
+    "Eficiência energética: reduz perdas de energia e otimiza o consumo;",
+    "Design compacto e elegante: ideal para ambientes modernos, internos ou externos."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Esses diferenciais fazem do Wallbox a melhor opção para quem busca tecnologia, segurança e praticidade no carregamento de veículos elétricos."
+  },
+  {
+   "type": "heading",
+   "html": "Aplicações práticas: residências, empresas, condomínios e academias",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A versatilidade do Wallbox permite sua instalação em diversos tipos de ambientes: cada um com objetivos e benefícios distintos."
+  },
+  {
+   "type": "heading",
+   "html": "Residências:",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "O Wallbox residencial é ideal para quem deseja carregar o veículo com comodidade e segurança em casa. Ele permite o agendamento de horários de carga, o controle de consumo de energia e o acesso exclusivo por meio de senha ou aplicativo. Além disso, agrega valorização ao imóvel e autonomia energética para o usuário."
+  },
+  {
+   "type": "heading",
+   "html": "Empresas e frotas corporativas:",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Nas empresas, o Wallbox contribui para a modernização da frota elétrica e o cumprimento de metas ESG. Gestores podem monitorar relatórios de consumo por veículo ou colaborador, controlar o uso e reduzir custos operacionais com combustível. O sistema é ideal para estacionamentos corporativos e áreas de uso compartilhado."
+  },
+  {
+   "type": "heading",
+   "html": "Condomínios:",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Nos <a href=\"/segmentos/condominios\">condomínios residenciais e empresariais</a>, o wallbox pode ser instalado em vagas compartilhadas ou individuais, com controle de uso, cobrança automatizada e relatórios centralizados. Essa estrutura traz organização, transparência e valorização ao empreendimento."
+  },
+  {
+   "type": "heading",
+   "html": "Academias e centros esportivos:",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "As academias modernas estão incorporando carregadores Wallbox como parte da experiência de <a href=\"/blog/carregadores-veiculares-em-academias-conveniencia-e-sustentabilidade-para-seus-a\">conveniência e sustentabilidade</a>. Oferecer pontos de recarga para clientes e funcionários é uma forma de:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Fortalecer a imagem da academia como marca inovadora e ecológica;",
+    "Proporcionar conforto e praticidade a quem utiliza veículos elétricos;",
+    "Gerar valor agregado e fidelização ao público."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A instalação é simples, segura e compatível com o ritmo dinâmico desses espaços."
+  },
+  {
+   "type": "heading",
+   "html": "Tipos e potências do carregador veicular Wallbox",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Os carregadores Wallbox estão disponíveis em diferentes configurações, variando de acordo com a potência e o tipo de rede elétrica."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Wallbox residencial (3,7 kW a 7,4 kW): ideal para uso doméstico, com recarga completa em 6 a 8 horas.",
+    "Wallbox corporativo (11 kW a 22 kW): indicado para empresas e academias, com recarga mais rápida e gestão de múltiplos usuários.",
+    "Wallbox trifásico de alta potência: voltado a estacionamentos e frotas elétricas, com recarga rápida e distribuição inteligente de energia."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech realiza o dimensionamento técnico conforme a infraestrutura elétrica do local, garantindo eficiência, conformidade e segurança."
+  },
+  {
+   "type": "heading",
+   "html": "Segurança e conformidade técnica",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A segurança elétrica é um dos pilares da Zênite Tech. Todos os modelos de wallbox comercializados pela empresa contam com:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Certificação de conformidade ABNT e <a href=\"https://www.gov.br/inmetro/pt-br\">INMETRO</a>;",
+    "Proteção contra surtos elétricos e sobrecargas;",
+    "Desligamento automático em caso de falhas;",
+    "Isolamento de circuito e aterramento reforçado;",
+    "Estrutura resistente a intempéries (grau IP65 ou superior)."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Esses recursos garantem recarga estável e confiável, independentemente do ambiente de instalação."
+  },
+  {
+   "type": "heading",
+   "html": "Sustentabilidade e eficiência energética",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A adoção do Wallbox inteligente não é apenas uma questão tecnológica: é um passo em direção à sustentabilidade corporativa e urbana. Com o controle inteligente de energia, empresas, academias e residências reduzem desperdícios, equilibram a demanda elétrica e contribuem para a <a href=\"/blog/como-os-carregadores-veiculares-ajudam-na-reducao-da-pegada-de-carbono\">redução de emissões de carbono</a>."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além disso, o uso de carregadores eficientes diminui o custo por quilômetro rodado e viabiliza a integração com sistemas de energia solar, tornando o carregamento ainda mais limpo e econômico."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: especialista em soluções para recarga inteligente",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com mais de 30 anos de experiência em automação, energia e tecnologia, a Zênite Tech é referência em infraestrutura de recarga para veículos elétricos. A empresa oferece projetos completos de wallbox, desde o estudo técnico até a instalação e suporte pós-venda."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Equipamentos homologados e de alto desempenho;",
+    "Instalação e configuração personalizadas;",
+    "Suporte técnico e manutenção especializada;",
+    "Soluções adaptadas para residências, empresas, condomínios e academias."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite Tech, recarregar um veículo elétrico se torna uma experiência simples, segura e inteligente."
+  },
+  {
+   "type": "heading",
+   "html": "Conclusão",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O Wallbox é mais do que um carregador, é um símbolo da evolução da mobilidade elétrica. Seja em casa, no trabalho, no condomínio ou na academia, ele oferece conforto, eficiência e sustentabilidade, integrando tecnologia e praticidade no dia a dia."
+  },
+  {
+   "type": "paragraph",
+   "html": "<a href=\"/fale-conosco\">Entre em contato com a Zênite Tech</a> e descubra como implementar estações de recarga inteligentes no seu espaço. O futuro da energia está ao seu alcance e começa com a Zênite Tech."
+  }
+ ]
+}

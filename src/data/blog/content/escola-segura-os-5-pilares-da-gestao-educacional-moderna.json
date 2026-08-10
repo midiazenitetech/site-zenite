@@ -1,0 +1,289 @@
+{
+ "blocks": [
+  {
+   "type": "heading",
+   "html": "<strong>Segurança escolar é estrutura, não reação</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Durante muitos anos, segurança escolar foi tratada como resposta a incidentes."
+  },
+  {
+   "type": "paragraph",
+   "html": "Um portão reforçado após um episódio.Uma câmera instalada depois de um problema.Um procedimento criado após uma ocorrência."
+  },
+  {
+   "type": "paragraph",
+   "html": "Esse modelo já não atende à realidade atual."
+  },
+  {
+   "type": "paragraph",
+   "html": "Hoje, escolas operam com múltiplos turnos, grande circulação diária, exigência crescente de transparência e responsabilidade institucional."
+  },
+  {
+   "type": "paragraph",
+   "html": "Uma <a href=\"/solucoes/escolas\">Escola Segura</a> não nasce de medidas isoladas.Ela é construída sobre pilares estruturais que sustentam a operação pedagógica, administrativa e institucional."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Pilar 1 - Controle de acesso estruturado</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Toda Escola Segura começa pelo mesmo ponto crítico: a entrada."
+  },
+  {
+   "type": "paragraph",
+   "html": "Quem entra? Quando entra? Em qual condição permanece?"
+  },
+  {
+   "type": "paragraph",
+   "html": "Sem controle estruturado:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Não há rastreabilidade",
+    "Não há dados confiáveis",
+    "Não há base sólida para decisões"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com <a href=\"/solucoes/guardia\">reconhecimento facial</a> e regras automatizadas, o controle de acesso deixa de depender da atenção humana constante e passa a ser auditável."
+  },
+  {
+   "type": "paragraph",
+   "html": "O primeiro pilar da Escola Segura é organizar o fluxo físico com previsibilidade."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Pilar 2 - Integração entre acesso e gestão escolar</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Registrar entrada é importante. Integrar essa informação à gestão é estratégico."
+  },
+  {
+   "type": "paragraph",
+   "html": "Quando controle de acesso e sistema de gestão escolar trabalham juntos:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "A frequência é registrada automaticamente",
+    "Não há divergência entre presença real e sistema",
+    "Relatórios são consistentes",
+    "Auditorias se tornam simples"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A Escola Segura elimina retrabalho e reduz falhas humanas por meio da integração."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Pilar 3 - Monitoramento inteligente com câmeras com IA</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Câmeras tradicionais registram imagens. <a href=\"/blog/quando-a-imagem-vira-informacao-como-cameras-com-ia-na-escola-ampliam-a-visao-da\">Câmeras com IA</a> interpretam comportamentos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Em uma Escola Segura, o monitoramento inteligente permite:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Leitura contínua do fluxo de alunos",
+    "Identificação de movimentações fora do padrão",
+    "Análise de uso dos espaços comuns",
+    "Registro estruturado de eventos relevantes"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A escola passa a enxergar padrões, não apenas imagens."
+  },
+  {
+   "type": "paragraph",
+   "html": "Segurança deixa de ser vigilância reativa e passa a ser inteligência preventiva."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Pilar 4 - Comunicação institucional organizada</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Segurança também é percepção."
+  },
+  {
+   "type": "paragraph",
+   "html": "Pais e responsáveis precisam confiar que a escola:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Sabe quem entrou",
+    "Sabe quem saiu",
+    "Responde com clareza",
+    "Mantém informações organizadas"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Quando <a href=\"/blog/comunicacao-descentralizada-e-o-maior-gargalo-invisivel-da-sua-operacao\">a comunicação é descentralizada</a>, surgem ruídos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Quando é institucionalizada, estruturada e rastreável, a Escola Segura fortalece a confiança da comunidade."
+  },
+  {
+   "type": "paragraph",
+   "html": "Segurança não é apenas proteger, é comunicar com clareza."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Pilar 5 - Governança e rastreabilidade</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Escolas modernas precisam responder a questionamentos com fatos, não versões."
+  },
+  {
+   "type": "paragraph",
+   "html": "Sem registros:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Não há comprovação",
+    "Não há governança",
+    "Não há proteção institucional"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A Escola Segura é capaz de demonstrar:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Quem esteve no ambiente",
+    "Quando esteve",
+    "Em qual horário",
+    "Em qual contexto"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Governança começa com registro confiável."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Escola Segura é integração, não tecnologia isolada</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Nenhum dos pilares funciona sozinho."
+  },
+  {
+   "type": "paragraph",
+   "html": "Controle sem integração gera retrabalho. Monitoramento sem análise gera excesso de imagem. Comunicação sem estrutura gera ruído."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Escola Segura nasce da integração entre:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle de acesso",
+    "Câmeras com IA",
+    "Gestão escolar",
+    "Comunicação institucional",
+    "Governança estruturada"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "É um ecossistema de proteção e organização."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>A visão da Zênite Tech sobre Escola Segura</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech entende que segurança escolar não se resolve com equipamentos isolados."
+  },
+  {
+   "type": "paragraph",
+   "html": "Ela é construída por meio de:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Diagnóstico técnico do ambiente",
+    "Implantação estruturada de controle de acesso",
+    "Monitoramento com IA",
+    "Integração com gestão escolar",
+    "Plataforma central com GuardIA",
+    "Comunicação institucional organizada"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A tecnologia atua de forma silenciosa, mas estratégica."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Conclusão: escola madura começa pela base</strong>",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Modernizar uma escola não é apenas digitalizar salas."
+  },
+  {
+   "type": "paragraph",
+   "html": "É estruturar processos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Uma Escola Segura:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Reduz improvisos",
+    "Aumenta previsibilidade",
+    "Protege alunos e colaboradores",
+    "Fortalece confiança da comunidade",
+    "Eleva o nível da gestão"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Se você quer estruturar os pilares de uma Escola Segura na sua instituição, <a href=\"/fale-conosco\">converse com um especialista</a> da Zênite Tech e conheça as soluções integradas de controle, monitoramento e gestão."
+  }
+ ]
+}

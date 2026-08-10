@@ -16,14 +16,6 @@ import Brands from '../components/sections/Brands'
 const solutionById = Object.fromEntries(allSolutions.map((s) => [s.id, s]))
 const MotionLink = motion.create(Link)
 
-// Imagem de fundo dos cards de solução recomendada (contexto condomínio).
-const SOLUTION_IMG = {
-  guardia: '/assets/solucoes/guardia-catraca-horizontal.png',
-  conciergia: '/assets/solucoes/whatsapp-ia-hero.webp',
-  'avant-charge': '/assets/solucoes/carregador-veicular.png',
-  'predio-inteligente': '/assets/solucoes/predio-painel.webp',
-}
-
 // Máscaras de fade do depoimento em destaque (mesmo padrão das páginas de solução).
 const BOTTOM_FADE = 'linear-gradient(to top, transparent 0%, #000 52%)'
 const SIDE_FADE = 'linear-gradient(to right, transparent 0%, #000 32%, #000 85%, transparent 100%)'
@@ -220,7 +212,7 @@ function WhySplit({ why }) {
 }
 
 /* ---------- 5 · Soluções recomendadas (cards com imagem de fundo) ---------- */
-function SolutionsShowcase({ nameSingular, ids }) {
+function SolutionsShowcase({ showcase, ids }) {
   const recs = ids.map((id) => solutionById[id]).filter(Boolean)
   return (
     <section className="relative overflow-hidden border-b border-hairline bg-surface-soft px-4 py-16 sm:px-6 lg:py-24">
@@ -228,16 +220,16 @@ function SolutionsShowcase({ nameSingular, ids }) {
       <motion.div {...reveal} variants={stagger(0.08)} className="relative mx-auto max-w-6xl">
         <motion.div variants={fadeUp} className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold text-[var(--color-ink)] sm:text-4xl">
-            As soluções ideais para o seu <span className="text-gradient">{nameSingular}</span>
+            {showcase.titleLead}<span className="text-gradient">{showcase.titleAccent}</span>
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-[var(--color-ink-muted)]">
-            Combine conforme o porte e a necessidade do empreendimento — e aprofunde em cada página.
+            {showcase.subtitle}
           </p>
         </motion.div>
 
         <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2">
           {recs.map((s) => {
-            const img = SOLUTION_IMG[s.id] || s.image
+            const img = s.image
             return (
               <MotionLink
                 key={s.id}
@@ -472,7 +464,7 @@ export default function SegmentoDetalhePage() {
       <BrandsBand />
       <SummaryBento summary={data.summary} />
       <WhySplit why={data.why} />
-      <SolutionsShowcase nameSingular={data.nameSingular} ids={data.solutions} />
+      <SolutionsShowcase showcase={data.showcase} ids={data.solutions} />
       <ProcessTimeline process={data.process} />
       <FeaturedTestimonial t={data.testimonial} />
       <Faq faq={data.faq} name={data.name} />

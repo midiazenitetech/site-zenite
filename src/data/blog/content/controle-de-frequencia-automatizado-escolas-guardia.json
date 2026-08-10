@@ -1,0 +1,209 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "A era das listas de presença em papel está chegando ao fim. Com o avanço da <strong>Inteligência Artificial</strong> e dos <a href=\"/solucoes/guardia\"><strong>sistemas de controle de acesso facial</strong></a>, as escolas estão descobrindo maneiras muito mais seguras, práticas e inteligentes de gerenciar a frequência de alunos e servidores."
+  },
+  {
+   "type": "paragraph",
+   "html": "O <strong>controle de frequência automatizado</strong> é o novo padrão de eficiência na educação moderna e representa um passo essencial rumo à <strong>transformação digital das instituições de ensino</strong>."
+  },
+  {
+   "type": "heading",
+   "html": "O Problema das Listas Manuais",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Durante décadas, registrar a presença dos alunos foi uma tarefa repetitiva e sujeita a erros. Professores preenchiam folhas, digitavam dados em planilhas e enviavam relatórios que, muitas vezes, chegavam atrasados ou incompletos às secretarias."
+  },
+  {
+   "type": "paragraph",
+   "html": "Esses métodos manuais geram uma série de desafios:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Falta de precisão nos registros;",
+    "Tempo perdido com processos burocráticos;",
+    "Dificuldade em integrar informações entre unidades;",
+    "Risco de fraudes ou marcações indevidas."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Em um cenário educacional que exige <strong>agilidade, transparência e rastreabilidade</strong>, manter processos manuais é um <strong>obstáculo</strong> tanto para escolas particulares quanto para redes públicas."
+  },
+  {
+   "type": "heading",
+   "html": "O Que É o Controle de Frequência Automatizado",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O <strong>controle de frequência automatizado</strong> substitui completamente o processo manual de registro por uma solução integrada baseada em <strong>reconhecimento facial</strong> e <strong>software de gestão</strong>."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com essa tecnologia, cada entrada e saída é registrada automaticamente, garantindo que os dados de presença sejam <strong>atualizados em tempo real</strong>, sem intervenção humana e sem margem para erro."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Como funciona:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "O aluno se aproxima do leitor facial na entrada da escola;",
+    "O <a href=\"/solucoes/escolas\"><strong>GuardIA</strong></a>, software da <strong>Zênite Tech</strong>, reconhece o rosto em frações de segundo;",
+    "A presença é marcada automaticamente no sistema;",
+    "As informações são enviadas ao painel da escola e podem ser acessadas por professores, diretores e secretarias."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "Integração Total com a Gestão Escolar",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O grande diferencial do <strong>GuardIA</strong> é sua <strong>integração completa</strong> com a rotina administrativa e pedagógica."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além de registrar a presença, o sistema permite cruzar dados de frequência com horários, turmas, turnos e unidades escolares."
+  },
+  {
+   "type": "paragraph",
+   "html": "Isso significa que:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "O controle de ponto dos servidores também pode ser automatizado;",
+    "As secretarias têm acesso a relatórios consolidados por aluno, turma ou escola;",
+    "Os gestores podem identificar <a href=\"/blog/o-impacto-silencioso-das-faltas-nao-registradas-como-a-ausencia-de-dados-prejudi\">ausências, atrasos e padrões de comportamento</a>;",
+    "E os pais recebem notificações automáticas sobre o horário de chegada e saída dos filhos."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Tudo isso em um sistema <strong>em nuvem</strong>, com <strong>segurança de dados</strong> e <strong>acesso remoto</strong>."
+  },
+  {
+   "type": "heading",
+   "html": "Como Funciona na Prática",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Imagine o seguinte cenário: Às 7h, os alunos chegam à escola e são reconhecidos automaticamente pelo leitor facial. O sistema marca a presença e envia a informação para o painel de gestão."
+  },
+  {
+   "type": "paragraph",
+   "html": "Caso algum aluno não seja identificado até o horário limite, um alerta é emitido. Às 8h, os responsáveis recebem uma notificação confirmando a entrada segura."
+  },
+  {
+   "type": "paragraph",
+   "html": "O processo é <strong>rápido, seguro e transparente</strong>, eliminando erros manuais e proporcionando <a href=\"/blog/escola-segura-pais-tranquilos-como-a-seguranca-bem-estruturada-gera-confianca\">tranquilidade a pais e gestores</a>."
+  },
+  {
+   "type": "heading",
+   "html": "Benefícios Diretos para Escolas e Redes Públicas",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A adoção do <strong>controle de frequência automatizado</strong> traz ganhos imediatos e mensuráveis:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Precisão total nos registros sem interferência manual;",
+    "Economia de tempo professores e secretarias deixam de preencher listas;",
+    "Relatórios inteligentes visualização rápida por turma, escola ou rede;",
+    "Alertas automáticos notificação imediata de atrasos ou ausências;",
+    "Gestão integrada dados unificados no GuardIA, sem necessidade de planilhas."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Além disso, o sistema <strong>aumenta a segurança</strong>, pois o reconhecimento facial impede falsificações ou substituições."
+  },
+  {
+   "type": "heading",
+   "html": "Modernização para Redes Municipais e Estaduais",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A <strong>Zênite Tech</strong> possui ampla experiência em implantar soluções de automação para o setor público."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o <strong>GuardIA</strong>, é possível conectar dezenas de escolas em um <strong>único painel de controle</strong>, facilitando o acompanhamento pela Secretaria de Educação."
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa integração permite:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Centralização de dados da rede escolar;",
+    "Acesso remoto a relatórios de presença e pontualidade;",
+    "Transparência em auditorias e prestações de contas;",
+    "Escalabilidade gradual — começando com poucas unidades e expandindo conforme o projeto evolui."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "Educação Inteligente e Gestão Digital",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Mais do que uma solução tecnológica, o <strong>controle de frequência automatizado</strong> representa um <strong>salto de maturidade</strong> na gestão educacional."
+  },
+  {
+   "type": "paragraph",
+   "html": "Ele transforma dados em informação útil, substitui tarefas repetitivas por automação e <strong>fortalece o elo entre escola, família e poder público</strong>."
+  },
+  {
+   "type": "paragraph",
+   "html": "Ao digitalizar o controle de frequência, as escolas ganham tempo para o que realmente importa: <strong>ensinar e cuidar dos alunos</strong>."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: Conectando Tecnologia e Educação",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com <a href=\"/quem-somos\">mais de 30 anos de experiência</a> em <strong>tecnologia e automação</strong>, a <strong>Zênite Tech</strong> é referência em <strong>controle de acesso facial</strong> e <strong>gestão inteligente</strong>."
+  },
+  {
+   "type": "paragraph",
+   "html": "O software <strong>GuardIA</strong> foi desenvolvido para atender desde <strong>escolas individuais</strong> até <strong>redes públicas completas</strong>, com total segurança, suporte técnico e acompanhamento especializado."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech oferece:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Instalação completa de leitores faciais e catracas;",
+    "Software GuardIA configurado em nuvem;",
+    "Treinamento para as equipes escolares;",
+    "Suporte contínuo, presencial ou remoto."
+   ]
+  }
+ ]
+}

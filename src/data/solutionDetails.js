@@ -506,9 +506,10 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/zipy-multiatendimento.png',
+      horizontalImage: '/assets/solucoes/conciergia-atendimento-ia.png',
       horizontalImageLabel: 'Painel da ConciergIA com atendimentos de WhatsApp e telefonia unificados',
-      verticalImageLabel: 'Foto vertical: atendente com headset usando o painel da ConciergIA',
+      verticalImage: '/assets/solucoes/conciergia-atendente.jpg',
+      verticalImageLabel: 'Atendente com headset usando o painel da ConciergIA',
       metric: {
         count: 2800,
         prefix: '+',
@@ -552,7 +553,8 @@ export const solutionDetails = {
       title: 'Conheça a ',
       titleAccent: 'ConciergIA',
       desc: 'O concierge digital da Zênite para empresas que vivem de atendimento: WhatsApp e central telefônica em um canal corporativo escalável, com IA que atende com linguagem humanizada e faz handoff suave para o atendente humano quando necessário.',
-      imageLabel: 'Foto: equipe de atendimento usando o painel da ConciergIA',
+      image: '/assets/solucoes/conciergia-equipe.jpg',
+      imageLabel: 'Equipe de atendimento usando o painel da ConciergIA',
       points: [
         { title: '+ Agilidade', text: 'Respostas em menos de 1 minuto e atendimento 24/7 — a IA resolve as rotinas e o time foca no complexo.' },
         { title: '+ Resultados', text: 'Mais leads qualificados e visibilidade total do funil: cada conversa vira uma oportunidade rastreável.' },
@@ -737,9 +739,10 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/pabx-em-nuvem.png',
+      horizontalImage: '/assets/solucoes/pabx-central.jpg',
       horizontalImageLabel: 'PABX em Nuvem da Zênite com ramais, URA e aplicativo softphone',
-      verticalImageLabel: 'Foto vertical: colaborador atendendo ligações pelo softphone',
+      verticalImage: '/assets/solucoes/pabx-atendente-vertical.jpg',
+      verticalImageLabel: 'Colaboradora atendendo ligações com headset pelo PABX em Nuvem',
       metric: {
         count: 2800,
         prefix: '+',
@@ -784,7 +787,8 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'PABX em Nuvem',
       desc: 'A central telefônica da Zênite que roda 100% em nuvem: ramais ilimitados, URA inteligente, gravação de chamadas e os seus números de sempre — recursos que antes exigiam servidor caro, ativados em poucos cliques.',
-      imageLabel: 'Foto: equipe atendendo ligações pelo aplicativo do PABX em Nuvem',
+      image: '/assets/solucoes/pabx-equipe.jpg',
+      imageLabel: 'Equipe atendendo ligações pelo PABX em Nuvem',
       points: [
         { title: '+ Economia', text: 'Até 60% de redução no custo com telefonia tradicional, com tarifas fixas e sem surpresas.' },
         { title: '+ Liberdade', text: 'Atenda pelo celular ou computador, em qualquer cidade, mantendo o número da empresa.' },
@@ -1217,7 +1221,7 @@ export const solutionDetails = {
         label: 'WhatsApp Multiatendimento com IA na prática',
         orientation: 'vertical',
       },
-      horizontalImage: '/assets/solucoes/whatsapp-ia-hero.webp',
+      horizontalImage: '/assets/solucoes/whatsapp-ia-atendimento.png',
       horizontalImageLabel: 'Smartphone exibindo conversa com a ZIPY IA no WhatsApp',
       metric: {
         count: 2800,
@@ -1263,7 +1267,7 @@ export const solutionDetails = {
       title: 'WhatsApp com ',
       titleAccent: 'IA da Zênite',
       desc: 'Mais que um chatbot: a ZIPY IA entende contexto e intenção, mantém o tom da sua marca e resolve o que antes só humano resolvia — nativa no WhatsApp oficial da sua empresa.',
-      image: '/assets/solucoes/zipy-multiatendimento.png',
+      image: '/assets/solucoes/conciergia-atendimento-ia.png',
       imageLabel: 'Painel do WhatsApp multiatendimento da Zênite com a ZIPY IA',
       points: [
         { title: '+ Vendas', text: 'A IA qualifica leads, agenda, envia boletos e recupera carrinhos — nenhuma oportunidade escapa.' },
@@ -1683,8 +1687,10 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImageLabel: 'Painel do Avant RH com espelho de ponto e relatórios de jornada',
-      verticalImageLabel: 'Colaboradora registrando o ponto por reconhecimento facial',
+      horizontalImage: '/assets/solucoes/avant-rh-ponto-eletronico.png',
+      horizontalImageLabel: 'Colaborador registrando o ponto no terminal facial do Avant RH',
+      verticalImage: '/assets/solucoes/avant-rh-ponto-app.jpg',
+      verticalImageLabel: 'Colaboradora registrando o ponto pelo aplicativo do Avant RH',
       metric: {
         count: 2800,
         prefix: '+',
@@ -1729,7 +1735,8 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'Avant RH',
       desc: 'A plataforma de gestão de jornada da Zênite: o colaborador registra o ponto por reconhecimento facial, biometria, aplicativo ou navegador, e o sistema calcula horas, extras e banco de horas automaticamente — com relatórios prontos para a folha e conformidade com a legislação.',
-      imageLabel: 'Foto: colaboradores registrando o ponto no relógio facial do Avant RH',
+      image: '/assets/solucoes/avant-rh-ponto-saude.jpg',
+      imageLabel: 'Colaboradora registrando o ponto no terminal facial do Avant RH em unidade de saúde',
       points: [
         { title: '+ Conformidade', text: 'Registros precisos e auditáveis, em dia com a legislação trabalhista e a LGPD.' },
         { title: '+ Produtividade', text: 'Cálculos e relatórios automáticos: o RH cuida de gente, não de planilha.' },
@@ -1913,8 +1920,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/carregador-veicular.png',
-      horizontalImageLabel: 'Estação de recarga Avant Charge carregando um veículo elétrico',
+      horizontalImage: '/assets/solucoes/avant-charge-recarga.jpg',
+      horizontalImageLabel: 'Veículo elétrico sendo carregado em estação de recarga',
+      verticalImage: '/assets/solucoes/avant-charge-conectando.jpg',
       verticalImageLabel: 'Cliente conectando o carregador Avant Charge ao carro elétrico',
       metric: {
         count: 2800,
@@ -1960,7 +1968,8 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'Avant Charge',
       desc: 'As estações de recarga da Zênite para estabelecimentos, condomínios e frotas: instalação flexível que se adapta a qualquer espaço, gestão inteligente de carga conforme a demanda e cobrança automática por sessão — tudo acompanhado pelo aplicativo.',
-      imageLabel: 'Foto: estação Avant Charge instalada no estacionamento do estabelecimento',
+      image: '/assets/solucoes/avant-charge-estacao.png',
+      imageLabel: 'Estação Avant Charge instalada no estacionamento do estabelecimento',
       points: [
         { title: '+ Receita', text: 'A recarga é cobrada automaticamente por sessão — o carregador se paga e vira fonte de receita.' },
         { title: '+ Atração', text: 'Ponto de recarga atrai um público de alto valor e fortalece a imagem sustentável da marca.' },
@@ -2144,9 +2153,9 @@ export const solutionDetails = {
 
     // 2 — Resultados comprovados
     proofGrid: {
-      horizontalImage: '/assets/solucoes/predio-lobby.webp',
+      horizontalImage: '/assets/solucoes/predio-lobby-premium.jpg',
       horizontalImageLabel: 'Lobby de acesso premium com controle facial do Prédio Inteligente',
-      verticalImage: '/assets/solucoes/predio-piscina.webp',
+      verticalImage: '/assets/solucoes/predio-lazer-premium.jpg',
       verticalImageLabel: 'Área de lazer premium com automação de cenários',
       metric: {
         count: 2800,
@@ -2192,7 +2201,7 @@ export const solutionDetails = {
       title: 'Conheça o ',
       titleAccent: 'Prédio Inteligente',
       desc: 'O modelo Zênite Tech em três pilares: acesso e circulação inteligente, segurança ativa com IA (GuardIA) e conforto com eficiência operacional — planejado na planta, entregue equipado e evoluindo depois da obra.',
-      image: '/assets/solucoes/predio-painel.webp',
+      image: '/assets/solucoes/predio-automacao.jpg',
       imageLabel: 'Painel de automação residencial na parede do apartamento',
       points: [
         { title: '+ Valorização', text: 'Diferenciação imediata no stand, menos objeções e VGV protegido por 3–4 anos.' },

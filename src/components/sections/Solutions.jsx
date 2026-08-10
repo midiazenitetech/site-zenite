@@ -12,19 +12,12 @@ const MotionLink = motion.create(Link)
 const byId = Object.fromEntries(solutions.map((s) => [s.id, s]))
 const highlights = highlightIds.map((id) => byId[id]).filter(Boolean)
 
-// Imagem de fundo de cada card destaque. Fotos oficiais do banco de imagens da
-// Zênite (ConciergIA, Avant Charge e Avant RH atualizadas pelo cliente).
-const CARD_IMG = {
-  conciergia: '/assets/solucoes/conciergia-atendimento-ia.png',
-  guardia: '/assets/solucoes/guardia-catraca-horizontal.png',
-  'avant-rh': '/assets/solucoes/avant-rh-ponto-eletronico.png',
-  'avant-charge': '/assets/solucoes/avant-charge-estacao.png',
-}
-
 // Card único e uniforme: imagem preenchendo todo o fundo, filtro escuro + fade
 // para legibilidade, e "Saiba mais" como botão preenchido.
+// A imagem vem do próprio dado da solução (`s.image`) — fonte única, sem override
+// por página, para o mesmo card aparecer igual em todo lugar.
 function SolutionCard({ s }) {
-  const img = CARD_IMG[s.id] || s.image
+  const img = s.image
   return (
     <MotionLink
       to={solutionLink(s)}

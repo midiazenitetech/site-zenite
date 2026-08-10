@@ -8,6 +8,9 @@ import SegmentosPage from './pages/SegmentosPage'
 import SegmentoDetalhePage from './pages/SegmentoDetalhePage'
 import FaleConoscoPage from './pages/FaleConoscoPage'
 import ProdutosPage from './pages/ProdutosPage'
+import BlogPage from './pages/BlogPage'
+import BlogArquivoPage from './pages/BlogArquivoPage'
+import BlogPostPage from './pages/BlogPostPage'
 import TrabalheConoscoPage from './pages/TrabalheConoscoPage'
 import NotFoundPage from './pages/NotFoundPage'
 
@@ -22,6 +25,9 @@ export default function App() {
         <Route path="segmentos/:slug" element={<SegmentoDetalhePage />} />
         <Route path="quem-somos" element={<QuemSomosPage />} />
         <Route path="produtos" element={<ProdutosPage />} />
+        <Route path="blog" element={<BlogPage />} />
+        <Route path="blog/todos" element={<BlogArquivoPage />} />
+        <Route path="blog/:slug" element={<BlogPostPage />} />
         <Route path="fale-conosco" element={<FaleConoscoPage />} />
         <Route path="trabalhe-conosco" element={<TrabalheConoscoPage />} />
         <Route path="*" element={<NotFoundPage />} />

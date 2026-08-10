@@ -5,12 +5,13 @@ import { Menu, X, ArrowUpRight, ChevronDown, ChevronRight, ArrowRight } from 'lu
 import { segments, solutionsTree } from '../../data/content'
 import { solutionLink } from '../../data/solutionDetails'
 import { hasSegmentDetail, segmentDetailPath } from '../../data/segmentDetails'
-import { paths, routes } from '../../data/links'
+import { paths } from '../../data/links'
 import Logo from '../ui/Logo'
 
 const empresaItems = [
   { label: 'Sobre', to: paths.quemSomos },
   { label: 'Produtos', to: paths.produtos },
+  { label: 'Blog', to: paths.blog },
   { label: 'Trabalhe Conosco', to: paths.trabalheConosco },
 ]
 
@@ -167,10 +168,6 @@ function EmpresaLinks({ onClick, itemClass }) {
           <ChevronRight className="h-4 w-4 shrink-0 text-brand-500" />
         </Link>
       ))}
-      <a href={routes.blog} target="_blank" rel="noopener noreferrer" onClick={onClick} className={itemClass}>
-        Blog
-        <ArrowUpRight className="h-4 w-4 shrink-0 text-brand-500" />
-      </a>
     </>
   )
 }

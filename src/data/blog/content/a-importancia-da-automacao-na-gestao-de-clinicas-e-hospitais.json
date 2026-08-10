@@ -1,0 +1,264 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "A rotina hospitalar é complexa, dinâmica e exige decisões rápidas, comunicação eficiente e segurança absoluta em cada processo. Com o aumento do volume de pacientes, profissionais e informações, a automação na gestão de clínicas e hospitais deixou de ser uma tendência, é hoje uma necessidade estratégica para instituições que buscam eficiência, segurança e qualidade no atendimento."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech, com suas soluções GuardIA (controle de acesso facial), Ponto Eletrônico Facial e ConciergIA (chatbot com inteligência artificial para WhatsApp), vem transformando a forma como as instituições de saúde organizam pessoas, acessos e atendimentos, fortalecendo ainda mais o avanço da automação na gestão de clínicas e hospitais."
+  },
+  {
+   "type": "heading",
+   "html": "O desafio da gestão manual na área da saúde",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Grande parte das instituições de saúde ainda depende de processos manuais para agendamento, controle de jornada e registro de acessos. Esses métodos, além de lentos, geram falhas, retrabalhos e riscos operacionais."
+  },
+  {
+   "type": "paragraph",
+   "html": "Os principais problemas são:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Atrasos no atendimento e dificuldade de comunicação com pacientes;",
+    "Falta de controle sobre entrada e circulação de pessoas;",
+    "Dificuldade para gerenciar escalas e plantões;",
+    "Processos administrativos descentralizados;",
+    "Baixa rastreabilidade e falta de integração entre setores."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "O resultado é um ambiente vulnerável e pouco eficiente, que sobrecarrega as equipes e compromete a experiência do paciente."
+  },
+  {
+   "type": "heading",
+   "html": "O papel da automação na gestão de clínicas e hospitais na transformação do setor hospitalar",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A automação hospitalar utiliza tecnologia e inteligência artificial para substituir tarefas repetitivas e conectar informações de diferentes setores: do atendimento à gestão de jornada."
+  },
+  {
+   "type": "paragraph",
+   "html": "Isso permite que médicos, enfermeiros e gestores ganhem tempo para o que realmente importa: o cuidado com o paciente"
+  },
+  {
+   "type": "paragraph",
+   "html": "Entre os principais ganhos estão:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Redução de falhas e retrabalhos;",
+    "Agilidade em processos administrativos;",
+    "Relatórios automáticos e rastreabilidade;",
+    "Segurança em acessos e dados;",
+    "Comunicação integrada e humanizada;",
+    "Otimização de custos e uso eficiente de recursos."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "GuardIA: controle inteligente de acesso",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O GuardIA, desenvolvido pela Zênite Tech, é a base da automação física e da segurança em instituições de saúde. Ele integra <a href=\"/solucoes/guardia\">controle de acesso facial</a>, monitoramento em tempo real e relatórios automáticos, garantindo segurança e rastreabilidade total em todos os setores do hospital ou clínica."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o GuardIA, é possível:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controlar quem entra e sai de áreas críticas como UTIs, centros cirúrgicos e farmácias;",
+    "Gerar registros detalhados de acessos com hora, data e imagem facial;",
+    "Monitorar movimentações em tempo real;",
+    "Emitir alertas de acessos indevidos e tentativas de fraude;",
+    "Integrar dados com sistemas administrativos e de segurança."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa automação transforma o controle de acesso em gestão estratégica, elevando o nível de segurança física e administrativa das instituições."
+  },
+  {
+   "type": "heading",
+   "html": "Ponto Eletrônico Facial: gestão eficiente de plantões e jornadas",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O <a href=\"/solucoes/avant-rh\">Ponto Eletrônico Facial da Zênite Tech</a> foi desenvolvido para lidar com a complexidade das escalas hospitalares. Com tecnologia de reconhecimento facial com IA, o sistema permite controle de jornada sem contato físico, ideal para ambientes clínicos e hospitalares."
+  },
+  {
+   "type": "paragraph",
+   "html": "Entre suas funcionalidades estão:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Registro automático de entrada e saída com autenticação facial;",
+    "Relatórios completos de presença, atrasos e horas extras;",
+    "Alertas automáticos para faltas e inconsistências;",
+    "Acompanhamento de múltiplas unidades e equipes em tempo real;",
+    "Conformidade total com a Portaria 671 do MTE e a LGPD."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "O ponto facial garante higiene, precisão e rastreabilidade, simplificando o trabalho do RH e promovendo transparência e <a href=\"/blog/ponto-eletronico-facial-na-saude-gestao-eficiente-de-plantoes-e-equipes-multidis\">eficiência na gestão de plantões</a>."
+  },
+  {
+   "type": "heading",
+   "html": "ConciergIA: atendimento automatizado e humanizado via WhatsApp",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O ConciergIA, chatbot inteligente da Zênite Tech, complementa a automação hospitalar com <a href=\"/solucoes/conciergia\">atendimento digital 24 horas via WhatsApp</a>. Ele é capaz de realizar tarefas que antes sobrecarregavam a recepção e o call center, como:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Agendar consultas e exames automaticamente;",
+    "Enviar lembretes e confirmações de atendimento;",
+    "Fazer triagem prévia de sintomas e dúvidas;",
+    "Gerar histórico de conversas e atendimentos para acompanhamento;",
+    "Responder com empatia e linguagem natural, mantendo o toque humano."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "O ConciergIA permite que <a href=\"/segmentos/clinicas\">clínicas e hospitais</a> melhorem a experiência do paciente, reduzam custos operacionais e agilizem processos administrativos, sem perder o fator humano."
+  },
+  {
+   "type": "heading",
+   "html": "O poder da integração: GuardIA + ConciergIA",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A força das soluções da Zênite Tech está na integração entre o controle físico e a comunicação digital. Enquanto o GuardIA garante segurança e controle de acesso, o ConciergIA promove atendimento automatizado e comunicação contínua com pacientes e equipes."
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa combinação cria um ecossistema hospitalar inteligente, no qual:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Os acessos são monitorados em tempo real;",
+    "A comunicação com pacientes é automatizada;",
+    "Relatórios e alertas garantem decisões rápidas;",
+    "A operação flui com transparência, segurança e agilidade."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Em redes públicas e privadas, essa integração permite centralizar dados e supervisionar múltiplas unidades, facilitando a gestão e auditoria administrativa."
+  },
+  {
+   "type": "heading",
+   "html": "Automação e humanização: o equilíbrio ideal",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Automatizar não significa substituir pessoas, significa libertá-las de tarefas repetitivas e burocráticas. Na saúde, esse equilíbrio é essencial: a tecnologia cuida da gestão, e as pessoas cuidam da vida."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o GuardIA, o Ponto Eletrônico Facial e o ConciergIA, os profissionais de saúde têm mais tempo e clareza para atuar, enquanto pacientes recebem atendimento mais rápido, preciso e acolhedor."
+  },
+  {
+   "type": "heading",
+   "html": "Segurança e conformidade com LGPD",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Toda automação hospitalar precisa respeitar o sigilo e a privacidade dos dados sensíveis. As soluções da Zênite Tech seguem rigorosamente as normas da <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm\">Lei Geral de Proteção de Dados (LGPD)</a>, garantindo:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Armazenamento seguro em nuvem;",
+    "Controle de acesso restrito e rastreável;",
+    "Consentimento e auditoria de informações;",
+    "Integração segura entre sistemas e plataformas."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com isso, clínicas e hospitais podem digitalizar seus processos sem abrir mão da confidencialidade e da conformidade legal."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: conectando tecnologia, gestão e cuidado",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com mais de 30 anos de experiência em automação e segurança, a Zênite Tech é referência nacional em soluções tecnológicas para o setor da saúde."
+  },
+  {
+   "type": "paragraph",
+   "html": "Suas soluções: GuardIA, Ponto Eletrônico Facial e ConciergIA, formam um ecossistema completo de gestão hospitalar inteligente, que une segurança, eficiência e atendimento humanizado."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite oferece:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Equipamentos de reconhecimento facial de alta precisão;",
+    "Softwares em nuvem com relatórios automáticos e dashboards inteligentes;",
+    "Chatbot com IA integrado à comunicação hospitalar;",
+    "Instalação, treinamento e suporte técnico especializados."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite Tech, clínicas e hospitais entram definitivamente na era da automação humanizada."
+  },
+  {
+   "type": "heading",
+   "html": "Conclusão",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A automação é o novo alicerce da gestão hospitalar moderna. Ela conecta setores, reduz falhas, otimiza recursos e melhora a experiência de pacientes e profissionais."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o GuardIA, o Ponto Eletrônico Facial e o ConciergIA, a Zênite Tech oferece às instituições de saúde o que há de mais avançado em tecnologia, eficiência e cuidado."
+  },
+  {
+   "type": "paragraph",
+   "html": "Fale agora com um especialista da Zênite Tech e descubra como implantar automação completa na sua clínica ou hospital."
+  },
+  {
+   "type": "paragraph",
+   "html": "Mais do que tecnologiaé segurança, eficiência e humanização em um só sistema."
+  }
+ ]
+}

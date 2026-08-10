@@ -1,0 +1,131 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "Em um mundo cada vez mais digital, os ataques cibernéticos continuam a evoluir, tornando-se mais frequentes e sofisticados. Conhecer os tipos mais comuns de ataques e saber como evitá-los é essencial para <a href=\"/blog/seguranca-digital-para-empresas-protegendo-seus-dados-e-operacoes\">proteger sua empresa e seus dados</a>. Neste artigo, vamos explorar os principais ataques cibernéticos e as melhores práticas para prevenir cada um deles."
+  },
+  {
+   "type": "heading",
+   "html": "<strong>1. Phishing</strong>",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "O phishing é um dos ataques mais comuns e utiliza e-mails, mensagens ou sites falsos para enganar usuários e obter informações confidenciais, como senhas e dados bancários."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Como evitar:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Educar funcionários sobre como <a href=\"https://cartilha.cert.br/\">identificar mensagens suspeitas</a>.",
+    "Implementar filtros de spam robustos.",
+    "Usar autenticação multifator (MFA) sempre que possível."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "<strong>2. Ransomware</strong>",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "O ransomware é um tipo de malware que bloqueia o acesso aos dados do usuário e exige um resgate para liberá-los. Empresas de todos os tamanhos são alvos frequentes."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Como evitar:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Realizar backups frequentes e seguros dos dados.",
+    "Manter sistemas e softwares sempre atualizados.",
+    "Implementar soluções avançadas de segurança contra malware."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "<strong>3. Ataques DDoS (Distributed Denial-of-Service)</strong>",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Os ataques DDoS sobrecarregam servidores e sistemas com um grande volume de tráfego, tornando os serviços indisponíveis para usuários legítimos."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Como evitar:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Implementar soluções de mitigação DDoS.",
+    "Monitorar continuamente o tráfego da rede.",
+    "Ter um <a href=\"https://www.cert.br/\">plano de resposta a incidentes</a> bem definido."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "<strong>4. Engenharia Social</strong>",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Este tipo de ataque envolve a manipulação psicológica para enganar indivíduos e obter acesso a informações confidenciais."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Como evitar:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Treinar funcionários para reconhecer tentativas de engenharia social.",
+    "Implementar <a href=\"/blog/como-implementar-um-sistema-de-seguranca-zero-trust-na-sua-empresa\">políticas rigorosas de segurança da informação</a>.",
+    "Monitorar atividades suspeitas regularmente."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "<strong>5. Malware</strong>",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "O malware inclui vírus, spyware, worms e cavalos de Troia que visam comprometer sistemas e roubar dados."
+  },
+  {
+   "type": "paragraph",
+   "html": "<strong>Como evitar:</strong>"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Instalar e manter atualizado um software antivírus eficaz.",
+    "Evitar downloads de fontes desconhecidas.",
+    "Monitorar continuamente o ambiente digital em busca de anomalias."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "<strong>Conclusão</strong>",
+   "level": 3
+  },
+  {
+   "type": "paragraph",
+   "html": "Proteger sua empresa contra ataques cibernéticos exige conhecimento e prevenção contínua. Investir em <a href=\"/solucoes\">soluções de segurança</a> e educar sua equipe são passos essenciais para garantir a proteção dos seus dados."
+  },
+  {
+   "type": "paragraph",
+   "html": "Quer saber mais sobre cibersegurança? Continue acompanhando nosso blog para dicas e práticas essenciais."
+  }
+ ]
+}

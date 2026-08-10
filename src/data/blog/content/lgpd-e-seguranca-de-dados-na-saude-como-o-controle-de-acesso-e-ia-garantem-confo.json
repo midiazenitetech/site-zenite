@@ -1,0 +1,225 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "A segurança da informação nunca foi tão importante no setor da saúde. Com a digitalização de prontuários, atendimentos online e sistemas integrados, clínicas e hospitais lidam diariamente com dados pessoais e sensíveis: de pacientes, colaboradores e prestadores de serviço."
+  },
+  {
+   "type": "paragraph",
+   "html": "Nesse cenário, estar em conformidade com a <a href=\"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm\">Lei Geral de Proteção de Dados (LGPD)</a> deixou de ser apenas uma exigência legal. É uma questão de ética, confiança e responsabilidade institucional."
+  },
+  {
+   "type": "paragraph",
+   "html": "As soluções GuardIA (controle de acesso) e ConciergIA (chatbot com IA para WhatsApp), da Zênite Tech, ajudam instituições de saúde a garantir segurança, rastreabilidade e conformidade, unindo controle de acesso inteligente e comunicação automatizada com proteção de ponta, cada uma em sua especialidade."
+  },
+  {
+   "type": "heading",
+   "html": "O risco da falta de controle sobre dados e acessos",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Em hospitais e clínicas, milhares de informações circulam a todo momento: prontuários médicos, dados pessoais, exames, laudos, prescrições, escalas e contratos. Quando esses dados são armazenados ou compartilhados de forma desorganizada, o risco de vazamento é alto e o impacto pode ser grave."
+  },
+  {
+   "type": "paragraph",
+   "html": "Principais riscos:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Acesso indevido a dados de pacientes;",
+    "Compartilhamento não autorizado de informações médicas;",
+    "Falta de rastreabilidade sobre quem acessou o quê e quando;",
+    "Descumprimento de normas legais e perda de credibilidade;",
+    "Sanções e multas previstas pela LGPD."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Para mitigar esses riscos, é essencial adotar tecnologias de autenticação, controle e registro de acesso."
+  },
+  {
+   "type": "heading",
+   "html": "O que a LGPD exige das instituições de saúde",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A LGPD (Lei nº 13.709/2018) estabelece regras claras para o tratamento de informações pessoais, especialmente as classificadas como dados sensíveis, que incluem informações de saúde."
+  },
+  {
+   "type": "paragraph",
+   "html": "Na prática, a LGPD exige que <a href=\"/segmentos/clinicas\">clínicas e hospitais</a>:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Tenham consentimento explícito do paciente para uso de dados;",
+    "Implementem mecanismos de controle e segurança;",
+    "Mantenham registros auditáveis sobre uso e acesso às informações;",
+    "Garantam transparência no tratamento de dados;",
+    "Possuam DPO (encarregado de dados);",
+    "Notifiquem incidentes de segurança."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Cumprir essas obrigações exige sistemas tecnológicos que assegurem rastreabilidade e controle em tempo real."
+  },
+  {
+   "type": "heading",
+   "html": "GuardIA: segurança e rastreabilidade de acessos (Controle de Acesso)",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O GuardIA, <a href=\"/solucoes/guardia\">sistema de controle de acesso facial</a> da Zênite Tech, é uma ferramenta poderosa para cumprimento da LGPD no que se refere à segurança física e lógica de ambientes."
+  },
+  {
+   "type": "paragraph",
+   "html": "Ele garante que somente pessoas autorizadas acessem áreas sensíveis, registrando todos os eventos em tempo real e com rastreabilidade completa."
+  },
+  {
+   "type": "paragraph",
+   "html": "Principais recursos:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Autenticação facial individual e segura, sem senhas ou cartões;",
+    "<a href=\"/blog/controle-de-acesso-hospitalar-como-proteger-pacientes-e-equipes-com-tecnologia-i\">Controle de áreas restritas</a> (UTIs, centros cirúrgicos, farmácias, almoxarifados);",
+    "Registro automático de acessos com data, hora e identidade confirmada;",
+    "Relatórios de auditoria completos para conformidade e fiscalizações;",
+    "Integração com sistemas administrativos e ERPs;",
+    "Armazenamento em nuvem com criptografia e alta disponibilidade."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o GuardIA, clínicas e hospitais eliminam acessos não autorizados e reforçam um dos pilares da LGPD: a segurança."
+  },
+  {
+   "type": "heading",
+   "html": "ConciergIA: comunicação automatizada com privacidade e consentimento (WhatsApp)",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O ConciergIA, chatbot inteligente da Zênite Tech, permite <a href=\"/solucoes/conciergia\">atendimento digital via WhatsApp</a> sem comprometer a privacidade dos dados."
+  },
+  {
+   "type": "paragraph",
+   "html": "A solução segue princípios da LGPD desde o primeiro contato:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Solicita consentimento explícito antes de armazenar informações;",
+    "Utiliza canais oficiais e criptografados;",
+    "Mantém rastreabilidade e auditoria das interações;",
+    "Permite exclusão/anonimização sob solicitação do titular;",
+    "Centraliza interações em ambiente seguro e controlado.",
+    "<br/>"
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com isso, o ConciergIA torna o atendimento eficiente e ético, preservando a confiança dos pacientes."
+  },
+  {
+   "type": "heading",
+   "html": "🧠 LGPD e cultura de segurança na saúde",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Conformidade vai além de tecnologia: requer mudança cultural. Da TI ao corpo clínico, todos devem compreender que dados também são vidas e exigem cuidado."
+  },
+  {
+   "type": "paragraph",
+   "html": "A automação inteligente transforma boas práticas em processos automáticos e auditáveis, reduzindo erros humanos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com GuardIA e ConciergIA, a Zênite Tech ajuda instituições a:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Implementar políticas de acesso e uso de dados;",
+    "Automatizar rastreabilidade de acessos e comunicações;",
+    "Criar fluxos seguros de armazenamento;",
+    "Reforçar a confiança de pacientes e parceiros;",
+    "Estabelecer um ambiente em conformidade com a LGPD."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "🔒 Benefícios diretos da conformidade digital",
+   "level": 2
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Proteção jurídica contra incidentes e sanções;",
+    "Credibilidade institucional reforçada;",
+    "Eficiência na gestão de informações;",
+    "Padronização e controle de acessos;",
+    "Melhor experiência de pacientes e colaboradores."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Segurança, eficiência e confiança passam a integrar o DNA da instituição."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: tecnologia e conformidade a serviço da saúde",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com mais de 30 anos de experiência, a Zênite Tech é referência em soluções para o setor da saúde, combinando segurança, inteligência e inovação."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "GuardIA: controle de acesso facial com autenticação segura, auditoria e criptografia.",
+    "ConciergIA: comunicação automatizada e criptografada via WhatsApp, com consentimento e governança de dados."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Ambas as soluções oferecem infraestrutura em nuvem, relatórios/auditorias e suporte técnico contínuo, fortalecendo a conformidade com a LGPD."
+  },
+  {
+   "type": "heading",
+   "html": "Conclusão",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A LGPD redefiniu a forma como a saúde lida com informações sensíveis. Garantir a segurança dos dados é extensão direta do compromisso com a vida."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com o GuardIA (controle de acesso) e o ConciergIA (atendimento com privacidade), a Zênite Tech une automação, inteligência e conformidade, criando ambientes digitais mais seguros, transparentes e eficientes."
+  },
+  {
+   "type": "paragraph",
+   "html": "👉 <a href=\"/fale-conosco\">Fale com a Zênite Tech</a> e descubra como implantar soluções compatíveis com a LGPD na sua instituição de saúde."
+  },
+  {
+   "type": "paragraph",
+   "html": "Segurança e tecnologia: o cuidado começa nos dados."
+  }
+ ]
+}

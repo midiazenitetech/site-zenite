@@ -1,0 +1,242 @@
+{
+ "blocks": [
+  {
+   "type": "paragraph",
+   "html": "Segurança e eficiência são as novas prioridades dos condomínios modernos. Com o aumento do fluxo de pessoas e veículos, a automação dos acessos deixou de ser uma tendência e se tornou uma necessidade estratégica."
+  },
+  {
+   "type": "paragraph",
+   "html": "A Zênite Tech, especialista em tecnologia e automação predial, está à frente dessa transformação com soluções avançadas em <a href=\"/solucoes/guardia\">controle de acesso facial</a>, QR Code e câmeras LPR (leitura automática de placas) tecnologias que garantem mais segurança, agilidade e rastreabilidade para <a href=\"/segmentos/condominios\">condomínios empresariais e residenciais</a>."
+  },
+  {
+   "type": "paragraph",
+   "html": "Essas ferramentas elevam o padrão de gestão condominial, permitindo controle total de entradas e saídas com monitoramento automatizado e relatórios inteligentes."
+  },
+  {
+   "type": "heading",
+   "html": "Por que modernizar o controle de acesso",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Os métodos tradicionais de controle como: chaves, senhas ou cartões já não oferecem a segurança e a eficiência que os condomínios exigem hoje. Eles são suscetíveis a fraudes, extravios e erros humanos, além de demandarem manutenção constante e supervisão manual."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a automação, o processo se torna preciso, rápido e confiável, reduzindo custos operacionais e fortalecendo a segurança."
+  },
+  {
+   "type": "paragraph",
+   "html": "As soluções tecnológicas da Zênite Tech proporcionam:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Autenticação sem contato físico (facial ou via QR Code);",
+    "Monitoramento automatizado de veículos com câmeras LPR;",
+    "Controle de horários e autorizações personalizadas;",
+    "Relatórios de acesso em tempo real;",
+    "Redução de falhas humanas e riscos de invasão."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "A automação de acessos é o primeiro passo para transformar um condomínio comum em um <a href=\"/blog/condominios-inteligentes-como-a-automacao-redefine-seguranca-controle-e-convenie\">condomínio inteligente e seguro</a>."
+  },
+  {
+   "type": "heading",
+   "html": "Reconhecimento facial: segurança sem toque e com precisão total",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O reconhecimento facial é uma das tecnologias mais seguras e eficazes disponíveis para controle de acesso. Ele identifica cada pessoa com base em características únicas do rosto, eliminando a necessidade de senhas, chaves ou cartões e tornando o processo 100% sem contato físico."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a solução facial da Zênite Tech, os moradores, colaboradores e visitantes são identificados em frações de segundo, com total precisão, mesmo em ambientes de alta circulação."
+  },
+  {
+   "type": "paragraph",
+   "html": "Vantagens diretas:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Redução de fraudes e acessos indevidos;",
+    "Agilidade na liberação de entrada;",
+    "Registro automático de horários e usuários;",
+    "Operação higiênica e sem contato, ideal para portarias e academias;",
+    "Gestão centralizada para múltiplos pontos e unidades."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Nos condomínios empresariais, essa tecnologia otimiza o fluxo de funcionários e visitantes, enquanto nos residenciais proporciona tranquilidade e segurança permanente aos moradores."
+  },
+  {
+   "type": "heading",
+   "html": "Câmeras LPR: leitura de placas e automação de portarias veiculares",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "As câmeras LPR (License Plate Recognition), ou de leitura automática de placas, são o novo padrão de controle veicular para condomínios. Elas identificam as placas de veículos em tempo real, abrindo cancelas automaticamente para moradores e empresas cadastradas, sem a necessidade de intervenção humana."
+  },
+  {
+   "type": "paragraph",
+   "html": "Cada acesso é registrado com data, hora e imagem, criando um histórico detalhado de movimentação que pode ser consultado a qualquer momento."
+  },
+  {
+   "type": "paragraph",
+   "html": "Benefícios das câmeras LPR da Zênite Tech:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle automático de entrada e saída de veículos;",
+    "Cadastro personalizado de placas por unidade, empresa ou visitante;",
+    "Relatórios de movimentação e alertas de irregularidades;",
+    "Redução de filas e congestionamentos nas portarias;",
+    "Integração com sistemas de monitoramento e catracas."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Nos condomínios empresariais, as LPR garantem organização e rastreabilidade para frotas e visitantes corporativos. Já nos condomínios residenciais, proporcionam comodidade e agilidade sem comprometer a segurança."
+  },
+  {
+   "type": "heading",
+   "html": "Controle por QR Code: acesso rápido e automatizado",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "O acesso via QR Code é outra tecnologia prática que vem ganhando destaque nos condomínios inteligentes. Com ele, moradores e administradores podem gerar autorizações temporárias para visitantes, prestadores de serviço ou entregadores."
+  },
+  {
+   "type": "paragraph",
+   "html": "O visitante recebe um QR Code único e com tempo de validade limitado, que libera a entrada apenas durante o período autorizado."
+  },
+  {
+   "type": "paragraph",
+   "html": "Principais vantagens:"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Redução do contato direto com a portaria;",
+    "Liberação de acessos sem necessidade de cadastro presencial;",
+    "Rastreamento automático de todos os acessos;",
+    "Agilidade na comunicação entre moradores e administração."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Essa funcionalidade é especialmente útil para condomínios corporativos que recebem alto volume de fornecedores, clientes ou equipes externas."
+  },
+  {
+   "type": "heading",
+   "html": "Aplicações práticas: residencial e empresarial",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A automação de acessos e o monitoramento inteligente da Zênite Tech atendem tanto ao público residencial quanto empresarial, com soluções escaláveis e sob medida."
+  },
+  {
+   "type": "heading",
+   "html": "Condomínios residenciais",
+   "level": 3
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle facial para moradores e visitantes;",
+    "Câmeras LPR para entrada e saída de veículos;",
+    "Liberação via QR Code para prestadores e entregas;",
+    "Monitoramento remoto e relatórios automáticos para síndicos;",
+    "Redução de custos com portarias tradicionais."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "Condomínios empresariais",
+   "level": 3
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle facial e LPR para colaboradores e veículos corporativos;",
+    "Catracas e cancelas integradas ao sistema de autenticação;",
+    "Acesso temporário para fornecedores e parceiros;",
+    "Relatórios em tempo real para auditorias e segurança patrimonial;",
+    "Melhoria da imagem institucional e conformidade com normas de segurança."
+   ]
+  },
+  {
+   "type": "heading",
+   "html": "Segurança e eficiência com sustentabilidade",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Automatizar o controle de acesso também é uma ação sustentável. A digitalização dos processos reduz o uso de papel, cartões plásticos e recursos físicos, além de diminuir o consumo de energia em sistemas analógicos."
+  },
+  {
+   "type": "paragraph",
+   "html": "Além disso, a operação automatizada permite monitoramento remoto e portarias híbridas, que otimizam equipes e reduzem custos com deslocamento e vigilância presencial."
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite Tech, a segurança evolui com responsabilidade ambiental e eficiência operacional."
+  },
+  {
+   "type": "heading",
+   "html": "Zênite Tech: referência nacional em automação e segurança condominial",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "Com mais de 30 anos de experiência em tecnologia e automação, a Zênite Tech é referência em soluções de controle de acesso, leitura de placas e segurança inteligente para condomínios de todos os portes."
+  },
+  {
+   "type": "paragraph",
+   "html": "A empresa oferece projetos completos, desde o planejamento técnico até a instalação, configuração e suporte contínuo."
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Controle de acesso facial e QR Code;",
+    "Câmeras LPR de alta precisão;",
+    "Integração com catracas, portões e cancelas;",
+    "Monitoramento remoto e relatórios em nuvem;",
+    "Suporte técnico especializado e manutenção preventiva."
+   ]
+  },
+  {
+   "type": "paragraph",
+   "html": "Com a Zênite Tech, seu condomínio se torna mais seguro, eficiente e preparado para o futuro da <a href=\"/solucoes/predio-inteligente\">automação predial</a>."
+  },
+  {
+   "type": "heading",
+   "html": "Conclusão",
+   "level": 2
+  },
+  {
+   "type": "paragraph",
+   "html": "A segurança condominial evoluiu e a tecnologia é a chave dessa mudança. Com controle facial, câmeras LPR e acesso por QR Code, a Zênite Tech redefine o conceito de portaria, unindo eficiência, confiabilidade e praticidade."
+  },
+  {
+   "type": "paragraph",
+   "html": "<a href=\"/fale-conosco\">Entre em contato com um especialista</a> da Zênite Tech e descubra como transformar seu condomínio em um ambiente mais inteligente e seguro. Automação que protege, organiza e conecta esse é o padrão Zênite de segurança."
+  }
+ ]
+}

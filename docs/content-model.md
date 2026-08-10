@@ -73,3 +73,52 @@ Uma página de solução **não** está pronta só com a entrada de dados. Em `S
 
 > Para criar/editar uma solução, use **sempre** a skill `/pagina-solucao`, que cobre os 6 entregáveis
 > obrigatórios (dados, copy, tema, ilustração, assets, verificação).
+
+## Blog (`src/data/blog/`)
+
+Migrado do blog Wix (`www.zenite.tech/blog`) em 2026-08-04 — **149 posts**.
+
+- **`posts.js`** (GERADO) — índice leve com `blogCategories` (10 categorias curadas) e
+  `blogPosts`: `{ slug, title, excerpt, date (ISO), category, cover, coverAlt, readingMinutes }`,
+  ordenado do mais recente ao mais antigo.
+- **`content/<slug>.json`** (GERADOS) — corpo do artigo em blocos:
+  `heading{level,html}` · `paragraph{html}` · `list{ordered,items[]}` · `quote{html}` · `image{src,alt}`.
+  Carregados **sob demanda** em `BlogPostPage` via `import.meta.glob` (1 chunk por post).
+- **`utils.js`** — helpers: `blogPostPath`, `categoryLabel`, `formatPostDate`, `searchPosts`
+  (busca sem acento em título+resumo+categoria), `relatedPosts`, `findPost`.
+- Capas/inline: `public/assets/blog/<slug>.webp` (otimizadas, ~40–150 KB, via transform do wixstatic).
+- Slugs novos = ASCII kebab-case (sem acentos). Links internos entre posts e para páginas
+  do site antigo foram reescritos para as rotas novas na migração.
+- **Novo post** = criar `content/<slug>.json` + adicionar entrada no topo de `blogPosts` + capa em `assets/blog/`.
+
+## Anúncios do blog (`src/data/ads/`)
+
+Banners direcionados dentro do blog (na home editorial, no arquivo e nos artigos —
+lateral e entre parágrafos). Criados em 2026-08-10.
+
+- **`formats.js`** — dois catálogos:
+  - `AD_FORMATS`: 10 formatos padrão de mercado (`billboard` 970×250, `leaderboard` 728×90,
+    `retangulo` 300×250, `meiaPagina` 300×600, `bannerMovel` 320×100, `cartazMovel` 320×400…),
+    cada um com `w`, `h`, `orientacao` e `densidade` (define o layout do criativo-casa).
+  - `AD_SLOTS`: as posições. Cada slot combina **um formato para mobile e outro para desktop**
+    (troca no breakpoint `lg`), mais `larguraMax`. Slot com `mobile: null` não existe no celular.
+- **`campaigns.js`** — o inventário. Cada campanha tem `href`, `titulo`, `subtitulo`, `cta`,
+  `tom` (paleta sólida), `icone` (lucide), `tipo` (`casa` | `parceiro`), `criativos` (mapa
+  formato → caminho da arte) e `alvo` (direcionamento).
+  - **Direcionamento**: `posts` (slug, +100) · `categorias` (+50) · `palavras` no título/resumo
+    (+25) · `global` (+5) · `peso` (ajuste manual). Sem vínculo = 1 ponto, entra só como
+    preenchimento para não repetir marca na mesma tela.
+  - **Copy do criativo-casa**: `titulo` ≤ ~50 caracteres, `subtitulo` ≤ ~90 (as faixas de
+    90–100px de altura cortam o que passar disso).
+- **`src/lib/ads.js`** — motor, tudo **determinístico** (sem `Math.random`, para o anúncio não
+  trocar entre renders): `escolherAnuncio`, `planejarCampanhas` (resolve vários slots sem
+  repetir campanha) e `planejarAnunciosNoArtigo` (divide o texto em partes iguais e só quebra
+  antes de parágrafo/subtítulo — nunca antes de lista/imagem nem logo depois de um subtítulo).
+- **Componentes** (`src/components/ads/`): `AdSlot` (o espaço, com rótulo e reserva de altura),
+  `HouseCreative` (o anúncio desenhado em HTML quando não há arte) e `AdRail` (trilho lateral,
+  só ≥1280px).
+- **Artes**: `public/assets/ads/` — jpg, png, webp ou **gif animado**. Especificação de tamanhos,
+  nomes e pesos em `public/assets/ads/README.md`. Enquanto a arte não existir, o slot cai no
+  criativo-casa automaticamente (nenhum espaço fica vazio).
+- **Nova campanha** = uma entrada em `adCampaigns`. **Nova posição** = uma entrada em `AD_SLOTS`
+  + um `<AdSlot slot="…">` na página.
