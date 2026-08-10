@@ -20,6 +20,19 @@ quem-somos + segmentos foram para o GitHub e a Vercel buildou.
 - Para só revisar por link antes disso: desligar a proteção em
   Vercel → Project → Settings → Deployment Protection.
 
+### DESEMPENHO OTIMIZADO (2026-08-10) — CONCLUÍDO, commits `135d638` + `20cbd68`
+- PageSpeed: mobile **64 → 86**, desktop **66 → 100**, SEO **92 → 100**. LCP mobile
+  24,3 s → 3,8 s, CLS → 0, home de 14,2 MB → 988 KB. Registro em `docs/desempenho.md`.
+- 82 imagens PNG/JPG → WebP redimensionado (assets: 100 MB → 21 MB); fontes agora são
+  próprias (Montserrat variável, 1 arquivo); rotas com `lazy()`; robots.txt e sitemap.xml
+  reais gerados no build por `scripts/gera-sitemap.js`.
+- ⚠️ **Armadilha que derrubou um deploy**: `vercel.json` NÃO aceita chave fora do schema
+  (nem `"comment"`) — o build falha inteiro com "Deployment failed". Documentado em
+  `docs/arquitetura.md`. O Linux da Vercel também diferencia maiúsculas nos imports.
+- Pendências menores (não bloqueiam): 4 logos de cliente nasceram 150px e ficam moles em
+  retina; `solucoes/escolas-entrada.webp` é 438×271 e aparece esticada em `/segmentos/escolas`
+  (ambos precisam de arte nova); ~62 KB de JS não usado; `srcset` nas capas do blog.
+
 ### Detalhe do que foi publicado nesta sessão
 
 ### ANÚNCIOS NO BLOG (2026-08-10) — CONCLUÍDO nesta sessão

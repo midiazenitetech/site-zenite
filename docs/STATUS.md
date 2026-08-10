@@ -25,6 +25,14 @@ Existem e roteadas: Home, Soluções, Segmentos, Quem Somos, Produtos, Fale Cono
   relacionados, CTA). Navbar (menu Empresa) e Footer apontam para a rota interna.
 - QA visual aprovado (6 rotas × desktop/mobile, 0 erros de console).
 
+## Desempenho (2026-08-10) — otimizado e medido
+
+- Mobile **64 → 86** · Desktop **66 → 100** · SEO **92 → 100** · Acessibilidade e Boas
+  práticas seguem em **100**. LCP mobile de 24,3 s para 3,8 s; CLS zerado.
+- Home: **14,2 MB → 988 KB**. `public/assets`: 100 MB → 21 MB.
+- Detalhes, regras para não regredir e como medir: **`docs/desempenho.md`**.
+- ⚠️ Imagem nova no site = WebP na largura de exibição ×2, com `width`/`height` na tag.
+
 ## Anúncios no blog (2026-08-10)
 
 - Sistema de banners **direcionados** (por categoria/slug/palavras do artigo) em `/blog`,
