@@ -58,3 +58,20 @@ Tudo em `src/data/` (`content.js`, `links.js`, `solutionDetails.js`) — ver `do
 ## Build
 
 - `vite.config.js`: porta fixa **3000** (`strictPort`, `host: true` para rede), watcher ignora pastas de trabalho pesadas (evita EBUSY). `dist/` é o build de produção.
+- `npm run build` dispara antes o `prebuild` = `scripts/gera-sitemap.js`, que regrava
+  `public/sitemap.xml` e `public/robots.txt` a partir dos dados reais (soluções, segmentos
+  e os posts do blog). Por isso o sitemap nunca fica desatualizado.
+- **Carregamento por rota**: só a home entra no pacote inicial; as demais páginas usam
+  `lazy()` + `<Suspense>` em `App.jsx`. Ver `docs/desempenho.md`.
+
+## Deploy (Vercel)
+
+- `vercel.json` tem o rewrite de SPA. O `source` usa um *negative lookahead*
+  (`/((?!.*\.[a-zA-Z0-9]+$).*)`) para **não** capturar caminhos com extensão: sem isso,
+  `/robots.txt` e `/sitemap.xml` recebiam o HTML do site com status 200 e o Google lia
+  uma página em vez do robots.
+- ⚠️ **`vercel.json` não aceita chaves fora do schema** — nem uma `"comment"`. Qualquer
+  propriedade extra faz o deploy falhar inteiro com "Deployment failed" e um link para a
+  documentação de configuração. Comentário sobre essas regras vive aqui, não no JSON.
+- O Linux da Vercel é **sensível a maiúsculas** nos caminhos de import; o Windows não.
+  Um import com caixa trocada passa no dev local e quebra só no build remoto.
