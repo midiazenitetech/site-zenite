@@ -3,22 +3,27 @@
 > Nota de continuidade entre sessões. Sempre a mais recente (sobrescrita).
 > Atualizado: 2026-08-10.
 
-## ✅ TUDO COMMITADO E ENVIADO — commit `2d8aa80` na `main` (10/08, 357 arquivos)
+## ✅ TUDO COMMITADO E PUBLICADO — `main` em `d8b05bc` (10/08)
 
-Fim do acúmulo que vinha desde 16/07: blog + hiperlinks SEO + anúncios + favicon +
-quem-somos + segmentos foram para o GitHub e a Vercel buildou.
+Fim do acúmulo que vinha desde 16/07. Cinco commits hoje: blog + hiperlinks SEO +
+anúncios + favicon + quem-somos + segmentos (`2d8aa80`), e depois toda a otimização de
+desempenho (`135d638`, `20cbd68`, `d8b05bc`). Working tree limpo, sincronizado com o
+remoto, último build da Vercel com sucesso.
 
-### ⚠️ MAS O SITE PÚBLICO AINDA É O WIX — falta apontar o domínio
-- `www.zenite.tech` → `wixdns.net` e `zenite.tech` → 185.230.63.x: o DNS **inteiro
-  ainda está no Wix**. O que a Vercel publica não é visto por ninguém de fora.
-- As URLs `*.vercel.app` do projeto (conta `avant-mkt`, projeto `site-zenite`) estão
-  atrás do **Vercel Authentication**: redirecionam para o login. Só quem está logado
-  na conta consegue abrir.
-- Para o site novo entrar no ar de verdade, o cliente precisa, no painel da Vercel:
-  adicionar o domínio `zenite.tech` ao projeto e trocar o DNS no registrador para os
-  registros que a Vercel indicar. É a hora em que o site Wix sai do ar — decisão do cliente.
-- Para só revisar por link antes disso: desligar a proteção em
-  Vercel → Project → Settings → Deployment Protection.
+### Onde o site está no ar
+- **https://site-zenite-sable.vercel.app** — alias público do projeto, aberto a qualquer
+  um (foi por ele que o PageSpeed conseguiu medir). Use este link para mostrar ao cliente.
+- As URLs de *deployment específico* (com hash, ex.: `site-zenite-5r88896vd-avant-mkt`)
+  ficam atrás do Vercel Authentication e redirecionam para o login — não servem para
+  compartilhar nem para auditoria externa.
+- Conta `avant-mkt`, projeto `site-zenite`.
+
+### ⚠️ O DOMÍNIO AINDA SERVE O WIX — é a decisão que está travando tudo
+- `www.zenite.tech` → `wixdns.net` e `zenite.tech` → 185.230.63.x: o DNS **inteiro ainda
+  está no Wix**. Quem digita o endereço vê o site antigo, sem blog.
+- Para publicar de verdade: no painel da Vercel, adicionar `zenite.tech` e `www.zenite.tech`
+  em Settings → Domains e aplicar no registrador os registros que a Vercel indicar.
+  É o momento em que o site Wix sai do ar — decisão do cliente, ninguém deve fazer sozinho.
 
 ### DESEMPENHO OTIMIZADO (2026-08-10) — CONCLUÍDO, commits `135d638` + `20cbd68`
 - PageSpeed: mobile **64 → 86**, desktop **66 → 100**, SEO **92 → 100**. LCP mobile
