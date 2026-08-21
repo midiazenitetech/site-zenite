@@ -63,6 +63,31 @@ rota redireciona para `/solucoes`.
 11. `faq` — **6 perguntas** + `ask` (placeholder + mensagem WhatsApp).
 12. `finalCta` — título, texto, 2 CTAs, tagline opcional.
 
+### Blocos OPCIONAIS (copy que não cabe nos 12)
+
+Cinco chaves extras existem para copy longa. Elas **reaproveitam os mesmos componentes de
+seção** dos blocos padrão e só são renderizadas quando a chave existe, então nenhuma outra
+solução muda de aparência ao adicioná-las:
+
+| Chave | Componente | Onde entra na página |
+|---|---|---|
+| `gainsExtra` | `Gains` | depois do `featured` |
+| `whyExtra` | `WhyZenite` | depois do `gainsExtra` |
+| `problemExtra` | `Problem` | depois do `whyExtra` |
+| `solutionExtra` | `Solution` | depois do `problemExtra` |
+| `featuredExtra` | `FeaturedTestimonial` | depois do `packageInfo` |
+
+O schema de cada uma é o do bloco padrão equivalente. A ordem foi escolhida para manter a
+alternância de tons das seções (dark → soft → white → dark → white → soft).
+
+**Quem usa:** `friosafe` (a copy de origem tem 22 seções), que fecha em **17 seções**
+sem inventar layout novo. Preferir estas chaves a criar componente novo.
+
+⚠️ Duas armadilhas ao usar `solutionExtra`/`featuredExtra`: o cartão flutuante do
+`Solution` pousa no canto inferior esquerdo da imagem (a arte precisa deixar essa faixa
+livre), e a `photo` do `FeaturedTestimonial` não pode repetir uma foto já usada em
+outro bloco da mesma página.
+
 ### Além dos dados: tema e ilustração (por solução)
 
 Uma página de solução **não** está pronta só com a entrada de dados. Em `SolucaoDetalhePage.jsx`:

@@ -5,6 +5,7 @@ import {
   ArrowRight, Check, X, ChevronRight, ChevronDown, ShieldCheck, ScanFace, Cctv, Bell, Fingerprint, QrCode, Quote, MessageCircle, MapPin, Send,
   MonitorPlay, GraduationCap, Smartphone, KeyRound, Users, Bot, PhoneCall, Sparkles, Headset, Cloud, Voicemail, Play, Snowflake, Thermometer,
   Clock, CalendarClock, FileText, PlugZap, BatteryCharging, CreditCard, Leaf, Zap, Building2, Lightbulb,
+  Timer, Hourglass, BellRing, FileCheck2,
 } from 'lucide-react'
 import { solutions } from '../data/content'
 import { solutionDetails } from '../data/solutionDetails'
@@ -20,6 +21,7 @@ import PabxIllustration from '../components/illustrations/PabxIllustration'
 import EscolasIllustration from '../components/illustrations/EscolasIllustration'
 import WhatsIllustration from '../components/illustrations/WhatsIllustration'
 import CamarasFriasIllustration from '../components/illustrations/CamarasFriasIllustration'
+import FrioSafeIllustration from '../components/illustrations/FrioSafeIllustration'
 import AvantRhIllustration from '../components/illustrations/AvantRhIllustration'
 import AvantChargeIllustration from '../components/illustrations/AvantChargeIllustration'
 import PredioInteligenteIllustration from '../components/illustrations/PredioInteligenteIllustration'
@@ -197,6 +199,14 @@ const FRIO_FEED = [
   { name: 'Freezer 03 · −21,0 °C', time: 'ok' },
   { name: 'Balcão 02 · 3,8 °C', time: 'ok' },
   { name: 'Câmara 04 · −19,2 °C', time: 'ok' },
+]
+
+// Permanência acompanhada pelo FrioSafe (linha curta: o card trunca ~16 chars).
+const FRIOSAFE_FEED = [
+  { name: 'Ana B.', time: '78 min' },
+  { name: 'João S.', time: 'pausa' },
+  { name: 'Marina R.', time: '41 min' },
+  { name: 'Carlos M.', time: 'saiu' },
 ]
 
 // Registros de jornada do Avant RH (linha curta: o card trunca ~16 chars).
@@ -381,6 +391,35 @@ function TempCard() {
         </div>
       </div>
       <p className="mt-2.5 text-center text-[11px] font-semibold text-brand-700">Monitorando 24/7…</p>
+    </div>
+  )
+}
+
+// Card "permanência em curso": cronômetro correndo dentro da câmara, com o
+// estado de exposição — contexto do FrioSafe (controle ocupacional de frio).
+function PermanenciaCard() {
+  return (
+    <div className="w-44 rounded-2xl border border-white/70 bg-white/80 p-3 shadow-[0_16px_40px_-14px_rgba(33,48,87,0.35)] backdrop-blur-md">
+      <div className="flex h-16 items-center justify-center gap-2.5 rounded-xl bg-brand-900 px-3">
+        <motion.span
+          className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-700"
+          animate={{ scale: [1, 1.08, 1] }}
+          transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }}
+        >
+          <Timer className="h-4 w-4 text-accent-400" />
+        </motion.span>
+        <div className="leading-tight">
+          <motion.p
+            className="font-display text-lg font-bold text-white"
+            animate={{ opacity: [1, 0.55, 1] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+          >
+            72 min
+          </motion.p>
+          <p className="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Em exposição</p>
+        </div>
+      </div>
+      <p className="mt-2.5 text-center text-[11px] font-semibold text-brand-700">Permanência em curso…</p>
     </div>
   )
 }
@@ -578,6 +617,12 @@ const solutionThemes = {
     leftCard: <TempCard />,
     rightCard: <GrantedCard title="Leitura registrada" feed={FRIO_FEED} />,
     Illustration: CamarasFriasIllustration,
+  },
+  friosafe: {
+    tiles: [Timer, Snowflake, ScanFace, BellRing, Hourglass, FileCheck2],
+    leftCard: <PermanenciaCard />,
+    rightCard: <GrantedCard title="Permanência registrada" feed={FRIOSAFE_FEED} />,
+    Illustration: FrioSafeIllustration,
   },
   'avant-rh': {
     tiles: [Fingerprint, Clock, ScanFace, CalendarClock, FileText, Smartphone],
@@ -1496,9 +1541,20 @@ function SolucaoDetalhe({ slug }) {
       <Solution data={detail.solution} />
       <HowItWorks data={detail.howItWorks} />
       <FeaturedTestimonial data={detail.featured} />
+      {/* Blocos OPCIONAIS: só renderizam quando a solução declara a chave.
+          Reaproveitam os MESMOS componentes de seção, para copy extensa que não
+          cabe nos 12 blocos padrão (caso do FrioSafe). A posição de cada um foi
+          escolhida para manter a alternância de tons (dark → soft → white →
+          dark → white → soft…). Sem as chaves, a ordem das demais soluções
+          permanece exatamente como era. */}
+      {detail.gainsExtra && <Gains data={detail.gainsExtra} />}
+      {detail.whyExtra && <WhyZenite data={detail.whyExtra} />}
+      {detail.problemExtra && <Problem data={detail.problemExtra} />}
+      {detail.solutionExtra && <Solution data={detail.solutionExtra} />}
       <Gains data={detail.gains} />
       <WhyZenite data={detail.why} />
       <Package data={detail.packageInfo} />
+      {detail.featuredExtra && <FeaturedTestimonial data={detail.featuredExtra} />}
       <Cases data={detail.cases} />
       <Faq data={detail.faq} name={base.name} />
       <FinalCta cta={detail.finalCta} name={base.name} />

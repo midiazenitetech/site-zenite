@@ -10,6 +10,7 @@
   Building2,
   UserCheck,
   Snowflake,
+  Timer,
   Headset,
   Rocket,
   Users,
@@ -45,7 +46,7 @@ export const solutions = [
     name: 'ConciergIA',
     title: 'Atendimento com IA conversacional',
     description:
-      'WhatsApp, redes sociais e central telefônica em um único painel — com IA que atende, responde e qualifica clientes automaticamente, 24/7.',
+      'WhatsApp, redes sociais e central telefônica em um único painel, com IA que atende, responde e qualifica clientes automaticamente, 24/7.',
     icon: Headset,
     image: '/assets/solucoes/conciergia-atendimento-ia.webp',
     tags: ['IA', 'WhatsApp', 'Telefonia'],
@@ -58,7 +59,7 @@ export const solutions = [
     name: 'WhatsApp com IA',
     title: 'IA conversacional no WhatsApp',
     description:
-      'A ZIPY IA conversa, qualifica, agenda e vende pelo WhatsApp 24h por dia — API oficial Meta, múltiplos atendentes em um único número.',
+      'A ZIPY IA conversa, qualifica, agenda e vende pelo WhatsApp 24h por dia, com API oficial Meta e múltiplos atendentes em um único número.',
     icon: MessageCircle,
     image: '/assets/solucoes/conciergia-atendente.webp',
     tags: ['Chatbot', 'IA', 'CRM'],
@@ -95,7 +96,7 @@ export const solutions = [
     name: 'Escolas',
     title: 'Reconhecimento facial para escolas',
     description:
-      'Entrada em 0,3 segundo, notificação instantânea para os pais e portaria blindada — segurança escolar que funciona sozinha.',
+      'Entrada em 0,3 segundo, notificação instantânea para os pais e portaria blindada: segurança escolar que funciona sozinha.',
     icon: GraduationCap,
     image: '/assets/solucoes/escolas-plataforma.webp',
     tags: ['Educação', 'Segurança'],
@@ -123,6 +124,18 @@ export const solutions = [
     icon: Snowflake,
     image: '/assets/solucoes/camaras-frias-horizontal.webp',
     tags: ['IoT', 'Sensores'],
+    href: paths.faleConosco,
+  },
+  {
+    id: 'friosafe',
+    parent: 'guardia',
+    name: 'FrioSafe',
+    title: 'Controle de exposição ao frio',
+    description:
+      'Transforma cada entrada e saída da câmara fria em controle ocupacional: permanência, pausa térmica, alertas, ocorrências e relatórios auditáveis.',
+    icon: Timer,
+    image: '/assets/solucoes/camaras-frias-solucao.webp',
+    tags: ['Compliance', 'SST', 'Art. 253'],
     href: paths.faleConosco,
   },
   {
@@ -383,7 +396,7 @@ export const videoTestimonials = [
   },
   {
     id: 'aprender',
-    quote: 'A escola precisa se renovar sempre — e acredito nessa parceria.',
+    quote: 'A escola precisa se renovar sempre, e acredito nessa parceria.',
     name: 'Edma Dantas',
     role: 'Diretora Educacional',
     org: 'Escola Aprender',
@@ -417,7 +430,7 @@ export const environments = [
 export const values = [
   {
     title: 'Cliente no centro',
-    text: 'Cada solução nasce de um problema real do cliente — e a gente só descansa quando funciona.',
+    text: 'Cada solução nasce de um problema real do cliente, e a gente só descansa quando funciona.',
   },
   {
     title: 'Tecnologia com propósito',

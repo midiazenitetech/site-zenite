@@ -31,3 +31,9 @@ dist-ssr
 Screenshots Site Zênite/
 Referências/
 backup/
+
+# Lixeira do painel de assets: o que foi excluído/substituído lá vai para cá em
+# vez de sumir (dá para restaurar pelo próprio painel). É cópia local, não entra
+# no repositório — o histórico do git já guarda a versão anterior do que foi
+# commitado.
+.painel-lixeira/

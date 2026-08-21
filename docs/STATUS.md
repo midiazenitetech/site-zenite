@@ -4,10 +4,17 @@
 
 ## Páginas de solução (rota `/solucoes/:slug`)
 
-Todas as **10 soluções** têm página de detalhe completa (dados + `solutionThemes` + ilustração própria):
+Todas as **11 soluções** têm página de detalhe completa (dados + `solutionThemes` + ilustração própria):
 
 `conciergia`, `whatsapp-com-ia`, `pabx`, `guardia`, `escolas`, `painel-de-chamada`,
-`camaras-frias`, `avant-rh`, `avant-charge`, `predio-inteligente`.
+`camaras-frias`, `friosafe`, `avant-rh`, `avant-charge`, `predio-inteligente`.
+
+**FrioSafe** (2026-08-21, rota `/solucoes/friosafe`): controle ocupacional de exposição ao
+frio em supermercado (Art. 253 da CLT e NR-36), sub-solução do GuardIA. É a única página com
+**17 seções**: usa os 5 blocos opcionais (ver `content-model.md`) porque a copy de origem
+tem 22 seções, preservada em `docs/fontes/friosafe-copy-original-2026-08-20.md`. Não
+confundir com `camaras-frias`, que segue existindo e trata de **monitoramento de
+temperatura** (as duas reaproveitam as fotos `solucoes/camaras-frias-*`).
 
 Nova solução no futuro = usar a skill `/pagina-solucao` (cobre os 6 entregáveis).
 

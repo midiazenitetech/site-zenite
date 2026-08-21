@@ -42,6 +42,10 @@ Reais (banco do cliente / cenas próprias):
 - `avant-rh-ponto-eletronico.png` — terminal facial de ponto em escritório (Avant RH · proofGrid)
 - `avant-rh-ponto-saude.jpg` — terminal facial de ponto em UBS (Avant RH · solução)
 - `guardia-*`, `painel-chamada-*`, `camaras-frias-*`, `escolas-*`, `predio-hero/garagem-ev.webp` — cenas por solução/segmento
+- `friosafe-arquitetura.svg` — diagrama feito à mão (não é foto): compara o caminho com
+  tag/antena/receptor/plataforma extra com o caminho do FrioSafe, que usa a leitura facial
+  do GuardIA. 4:5, paleta oficial flat, sem degradê, 7 KB. A faixa de baixo é vazia de
+  propósito: é onde o cartão flutuante da seção `solutionExtra` pousa.
 
 ⚠️ TEMPORÁRIAS (internet, Pexels — licença livre p/ uso comercial; trocar por reais):
 - `pabx-atendente.jpg`, `pabx-central.jpg`, `pabx-equipe.jpg`, `pabx-atendente-vertical.jpg` — PABX (atendimento)

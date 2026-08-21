@@ -125,6 +125,12 @@ Schema campo a campo (● obrigatório, ○ opcional):
 
 CTAs internos sempre `paths.faleConosco`; WhatsApp sempre `contato.whatsapp`.
 
+**Copy que não cabe nos 12 blocos:** existem 5 chaves OPCIONAIS (`gainsExtra`,
+`whyExtra`, `problemExtra`, `solutionExtra`, `featuredExtra`) que reaproveitam os
+mesmos componentes de seção e só renderizam quando a chave existe. Usar essas chaves em vez
+de criar layout novo. Tabela de posições em `docs/content-model.md`; exemplo pronto na
+solução `friosafe` (17 seções).
+
 ## Passo 3 — Tema do hero em `solutionThemes` (OBRIGATÓRIO)
 
 Em `src/pages/SolucaoDetalhePage.jsx`, adicionar ao objeto `solutionThemes`:
